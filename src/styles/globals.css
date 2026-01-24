@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+:root {
+    --color-background: #ffffff;
+    --color-foreground: #64748b;
+    --color-surface: #ffffff;
+    --color-surface-raised: #f8fafc;
+    --color-surface-muted: #f1f5f9;
+    --color-border: #e2e8f0;
+    --color-border-subtle: #e5e7eb;
+    --color-border-strong: #cbd5e1;
+    --color-foreground-strong: #334155;
+    --color-foreground-muted: #64748b;
+    --color-icon-muted: #bec7d4;
+    --color-icon-subtle: #94a3b8;
+    --color-brand-600: #2563eb;
+    --color-brand-900: #1e3a8a;
+    --color-danger-600: #ef4444;
+    --color-on-brand: #ffffff;
+    --color-on-danger: #ffffff;
+    --font-sans:
+        "__Inter_f367f3", "__Inter_Fallback_f367f3", ui-sans-serif, system-ui,
+        sans-serif;
+    --font-mono:
+        ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+        "Courier New", monospace;
+    --radius-1: 2px;
+    --radius-2: 6px;
+    --radius-3: 10px;
+    --size-container-2xl: 1536px;
+    --size-navbar-height: 72px;
+    --space-4: 16px;
+    --space-8: 32px;
+    --focus-ring: 0 0 0 3px
+        color-mix(in srgb, var(--color-brand-600) 35%, transparent);
+}
+
+@theme inline {
+    --color-background: var(--color-background);
+    --color-foreground: var(--color-foreground);
+    --color-surface: var(--color-surface);
+    --color-surface-raised: var(--color-surface-raised);
+    --color-surface-muted: var(--color-surface-muted);
+    --color-border: var(--color-border);
+    --color-border-subtle: var(--color-border-subtle);
+    --color-border-strong: var(--color-border-strong);
+    --color-foreground-strong: var(--color-foreground-strong);
+    --color-foreground-muted: var(--color-foreground-muted);
+    --color-icon-muted: var(--color-icon-muted);
+    --color-icon-subtle: var(--color-icon-subtle);
+    --color-brand-600: var(--color-brand-600);
+    --color-brand-900: var(--color-brand-900);
+    --color-danger-600: var(--color-danger-600);
+    --color-on-brand: var(--color-on-brand);
+    --color-on-danger: var(--color-on-danger);
+    --font-sans: var(--font-sans);
+    --font-mono: var(--font-mono);
+}
+
+html {
+    font-family: var(--font-sans);
+    color: var(--color-foreground);
+    background: var(--color-background);
+    scroll-behavior: smooth;
+    /* test */
+    overflow-y: scroll;
+}
+
+body {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--color-background);
+    color: var(--color-foreground);
+}
+
+@layer utilities {
+    .text-title-lg {
+        font-size: 18px;
+        line-height: 28px;
+        font-weight: 600;
+        color: #334155;
+    }
+
+    .text-title-sm {
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 600;
+        color: #334155;
+    }
+
+    .text-title-md {
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 500;
+        color: #334155;
+    }
+
+    .text-body-sm {
+        font-size: 14px;
+        line-height: 22px;
+        font-weight: 400;
+        color: #64748b;
+    }
+
+    .text-body-md {
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 400;
+    }
+
+    .text-tag {
+        font-size: 12px;
+        line-height: 20px;
+        font-weight: 400;
+        color: #64748b;
+    }
+
+    .duration-default {
+        transition-duration: 150ms;
+    }
+
+    @media (min-width: 1024px) {
+        .lg\:text-body-md {
+            font-size: 16px;
+            line-height: 24px;
+            font-weight: 400;
+        }
+    }
+    .animate__animated {
+        animation-duration: var(--animate-duration, 1s);
+        animation-fill-mode: both;
+    }
+
+    .animate__fast {
+        --animate-duration: 800ms;
+    }
+
+    @keyframes animate__fadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+
+    .animate__fadeIn {
+        animation-name: animate__fadeIn;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .animate__animated {
+            animation: none;
+        }
+    }
+}
