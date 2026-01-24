@@ -1,0 +1,18 @@
+import type { SVGProps } from "react";
+
+export const PhoneIcon = (props: SVGProps<SVGSVGElement>) => {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      aria-hidden="true"
+      focusable="false"
+      {...props}
+    >
+      <path
+        d="M19.64 21.25c-2.54 2.55-8.38.83-13-3.84S.2 6.9 2.75 4.36l2.78-2.79 5.37 5.37-2 2a2.18 2.18 0 0 0 0 3.06l3.1 3.1a2.18 2.18 0 0 0 3.07 0l2-2 5.37 5.37Z"
+        style={{ fill: "none", stroke: "currentColor", strokeMiterlimit: 10 }}
+      />
+    </svg>
+  );
+};

@@ -1,0 +1,19 @@
+import type { SVGProps } from "react";
+
+export const XIcon = (props: SVGProps<SVGSVGElement>) => {
+  return (
+    <svg viewBox="0 0 26 25" fill="none" aria-hidden="true" focusable="false" {...props}>
+      <g clipPath="url(#clip0_2040_28)">
+        <path
+          d="M14.9475 10.587L24.2481 0H22.045L13.9659 9.19067L7.5179 0H0.0791016L9.83181 13.8993L0.0791016 25H2.28227L10.8085 15.2923L17.6195 25H25.0583M3.07744 1.62698H6.46212L22.0433 23.453H18.6578"
+          fill="currentColor"
+        />
+      </g>
+      <defs>
+        <clipPath id="clip0_2040_28">
+          <rect fill="white" height="25" transform="translate(0.0791016)" width="24.9792" />
+        </clipPath>
+      </defs>
+    </svg>
+  );
+};
