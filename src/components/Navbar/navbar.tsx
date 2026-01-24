@@ -47,13 +47,9 @@ export const Navbar = () => {
     }, []);
 
     const isSolutionsOpen = openDropdown === "Solutions";
-
     const isWhoWeServeOpen = openDropdown === "Who We Serve";
-
     const isResourcesOpen = openDropdown === "Resources";
-
     const isCompanyOpen = openDropdown === "Company";
-
     const isPricingOpen = openDropdown === "Pricing";
 
     return (

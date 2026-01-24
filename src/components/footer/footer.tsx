@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { getDictionary } from "@/lib/dictionary";
 import type { Locale } from "@/lib/i18n";
 import { FacebookIcon } from "../icons/facebook-icon/facebook-icon";
@@ -19,8 +20,10 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
 
     const leftGridSections = footerSections.slice(0, 4);
     const integrationsAndResources = footerSections.slice(4, 6);
-    const supportSection = footerSections.slice(6, 7)[0];
-    const downloadSection = footerSections.slice(7, 8)[0];
+    const supportSection = footerSections[6];
+    const downloadSection = footerSections[7];
+
+    if (!supportSection || !downloadSection) return null;
 
     return (
         <footer className="bg-slate-100 px-4 py-12 xl:px-0">
@@ -37,13 +40,10 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                                 style={{ maxWidth: `${badge.maxWidth}px` }}
                                 className="flex items-center"
                             >
-                                <img
+                                <Image
                                     alt={badge.alt}
-                                    fetchPriority="low"
-                                    loading="lazy"
                                     width={badge.width}
                                     height={badge.height}
-                                    decoding="async"
                                     className="scale-[0.8] object-contain sm:scale-100"
                                     style={{ color: "transparent" }}
                                     src={badge.src}
