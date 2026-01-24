@@ -1,0 +1,70 @@
+{
+    "conditionMonitoring": {
+        "title": "Tractian Condition Monitoring",
+        "vibrationSensorAnalysis": "Vibration Sensor & Analysis",
+        "aiFailureDetection": "AI Failure Detection",
+        "reliabilityRootCauseAnalysis": "Reliability & Root Cause Analysis",
+        "downtimePreventionReporting": "Downtime Prevention & Reporting",
+        "sensorSpecifications": "Sensor Specifications"
+    },
+    "cmms": {
+        "title": "Tractian CMMS",
+        "troubleshootingSOPs": "Troubleshooting & SOPs",
+        "workOrderManagement": "Work Order Management",
+        "partsInventoryManagement": "Parts Inventory Management",
+        "preventiveMaintenance": "Preventive Maintenance",
+        "mobileApp": "Mobile App"
+    },
+    "oee": {
+        "title": "Tractian OEE",
+        "aiProductionTracking": "AI Production Tracking",
+        "operatorPerformance": "Operator Performance",
+        "digitizedQuality": "Digitized Quality",
+        "customDashboards": "Custom Dashboards",
+        "utilityProcessAnalytics": "Utility & Process Analytics"
+    },
+    "pricing": {
+        "title": "Pricing",
+        "conditionMonitoring": "Condition Monitoring",
+        "cmmsSoftware": "CMMS Software",
+        "oeePlatform": "OEE Platform"
+    },
+    "integrations": {
+        "title": "Integrations",
+        "oracleNetSuite": "Oracle NetSuite",
+        "sap": "SAP",
+        "powerBi": "Power BI",
+        "allIntegrations": "All Integrations"
+    },
+    "resources": {
+        "title": "Resources",
+        "caseStudies": "Case Studies",
+        "ebooks": "Ebooks",
+        "blog": "Blog",
+        "sops": "SOPs",
+        "productUpdates": "Product Updates",
+        "tractianAcademy": "Tractian Academy",
+        "helpCenter": "Help Center",
+        "maintenanceCalculators": "Maintenance Calculators"
+    },
+    "support": {
+        "title": "Support",
+        "aboutUs": "About Us",
+        "referrals": "Referrals",
+        "careers": "Careers",
+        "newsroom": "Newsroom",
+        "hardwareWarranty": "Hardware warranty",
+        "hostedSoftwareSLA": "Hosted Software SLA",
+        "trustCenter": "Trust Center"
+    },
+    "downloadOurApp": {
+        "title": "Download Our App",
+        "appleStore": "Apple Store",
+        "googlePlayStore": "Google Play Store",
+        "sapStore": "SAP Store"
+    },
+    "yourPrivacyChoices": "Your Privacy Choices",
+    "copy": "© 2025 Tractian Technologies Inc. All Rights Reserved.",
+    "phone": "+1 (833) GET-TRAC",
+    "address": "201 17th Street NW, Atlanta, GA 30363"
+}

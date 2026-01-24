@@ -2,18 +2,18 @@ import "server-only";
 import type { Locale } from "./i18n";
 
 const dictionaries = {
-    en: () =>
-        import("@/dictionaries/en/plant-manager.json").then(
-            (module) => module.default,
-        ),
-    es: () =>
-        import("@/dictionaries/es/plant-manager.json").then(
-            (module) => module.default,
-        ),
-    pt: () =>
-        import("@/dictionaries/pt/plant-manager.json").then(
-            (module) => module.default,
-        ),
+    en: async () => ({
+        plantManager: (await import("@/dictionaries/en/plant-manager.json")).default,
+        footer: (await import("@/dictionaries/en/footer.json")).default,
+    }),
+    es: async () => ({
+        plantManager: (await import("@/dictionaries/es/plant-manager.json")).default,
+        footer: (await import("@/dictionaries/es/footer.json")).default,
+    }),
+    pt: async () => ({
+        plantManager: (await import("@/dictionaries/pt/plant-manager.json")).default,
+        footer: (await import("@/dictionaries/pt/footer.json")).default,
+    }),
 };
 
 export const getDictionary = async (locale: Locale) => {

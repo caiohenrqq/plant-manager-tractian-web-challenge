@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "@/styles/globals.css";
+import { Footer } from "@/components/footer/footer";
 import { Navbar } from "@/components/Navbar/navbar";
-import { getDictionary } from "@/lib/dictionary";
 import type { Locale } from "@/lib/i18n";
 
 const inter = Inter({ subsets: ["latin"] });
@@ -23,16 +23,17 @@ export default async function RootLayout({
     params,
 }: RootLayoutProps) {
     const { lang } = await params;
-    const dict = await getDictionary(lang as Locale);
+    const localeLang = lang as Locale;
 
     return (
-        <html lang={lang}>
+        <html lang={localeLang}>
             <head>
                 <link rel="icon" href="/favicon.ico" />
             </head>
             <body className={inter.className}>
-                <Navbar dict={dict} />
+                <Navbar />
                 <main>{children}</main>
+                <Footer lang={localeLang} />
             </body>
         </html>
     );
