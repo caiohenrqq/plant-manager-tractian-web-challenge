@@ -1,0 +1,109 @@
+{
+    "hero": {
+        "title": "Feito para o Gerente de Planta",
+        "description": "O único Sistema de Manutenção desenvolvido pensando na rotina de quem gerencia a operação industrial.",
+        "cta": "Solicitar uma demonstração",
+        "image_alt": "Dashboard do Gerente de Planta"
+    },
+    "navbar": {
+        "solutions": {
+            "condition_monitoring": {
+                "title": "Tractian Condition Monitoring",
+                "items": [
+                    {
+                        "title": "Vibration Sensor & Analysis",
+                        "description": "All the tools you need to remotely monitor machine health.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "AI Failure Detection",
+                        "description": "Spot issues early, trigger automatic alerts.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Reliability & Root Cause Analysis",
+                        "description": "Get to the why faster, build your reliability program.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Downtime Prevention & Reporting",
+                        "description": "Uncover failure trends, act before breakdowns happen.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Sensor Specifications",
+                        "description": "Monitor real-time vibration, temperature, runtime, and RPM.",
+                        "href": "#"
+                    }
+                ]
+            },
+            "cmms": {
+                "title": "Tractian CMMS",
+                "items": [
+                    {
+                        "title": "Troubleshooting & SOPs",
+                        "description": "Guide technicians with smart SOPs and checklists.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Work Order Management",
+                        "description": "Plan, assign, and track every work order in one place.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Parts Inventory Management",
+                        "description": "Track critical parts and link them to maintenance tasks.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Preventive Maintenance",
+                        "description": "Automate tasks, prevent failures, and cut downtime.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Integrations",
+                        "description": "Connect Tractian with ERPs, sensors, and data systems.",
+                        "href": "#"
+                    }
+                ]
+            },
+            "oee": {
+                "title": "Tractian OEE",
+                "items": [
+                    {
+                        "title": "AI Production Tracking",
+                        "description": "Get status of production, lines, stations with live insights.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Operator Performance",
+                        "description": "Connect and empower the frontline.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Digitized Quality",
+                        "description": "Take quality forms and measurements digital.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Custom Dashboards",
+                        "description": "Drive operations with real-time data reports.",
+                        "href": "#"
+                    },
+                    {
+                        "title": "Utility & Process Analytics",
+                        "description": "Analyze energy consumption and process metrics.",
+                        "href": "#"
+                    }
+                ]
+            }
+        }
+    },
+    "form": {
+        "title": "Agende uma demonstração",
+        "name_label": "Nome",
+        "work_email_label": "E-mail corporativo",
+        "submit_button": "Solicitar demonstração",
+        "success_message": "Recebemos sua solicitação!"
+    }
+}
