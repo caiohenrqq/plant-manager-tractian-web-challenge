@@ -1,0 +1,35 @@
+import type { ComponentProps } from "react";
+import { twMerge } from "tailwind-merge";
+
+export const WorkOrderIcon = ({
+    className,
+    ...props
+}: ComponentProps<"svg">) => (
+    // biome-ignore lint/a11y/noSvgWithoutTitle: <Purely decorative>
+    <svg
+        fill="none"
+        viewBox="0 0 20 20"
+        xmlns="http://www.w3.org/2000/svg"
+        className={twMerge("", className)}
+        {...props}
+    >
+        <path
+            d="M6.4248 10.7999L8.80814 13.1832L13.5831 8.4082"
+            stroke="currentColor"
+            strokeMiterlimit="10"
+            strokeWidth="0.75"
+        />
+        <path
+            d="M13.1835 2.0498H17.1585V18.7498H2.8418V2.0498H6.8168"
+            stroke="currentColor"
+            strokeMiterlimit="10"
+            strokeWidth="0.75"
+        />
+        <path
+            d="M13.1831 1.25V2.84167C13.1809 3.26313 13.0125 3.6667 12.7145 3.96473C12.4164 4.26275 12.0129 4.43114 11.5914 4.43333H8.40807C7.98661 4.43114 7.58304 4.26275 7.28501 3.96473C6.98699 3.6667 6.8186 3.26313 6.81641 2.84167V1.25H13.1831Z"
+            stroke="currentColor"
+            strokeMiterlimit="10"
+            strokeWidth="0.75"
+        />
+    </svg>
+);
