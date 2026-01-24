@@ -1,5 +1,5 @@
-const Home = () => {
-    return <div>Welcome to the Home Page</div>;
-};
+import { redirect } from "next/navigation";
 
-export default Home;
+export default function RootPage() {
+    redirect("/en/who-we-serve/plant-manager");
+}
