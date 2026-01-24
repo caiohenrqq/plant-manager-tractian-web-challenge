@@ -31,8 +31,7 @@
     --size-navbar-height: 72px;
     --space-4: 16px;
     --space-8: 32px;
-    --focus-ring: 0 0 0 3px
-        color-mix(in srgb, var(--color-brand-600) 35%, transparent);
+    --focus-ring: 0 0 0 3px color-mix(in srgb, var(--color-brand-600) 35%, transparent);
 }
 
 @theme inline {
@@ -119,6 +118,14 @@ body {
         transition-duration: 150ms;
     }
 
+    @media (min-width: 640px) {
+        .sm\:text-body-sm {
+            font-size: 14px;
+            line-height: 22px;
+            font-weight: 400;
+        }
+    }
+
     @media (min-width: 1024px) {
         .lg\:text-body-md {
             font-size: 16px;
@@ -126,6 +133,7 @@ body {
             font-weight: 400;
         }
     }
+
     .animate__animated {
         animation-duration: var(--animate-duration, 1s);
         animation-fill-mode: both;
@@ -139,6 +147,7 @@ body {
         from {
             opacity: 0;
         }
+
         to {
             opacity: 1;
         }

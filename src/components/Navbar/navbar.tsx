@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
+import { CloseIcon } from "../icons/CloseIcon/close-icon";
 import { HamburgerIcon } from "../icons/HamburgerIcon/hamburger-icon";
 import { TractianLogo } from "../TractianLogo/tractian-logo";
 import { CompanyMenu } from "./Menu/Company/company-menu";
@@ -15,7 +16,6 @@ import { ResourcesMenu } from "./Menu/Resources/resources-menu";
 import { SolutionsMenu } from "./Menu/Solutions/solutions-menu";
 import { WhoWeServeMenu } from "./Menu/WhoWeServe/who-we-serve-menu";
 import { NavbarActions } from "./navbar-actions";
-import { CloseIcon } from "../icons/CloseIcon/close-icon";
 
 export const Navbar = () => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
