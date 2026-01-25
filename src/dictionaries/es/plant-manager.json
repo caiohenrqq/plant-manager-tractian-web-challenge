@@ -178,5 +178,54 @@
         "work_email_label": "Correo electrónico laboral",
         "submit_button": "Solicitar una demo",
         "success_message": "¡Hemos recibido tu solicitud!"
+    },
+    "oversight": {
+        "title": "Diseñado para una supervisión inteligente y resultados reales",
+        "tabs": [
+            {
+                "label": "Informes para Escalabilidad",
+                "title": "Muestre lo que funciona con informes creados para la visibilidad del liderazgo.",
+                "description": "Tractian rastrea as métricas que importan - desde tendencias de inactividad hasta tasas de ejecución - para que pueda demostrar valor en cada revisión.",
+                "bullets": [
+                    "Monitoree backlog, tiempo de inactividad, costos de mantenimiento, planificación financiera",
+                    "Exporte datos para auditorías, informes y justificación de presupuesto",
+                    "Use filtros por área, activo, tipo de falla o período",
+                    "Tome mejores decisiones basadas en tendencias reales de rendimiento"
+                ]
+            },
+            {
+                "label": "Supervisión Operativa",
+                "title": "Dirija la planta con claridad y control.",
+                "description": "Estandarice los procedimientos de mantenimiento, reduzca los riesgos de seguridad y esté siempre listo para las auditorías. Con Tractian, el cumplimiento ya no es un proceso secundario, está integrado en la ejecución diaria de su equipo.",
+                "bullets": [
+                    "POE y permisos de trabajo adjuntos directamente a las órdenes de trabajo e inspecciones",
+                    "Rastree tareas relacionadas con la seguridad, validaciones y acciones vencidas",
+                    "Garantice la repetibilidad y la rendición de cuentas entre equipos y turnos",
+                    "Informes automáticos de qué se hizo, cuándo y por quién",
+                    "Exporte instantáneamente registros de tareas para auditorías y revisiones de cumplimiento"
+                ]
+            },
+            {
+                "label": "Visibilidad Multi-Sitio",
+                "title": "Estandarice los esfuerzos de mantenimiento y confiabilidad en múltiples instalaciones sin aumentar la complejidad.",
+                "description": "Gestione y compare el rendimiento de activos y equipos en un solo lugar.",
+                "bullets": [
+                    "Rastree KPIs en plantas o unidades de negocio",
+                    "Unifique procesos, alertas y planificación bajo una única plataforma",
+                    "Compare la eficiencia y el tiempo de actividad entre sitios",
+                    "Aplique los aprendizajes de una instalación a otras rápidamente"
+                ]
+            },
+            {
+                "label": "Sin Brechas Laborales",
+                "title": "Anticípese a los desequilibrios de carga de trabajo y asegúrese de que su personal se centre en lo que más importa.",
+                "description": "Visualice la carga de trabajo de cada técnico o equipo. Tome decisiones basadas en datos para garantizar que no haya brechas ni equipos sobrecargados.",
+                "bullets": [
+                    "Señale brechas o cuellos de botella en su planificación",
+                    "Reduzca el estrés y mejore los resultados alineando las tareas preventivas con las prioridades reales",
+                    "Automatice la programación para que todo siga en marcha"
+                ]
+            }
+        ]
     }
 }

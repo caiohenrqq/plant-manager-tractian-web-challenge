@@ -178,5 +178,54 @@
         "work_email_label": "Work Email",
         "submit_button": "Get a demo",
         "success_message": "We received your request!"
+    },
+    "oversight": {
+        "title": "Built for smarter oversight and real results",
+        "tabs": [
+            {
+                "label": "Reports for Scalability",
+                "title": "Show what’s working with reports built for leadership visibility.",
+                "description": "Tractian tracks the metrics that matter - from downtime trends to execution rates - so you can prove value at every review.",
+                "bullets": [
+                    "Monitor backlog, downtime, maintenance costs, financial planning",
+                    "Export data for audits, reports, and budget justification",
+                    "Use filters by area, asset, failure type, or timeframe",
+                    "Make better decisions based on real performance trends"
+                ]
+            },
+            {
+                "label": "Operational Oversight",
+                "title": "Run the plant with clarity and control.",
+                "description": "Standardize maintenance procedures, reduce safety risks, and always stay ready for audits. With Tractian, compliance is no longer a side process - it’s built into your team’s daily execution.",
+                "bullets": [
+                    "SOPs and work permits attached directly to work orders and inspections",
+                    "Track safety-related tasks, validations, and overdue actions",
+                    "Ensure repeatability and accountability across teams and shifts",
+                    "Automatic reports of what was done, when, and by whom",
+                    "Instantly export task logs and records for audits and compliance reviews"
+                ]
+            },
+            {
+                "label": "Multi-Site Visibility",
+                "title": "Standardize maintenance and reliability efforts across multiple facilities without increasing complexity.",
+                "description": "Manage and compare assets and teams performance in one place.",
+                "bullets": [
+                    "Track KPIs across plants or business units",
+                    "Unify processes, alerts, and planning under a single platform",
+                    "Benchmark efficiency and uptime between sites",
+                    "Apply learnings from one facility to others quickly"
+                ]
+            },
+            {
+                "label": "No Labor Gaps",
+                "title": "Get ahead of workload imbalances and ensure your staff is focused where it matters most.",
+                "description": "Visualize each technician or team’s workload. Make data-driven decisions to ensure there are no gaps or overloaded teams.",
+                "bullets": [
+                    "Flag gaps or bottlenecks in your planning",
+                    "Reduce stress and improve results by aligning preventive tasks with real priorities",
+                    "Automate scheduling to keep things moving"
+                ]
+            }
+        ]
     }
 }

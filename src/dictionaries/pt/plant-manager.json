@@ -178,5 +178,54 @@
         "work_email_label": "E-mail corporativo",
         "submit_button": "Solicitar demonstração",
         "success_message": "Recebemos sua solicitação!"
+    },
+    "oversight": {
+        "title": "Construído para uma supervisão inteligente e resultados reais",
+        "tabs": [
+            {
+                "label": "Relatórios para Escalabilidade",
+                "title": "Mostre o que está funcionando com relatórios feitos para visibilidade da liderança.",
+                "description": "A Tractian rastreia as métricas que importam - desde tendências de inatividade até taxas de execução - para que você possa provar o valor em cada revisão.",
+                "bullets": [
+                    "Monitore backlog, downtime, custos de manutenção, planejamento financeiro",
+                    "Exporte dados para auditorias, relatórios e justificativa de orçamento",
+                    "Use filtros por área, ativo, tipo de falha ou período",
+                    "Tome melhores decisões baseadas em tendências reais de desempenho"
+                ]
+            },
+            {
+                "label": "Supervisão Operacional",
+                "title": "Comande a planta com clareza e controle.",
+                "description": "Padronize procedimentos de manutenção, reduza riscos de segurança e esteja sempre pronto para auditorias. Com a Tractian, o compliance não é mais um processo lateral - ele faz parte da execução diária do seu time.",
+                "bullets": [
+                    "Procedimentos e permissões de trabalho anexados diretamente às ordens de serviço",
+                    "Rastreie tarefas de segurança, validações e ações atrasadas",
+                    "Garanta a repetibilidade e responsabilidade entre equipes e turnos",
+                    "Relatórios automáticos do que foi feito, quando e por quem",
+                    "Exporte instantaneamente logs de tarefas e registros para auditorias"
+                ]
+            },
+            {
+                "label": "Visibilidade Multissite",
+                "title": "Padronize os esforços de manutenção e confiabilidade em várias unidades sem aumentar a complexidade.",
+                "description": "Gerencie e compare o desempenho de ativos e equipes em um só lugar.",
+                "bullets": [
+                    "Rastreie KPIs entre plantas ou unidades de negócio",
+                    "Unifique processos, alertas e planejamento sob uma única plataforma",
+                    "Faça benchmarking de eficiência e disponibilidade entre sites",
+                    "Aplique aprendizados de uma unidade para outras rapidamente"
+                ]
+            },
+            {
+                "label": "Sem Gaps de Mão de Obra",
+                "title": "Antecipe desequilíbrios de carga de trabalho e garanta que sua equipe foque no que importa.",
+                "description": "Visualize a carga de trabalho de cada técnico ou equipe. Tome decisões baseadas em dados para garantir que não haja lacunas ou equipes sobrecarregadas.",
+                "bullets": [
+                    "Sinalize lacunas ou gargalos no seu planejamento",
+                    "Reduza o estresse e melhore resultados alinhando tarefas preventivas com prioridades reais",
+                    "Automatize o agendamento para manter as coisas em movimento"
+                ]
+            }
+        ]
     }
 }
