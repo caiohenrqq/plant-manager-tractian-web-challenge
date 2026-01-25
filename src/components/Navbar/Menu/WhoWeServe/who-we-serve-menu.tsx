@@ -17,6 +17,8 @@ import { MiningMetalsIcon } from "@/components/icons/MiningMetalsIcon/mining-met
 import { OilGasIcon } from "@/components/icons/OilGasIcon/oil-gas-icon";
 import { PersonIcon } from "@/components/icons/PersonIcon/person-icon";
 
+import { MENU_STYLES } from "../menu-styles";
+
 type MenuIcon = ComponentType<{ className?: string }>;
 
 type MenuItem = {
@@ -28,6 +30,7 @@ type MenuItem = {
 
 export interface WhoWeServeMenuProps {
     currentLanguage: string;
+    dictionary: any;
 }
 
 const menuVariants = tv({
@@ -44,7 +47,7 @@ const menuVariants = tv({
         iconWrap:
             "flex h-8 w-8 items-center justify-center rounded-sm border border-neutral-200 bg-white lg:bg-transparent",
         article: "flex w-full flex-1 flex-col",
-        title: "text-slate-500 font-semibold transition-all duration-150 group-hover:text-blue-600 lg:text-slate-700 text-title-sm",
+        title: MENU_STYLES.LINK_TITLE,
         arrow: "h-3.5 w-3.5 text-blue-600 opacity-0 transition-all duration-150 group-hover:opacity-100",
     },
 });
@@ -52,27 +55,27 @@ const menuVariants = tv({
 const buildHref = (currentLanguage: string, href: string) =>
     `/${currentLanguage}${href}`;
 
-const roleItems = (currentLanguage: string): MenuItem[] => [
+const roleItems = (currentLanguage: string, dictionary: any): MenuItem[] => [
     {
-        title: "Plant Manager",
+        title: dictionary.items.plant_manager,
         href: buildHref(currentLanguage, "/who-we-serve/plant-manager"),
         Icon: PersonIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Reliability Engineer",
+        title: dictionary.items.reliability_engineer,
         href: buildHref(currentLanguage, "/who-we-serve/reliability-engineer"),
         Icon: PersonIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Maintenance Engineer",
+        title: dictionary.items.maintenance_engineer,
         href: buildHref(currentLanguage, "/who-we-serve/maintenance-engineer"),
         Icon: PersonIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Manufacturing Engineer",
+        title: dictionary.items.manufacturing_engineer,
         href: buildHref(
             currentLanguage,
             "/who-we-serve/manufacturing-engineer",
@@ -82,21 +85,21 @@ const roleItems = (currentLanguage: string): MenuItem[] => [
     },
 ];
 
-const sectorItems = (currentLanguage: string): MenuItem[] => [
+const sectorItems = (currentLanguage: string, dictionary: any): MenuItem[] => [
     {
-        title: "Automotive & Parts ",
+        title: dictionary.items.automotive_parts,
         href: buildHref(currentLanguage, "/industry/automotive"),
         Icon: AutomotivePartsIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Chemicals",
+        title: dictionary.items.chemicals,
         href: buildHref(currentLanguage, "/industry/chemical"),
         Icon: ChemicalsIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Facilities",
+        title: dictionary.items.facilities,
         href: buildHref(
             currentLanguage,
             "/industry/facilities-maintenance-software",
@@ -105,7 +108,7 @@ const sectorItems = (currentLanguage: string): MenuItem[] => [
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Fleet",
+        title: dictionary.items.fleet,
         href: buildHref(
             currentLanguage,
             "/industry/fleet-maintenance-software",
@@ -114,13 +117,13 @@ const sectorItems = (currentLanguage: string): MenuItem[] => [
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Food & Beverage",
+        title: dictionary.items.food_beverage,
         href: buildHref(currentLanguage, "/industry/food-and-beverage"),
         Icon: FoodBeverageIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Heavy Equipment",
+        title: dictionary.items.heavy_equipment,
         href: buildHref(
             currentLanguage,
             "/industry/heavy-equipment-maintenance-software",
@@ -129,7 +132,7 @@ const sectorItems = (currentLanguage: string): MenuItem[] => [
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Manufacturing",
+        title: dictionary.items.manufacturing,
         href: buildHref(
             currentLanguage,
             "/industry/manufacturing-maintenance-software",
@@ -138,19 +141,19 @@ const sectorItems = (currentLanguage: string): MenuItem[] => [
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Mills & Agriculture",
+        title: dictionary.items.mills_agriculture,
         href: buildHref(currentLanguage, "/industry/mills-and-agriculture"),
         Icon: MillsAgricultureIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Mining & Metals ",
+        title: dictionary.items.mining_metals,
         href: buildHref(currentLanguage, "/industry/mining-sector"),
         Icon: MiningMetalsIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Oil & Gas",
+        title: dictionary.items.oil_gas,
         href: buildHref(
             currentLanguage,
             "/industry/oil-gas-maintenance-software",
@@ -160,7 +163,10 @@ const sectorItems = (currentLanguage: string): MenuItem[] => [
     },
 ];
 
-const WhoWeServeMenu = ({ currentLanguage }: WhoWeServeMenuProps) => {
+const WhoWeServeMenu = ({
+    currentLanguage,
+    dictionary,
+}: WhoWeServeMenuProps) => {
     const {
         root,
         overlay,
@@ -177,8 +183,8 @@ const WhoWeServeMenu = ({ currentLanguage }: WhoWeServeMenuProps) => {
         arrow,
     } = menuVariants();
 
-    const roles = roleItems(currentLanguage);
-    const sectors = sectorItems(currentLanguage);
+    const roles = roleItems(currentLanguage, dictionary);
+    const sectors = sectorItems(currentLanguage, dictionary);
 
     const renderItem = (item: MenuItem) => (
         <Link key={item.href} className={link()} href={item.href}>
@@ -206,7 +212,7 @@ const WhoWeServeMenu = ({ currentLanguage }: WhoWeServeMenuProps) => {
             <div className={container()}>
                 <div className={columns()}>
                     <div className={`${column()} max-w-[25%]`}>
-                        <p className={heading()}>By Role</p>
+                        <p className={heading()}>{dictionary.by_role}</p>
 
                         <div className={roleList()}>
                             {roles.map((item) => renderItem(item))}
@@ -214,7 +220,7 @@ const WhoWeServeMenu = ({ currentLanguage }: WhoWeServeMenuProps) => {
                     </div>
 
                     <div className={column()}>
-                        <p className={heading()}>By Sector</p>
+                        <p className={heading()}>{dictionary.by_sector}</p>
 
                         <div className={sectorGrid()}>
                             {sectors.map((item) => renderItem(item))}

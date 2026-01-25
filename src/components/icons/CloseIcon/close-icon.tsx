@@ -11,7 +11,7 @@ export const CloseIcon = ({ className }: CloseIconProps) => {
             viewBox="0 0 18 18"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            className={twMerge("h-4 w-4", className)}
+            className={twMerge("h-4 w-4 text-slate-500", className)}
         >
             <path
                 d="M1 1L17 17M1 1L17 17"

@@ -11,6 +11,8 @@ import { HoverArrowIcon } from "@/components/icons/HoverArrowIcon/hover-arrow-ic
 import { ReferralsIcon } from "@/components/icons/ReferralsIcon/referrals-icon";
 import { TrustCenterIcon } from "@/components/icons/TrustCenterIcon/trust-center-icon";
 
+import { MENU_STYLES } from "../menu-styles";
+
 type MenuIcon = ComponentType<{ className?: string }>;
 
 type CompanyImageItem = {
@@ -29,11 +31,11 @@ type CompanyLinkItem = {
 
 export interface CompanyMenuProps {
     currentLanguage: string;
+    dictionary: any;
 }
 
 const menuVariants = tv({
     slots: {
-        // IMPORTANT: this component renders ONLY the 970px box (like Resources)
         container:
             "relative z-30 mx-auto w-full max-w-[970px] bg-slate-50 px-8 h-[274px] py-8",
         columns: "flex h-full w-full gap-4 lg:justify-between",
@@ -41,7 +43,7 @@ const menuVariants = tv({
             "animate__animated animate__fadeIn animate__fast flex w-full flex-col gap-6 border-l border-slate-300 pl-4",
         rightColumn:
             "animate__animated animate__fadeIn animate__fast flex w-[40%] flex-col gap-6 border-l border-slate-300 pl-4",
-        heading: "text-slate-500 text-body-sm lg:text-body-md",
+        heading: "text-slate-500 text-body-sm! lg:text-body-md!",
         cardsWrap: "flex w-full flex-col gap-4 lg:flex-row",
         cardLink:
             "group ml-4 flex flex-row items-center gap-4 lg:ml-0 lg:w-[186px] lg:flex-col lg:items-start lg:gap-3",
@@ -49,13 +51,13 @@ const menuVariants = tv({
         cardImage:
             "h-[90px] w-[160px] rounded-sm object-cover transition-all duration-200 group-hover:brightness-95 lg:h-[110px] lg:w-[186px]",
         cardArticle: "flex w-full flex-1 flex-col",
-        cardTitle: "font-medium text-slate-500 text-title-md lg:text-slate-700",
+        cardTitle: "!font-medium text-slate-500 text-body-md lg:text-slate-700",
         list: "flex w-full flex-col gap-4",
         link: "group flex w-full items-center gap-2",
         iconWrap:
             "flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-neutral-200 bg-white lg:bg-transparent",
         article: "flex w-full flex-1 flex-col",
-        title: "text-slate-500 transition-all duration-150 group-hover:text-blue-600 lg:font-semibold lg:text-slate-700 text-title-sm",
+        title: MENU_STYLES.LINK_TITLE,
         arrow: "h-3.5 w-3.5 text-blue-600 opacity-0 transition-all duration-150 group-hover:opacity-100",
     },
 });
@@ -63,7 +65,10 @@ const menuVariants = tv({
 const buildHref = (currentLanguage: string, href: string) =>
     href.startsWith("http") ? href : `/${currentLanguage}${href}`;
 
-export const CompanyMenu = ({ currentLanguage }: CompanyMenuProps) => {
+export const CompanyMenu = ({
+    currentLanguage,
+    dictionary,
+}: CompanyMenuProps) => {
     const {
         container,
         columns,
@@ -86,19 +91,19 @@ export const CompanyMenu = ({ currentLanguage }: CompanyMenuProps) => {
 
     const aboutItems: CompanyImageItem[] = [
         {
-            title: "About Us",
+            title: dictionary.items.about_us,
             href: "/about",
             imageAlt: "About Us",
             imageSrc: "/company-menu/about.avif",
         },
         {
-            title: "Careers",
+            title: dictionary.items.careers,
             href: "https://careers.tractian.com/",
             imageAlt: "Careers",
             imageSrc: "/company-menu/careers.avif",
         },
         {
-            title: "Newsroom",
+            title: dictionary.items.newsroom,
             href: "/press",
             imageAlt: "Newsroom",
             imageSrc: "/company-menu/newsroom.avif",
@@ -107,19 +112,19 @@ export const CompanyMenu = ({ currentLanguage }: CompanyMenuProps) => {
 
     const otherItems: CompanyLinkItem[] = [
         {
-            title: "Contact Us",
+            title: dictionary.items.contact_us,
             href: "/contact",
             Icon: ContactUsIcon,
             iconClassName: "text-icon-subtle",
         },
         {
-            title: "Referrals",
+            title: dictionary.items.referrals,
             href: "/referrals",
             Icon: ReferralsIcon,
             iconClassName: "text-icon-subtle",
         },
         {
-            title: "Trust Center",
+            title: dictionary.items.trust_center,
             href: "https://trust.tractian.com/",
             Icon: TrustCenterIcon,
             iconClassName: "text-icon-subtle",
@@ -130,7 +135,7 @@ export const CompanyMenu = ({ currentLanguage }: CompanyMenuProps) => {
         <div className={container()}>
             <div className={columns()}>
                 <div className={leftColumn()}>
-                    <p className={heading()}>About Tractian</p>
+                    <p className={heading()}>{dictionary.about_tractian}</p>
 
                     <div className={cardsWrap()}>
                         {aboutItems.map((item) => (
@@ -160,7 +165,7 @@ export const CompanyMenu = ({ currentLanguage }: CompanyMenuProps) => {
                 </div>
 
                 <div className={rightColumn()}>
-                    <p className={heading()}>Others</p>
+                    <p className={heading()}>{dictionary.others}</p>
 
                     <div className={list()}>
                         {otherItems.map((item) => (

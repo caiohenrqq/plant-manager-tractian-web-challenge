@@ -5,6 +5,9 @@ import { twMerge } from "tailwind-merge";
 import { tv, type VariantProps } from "tailwind-variants";
 import { ChevronDown } from "../icons/ChevronDownIcon/chevron-down-icon";
 import { GlobeIcon } from "../icons/GlobeIcon/globe-icon";
+import { FlagBrazilIcon } from "../icons/FlagBrazilIcon/flag-brazil-icon";
+import { FlagMexicoIcon } from "../icons/FlagMexicoIcon/flag-mexico-icon";
+import { FlagUSAIcon } from "../icons/FlagUSAIcon/flag-usa-icon";
 
 const languageSelectorVariants = tv({
     slots: {
@@ -23,11 +26,11 @@ const languageSelectorVariants = tv({
         chevron:
             "pointer-events-none h-4 w-4 text-slate-500 transition-transform hover:text-blue-600 group-hover:text-blue-600 lg:h-3 lg:w-3",
         content: [
-            "absolute left-0 top-10 z-[1000]",
-            "flex w-full flex-col items-center",
+            "absolute left-0 top-8 z-[1000]",
+            "flex w-full flex-col items-center text-slate-500!",
             "rounded-sm border border-slate-300 bg-slate-50 p-2",
             "text-slate-500 transition-opacity duration-default ease-in-out text-body-sm",
-            "lg:left-3 lg:top-8 lg:w-auto lg:border-2",
+            "lg:left-3 lg:top-10 lg:w-auto lg:border-2",
             "xl:text-body-md",
         ].join(" "),
         item: [
@@ -36,14 +39,21 @@ const languageSelectorVariants = tv({
             "lg:py-2 lg:text-body-sm",
         ].join(" "),
         itemLabel: "whitespace-nowrap text-body-sm cursor-pointer",
+
+        mobileListWrap:
+            "animate__animated animate__fadeIn mt-2 w-full px-4 lg:hidden",
+        mobileItem:
+            "flex w-full items-center gap-x-4 rounded-sm px-2 py-2 text-body-md lg:text-body-sm hover:bg-slate-100",
+        mobileItemLabel: "text-slate-500! text-body-sm",
+        mobileFlag: "h-3 w-4",
+        mobileFlagWide: "h-4 w-5",
     },
     variants: {
         isMobile: {
             true: {
-                root: "w-full py-0",
+                root: "w-full py-4",
                 trigger: "px-4 py-3",
                 label: "lg:hidden",
-                content: "static left-auto top-auto mt-2 w-full lg:border-0",
             },
             false: {},
         },
@@ -60,6 +70,12 @@ const languages = [
 ] as const;
 
 type LanguageCode = (typeof languages)[number]["code"];
+
+const LanguageFlag = ({ code }: { code: LanguageCode }) => {
+    if (code === "pt") return <FlagBrazilIcon className="h-3 w-4" />;
+    if (code === "en") return <FlagUSAIcon className="h-3 w-4" />;
+    return <FlagMexicoIcon className="h-4 w-5" />;
+};
 
 export interface LanguageSelectorProps
     extends ComponentProps<"div">,
@@ -88,6 +104,10 @@ export const LanguageSelector = ({
         content,
         item,
         itemLabel,
+
+        mobileListWrap,
+        mobileItem,
+        mobileItemLabel,
     } = languageSelectorVariants({ isMobile });
 
     const currentLanguage =
@@ -116,6 +136,10 @@ export const LanguageSelector = ({
             window.removeEventListener("keydown", handleKeyDown);
         };
     }, [isOpen]);
+
+    const goToLocale = (code: LanguageCode) => {
+        window.location.href = `/${code}`;
+    };
 
     return (
         <div
@@ -146,37 +170,80 @@ export const LanguageSelector = ({
                 />
             </button>
 
-            {isOpen && (
-                <div
-                    id={listboxId}
-                    role="listbox"
-                    aria-label="Language options"
-                    className={content()}
-                >
-                    {languages.map((language) => {
-                        const isCurrent =
-                            language.code === (currentLocale as LanguageCode);
+            {/* MOBILE: match original (separate block below trigger) */}
+            {isMobile ? (
+                isOpen ? (
+                    <div className={mobileListWrap()}>
+                        {languages.map((language) => {
+                            const isCurrent =
+                                language.code ===
+                                (currentLocale as LanguageCode);
 
-                        return (
-                            <button
-                                key={language.code}
-                                type="button"
-                                className={twMerge(
-                                    item(),
-                                    isCurrent
-                                        ? "bg-slate-200 hover:bg-slate-200"
-                                        : "",
-                                )}
-                                onClick={() => {
-                                    setIsOpen(false);
-                                    window.location.href = `/${language.code}`;
-                                }}
-                            >
-                                <p className={itemLabel()}>{language.label}</p>
-                            </button>
-                        );
-                    })}
-                </div>
+                            return (
+                                <button
+                                    key={language.code}
+                                    type="button"
+                                    aria-label="Select Language Button"
+                                    className={twMerge(
+                                        mobileItem(),
+                                        isCurrent
+                                            ? "cursor-default bg-slate-200 hover:bg-slate-200"
+                                            : "",
+                                    )}
+                                    onClick={() => {
+                                        if (isCurrent) return;
+                                        setIsOpen(false);
+                                        goToLocale(language.code);
+                                    }}
+                                >
+                                    <figure>
+                                        <LanguageFlag code={language.code} />
+                                    </figure>
+                                    <p className={mobileItemLabel()}>
+                                        {language.label}
+                                    </p>
+                                </button>
+                            );
+                        })}
+                    </div>
+                ) : null
+            ) : (
+                /* DESKTOP: keep existing behavior */
+                isOpen && (
+                    <div
+                        id={listboxId}
+                        role="listbox"
+                        aria-label="Language options"
+                        className={content()}
+                    >
+                        {languages.map((language) => {
+                            const isCurrent =
+                                language.code ===
+                                (currentLocale as LanguageCode);
+
+                            return (
+                                <button
+                                    key={language.code}
+                                    type="button"
+                                    className={twMerge(
+                                        item(),
+                                        isCurrent
+                                            ? "bg-slate-200 hover:bg-slate-200"
+                                            : "",
+                                    )}
+                                    onClick={() => {
+                                        setIsOpen(false);
+                                        goToLocale(language.code);
+                                    }}
+                                >
+                                    <p className={itemLabel()}>
+                                        {language.label}
+                                    </p>
+                                </button>
+                            );
+                        })}
+                    </div>
+                )
             )}
         </div>
     );

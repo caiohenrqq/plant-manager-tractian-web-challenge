@@ -10,14 +10,18 @@ import { HamburgerIcon } from "../icons/HamburgerIcon/hamburger-icon";
 import { TractianLogo } from "../TractianLogo/tractian-logo";
 import { CompanyMenu } from "./Menu/Company/company-menu";
 import { DesktopMenu } from "./Menu/desktop-menu";
-import { MobileMenu } from "./Menu/mobile-menu";
+import { MobileMenu } from "./Mobile/MobileMenu";
 import { PricingMenu } from "./Menu/Pricing/pricing-menu";
 import { ResourcesMenu } from "./Menu/Resources/resources-menu";
 import { SolutionsMenu } from "./Menu/Solutions/solutions-menu";
 import { WhoWeServeMenu } from "./Menu/WhoWeServe/who-we-serve-menu";
 import { NavbarActions } from "./navbar-actions";
 
-export const Navbar = () => {
+interface NavbarProps {
+    dictionary: any;
+}
+
+export const Navbar = ({ dictionary }: NavbarProps) => {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const [openDropdown, setOpenDropdown] = useState<string | null>(null);
     const navbarRef = useRef<HTMLDivElement>(null);
@@ -87,6 +91,7 @@ export const Navbar = () => {
                             <DesktopMenu
                                 openDropdown={openDropdown}
                                 onToggle={handleDropdownToggle}
+                                dictionary={dictionary}
                             />
                         </div>
 
@@ -106,42 +111,58 @@ export const Navbar = () => {
                         </Link>
 
                         <Button
+                            type="button"
                             variant="ghost"
-                            className="h-10 w-10 p-0 text-brand-600 hover:bg-transparent"
                             aria-label={
-                                isMobileMenuOpen ? "Close menu" : "Open menu"
+                                isMobileMenuOpen ? "Close Menu" : "Open Menu"
                             }
                             onClick={() =>
                                 setIsMobileMenuOpen((value) => !value)
                             }
+                            className="flex h-10 w-10 items-center justify-center p-0 hover:bg-transparent"
                         >
                             {isMobileMenuOpen ? (
-                                <CloseIcon className="size-6" />
+                                <CloseIcon className="h-4 w-4 text-slate-500" />
                             ) : (
-                                <HamburgerIcon className="text-blue-600" />
+                                <HamburgerIcon className="h-6 w-6 text-blue-600" />
                             )}
                         </Button>
                     </div>
                 </div>
 
                 {isSolutionsOpen ? (
-                    <SolutionsMenu currentLanguage={currentLanguage} />
+                    <SolutionsMenu
+                        currentLanguage={currentLanguage}
+                        dictionary={dictionary.solutions}
+                    />
                 ) : null}
 
                 {isWhoWeServeOpen ? (
-                    <WhoWeServeMenu currentLanguage={currentLanguage} />
+                    <WhoWeServeMenu
+                        currentLanguage={currentLanguage}
+                        dictionary={dictionary.who_we_serve}
+                    />
                 ) : null}
 
                 {isResourcesOpen ? (
-                    <ResourcesMenu currentLanguage={currentLanguage} />
+                    <ResourcesMenu
+                        currentLanguage={currentLanguage}
+                        dictionary={dictionary.resources}
+                    />
                 ) : null}
 
                 {isCompanyOpen ? (
-                    <CompanyMenu currentLanguage={currentLanguage} />
+                    <CompanyMenu
+                        currentLanguage={currentLanguage}
+                        dictionary={dictionary.company}
+                    />
                 ) : null}
 
                 {isPricingOpen ? (
-                    <PricingMenu currentLanguage={currentLanguage} />
+                    <PricingMenu
+                        currentLanguage={currentLanguage}
+                        dictionary={dictionary.pricing}
+                    />
                 ) : null}
 
                 <MobileMenu
@@ -150,6 +171,7 @@ export const Navbar = () => {
                     currentLanguage={currentLanguage}
                     openDropdown={openDropdown}
                     onToggleDropdown={handleDropdownToggle}
+                    dictionary={dictionary}
                 />
             </nav>
         </header>

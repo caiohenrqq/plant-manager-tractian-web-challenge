@@ -25,6 +25,8 @@ import { UtilityAnalyticsIcon } from "@/components/icons/UtilityAnalyticsIcon/ut
 import { VibrationSensorIcon } from "@/components/icons/VibrationSensorIcon/vibration-sensor-icon";
 import { WorkOrderIcon } from "@/components/icons/WorkOrderIcon/work-order-icon";
 
+import { MENU_STYLES } from "../menu-styles";
+
 interface SolutionItem {
     title: string;
     description: string;
@@ -39,6 +41,7 @@ interface SolutionCategory {
 
 export interface SolutionsMenuProps {
     currentLanguage: string;
+    dictionary: any;
 }
 
 const menuVariants = tv({
@@ -54,121 +57,47 @@ const menuVariants = tv({
         iconWrap:
             "flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-neutral-200 bg-white lg:bg-transparent",
         article: "flex w-full flex-1 flex-col",
-        titleLg:
-            "text-slate-500 transition-all duration-150 group-hover:text-blue-600 lg:font-semibold text-title-lg",
-        titleSm:
-            "text-slate-500 transition-all duration-150 group-hover:text-blue-600 lg:font-semibold text-title-sm",
+        titleLg: MENU_STYLES.LINK_TITLE_LG,
+        titleSm: MENU_STYLES.LINK_TITLE,
         arrow: "h-3.5 w-3.5 text-blue-600 opacity-0 transition-all duration-150 group-hover:opacity-100",
-        desc: "text-tag",
+        desc: MENU_STYLES.DESCRIPTION,
     },
 });
 
 const buildHref = (currentLanguage: string, href: string) =>
     `/${currentLanguage}${href}`;
 
-const solutionsData = (currentLanguage: string) => ({
+const solutionsData = (currentLanguage: string, dictionary: any) => ({
     condition_monitoring: {
-        title: "Tractian Condition Monitoring",
-        items: [
-            {
-                title: "Vibration Sensor & Analysis",
-                description:
-                    "All the tools you need to remotely monitor machine health.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "AI Failure Detection",
-                description: "Spot issues early, trigger automatic alerts.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Reliability & Root Cause Analysis",
-                description:
-                    "Get to the why faster, build your reliability program.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Downtime Prevention & Reporting",
-                description:
-                    "Uncover failure trends, act before breakdowns happen.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Sensor Specifications",
-                description:
-                    "Monitor real-time vibration, temperature, runtime, and RPM.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-        ],
+        title: dictionary.condition_monitoring.title,
+        href: buildHref(currentLanguage, "/#"),
+        items: dictionary.condition_monitoring.items.map((item: any) => ({
+            ...item,
+            href: buildHref(currentLanguage, item.href),
+        })),
     },
     cmms: {
-        title: "Tractian CMMS",
-        items: [
-            {
-                title: "Troubleshooting & SOPs",
-                description: "Guide technicians with smart SOPs and checklists.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Work Order Management",
-                description:
-                    "Plan, assign, and track every work order in one place.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Parts Inventory Management",
-                description:
-                    "Track critical parts and link them to maintenance tasks.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Preventive Maintenance",
-                description:
-                    "Automate tasks, prevent failures, and cut downtime.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Integrations",
-                description:
-                    "Connect Tractian with ERPs, sensors, and data systems.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-        ],
+        title: dictionary.cmms.title,
+        href: buildHref(currentLanguage, "/#"),
+        items: dictionary.cmms.items.map((item: any) => ({
+            ...item,
+            href: buildHref(currentLanguage, item.href),
+        })),
     },
     oee: {
-        title: "Tractian OEE",
-        items: [
-            {
-                title: "AI Production Tracking",
-                description:
-                    "Get status of production, lines, stations with live insights.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Operator Performance",
-                description: "Connect and empower the frontline.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Digitized Quality",
-                description: "Take quality forms and measurements digital.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Custom Dashboards",
-                description: "Drive operations with real-time data reports.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-            {
-                title: "Utility & Process Analytics",
-                description: "Analyze energy consumption and process metrics.",
-                href: buildHref(currentLanguage, "/#"),
-            },
-        ],
+        title: dictionary.oee.title,
+        href: buildHref(currentLanguage, "/#"),
+        items: dictionary.oee.items.map((item: any) => ({
+            ...item,
+            href: buildHref(currentLanguage, item.href),
+        })),
     },
 });
 
-export const SolutionsMenu = ({ currentLanguage }: SolutionsMenuProps) => {
+export const SolutionsMenu = ({
+    currentLanguage,
+    dictionary,
+}: SolutionsMenuProps) => {
     const {
         root,
         overlay,
@@ -186,7 +115,7 @@ export const SolutionsMenu = ({ currentLanguage }: SolutionsMenuProps) => {
         desc,
     } = menuVariants();
 
-    const data = solutionsData(currentLanguage);
+    const data = solutionsData(currentLanguage, dictionary);
 
     const conditionMonitoringItemIcons: ElementType[] = [
         VibrationSensorIcon,

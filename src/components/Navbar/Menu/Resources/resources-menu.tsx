@@ -17,6 +17,8 @@ import { SopsIcon } from "@/components/icons/SopsIcon/sops-icon";
 import { TemplatesIcon } from "@/components/icons/TemplatesIcon/templates-icon";
 import { TractianAcademyIcon } from "@/components/icons/TractianAcademyIcon/tractian-academy-icon";
 
+import { MENU_STYLES } from "../menu-styles";
+
 type MenuIcon = ComponentType<{ className?: string }>;
 
 type MenuItem = {
@@ -28,6 +30,7 @@ type MenuItem = {
 
 export interface ResourcesMenuProps {
     currentLanguage: string;
+    dictionary: any;
 }
 
 const menuVariants = tv({
@@ -35,7 +38,7 @@ const menuVariants = tv({
         root: "absolute left-0 top-full z-30 w-full",
         overlay: "absolute inset-0 h-full w-full",
         container:
-            "relative mx-auto h-[254px] w-full max-w-[970px] bg-[#f8fafc] px-8 pb-12 pt-8 text-[#334155] leading-6",
+            "relative mx-auto h-[254px] w-full max-w-[970px] bg-[#f8fafc] px-8 pb-12 pt-8 text-[#334155]",
         columns: "flex w-full gap-4 lg:justify-between",
         column: "animate__animated animate__fadeIn animate__fast flex w-full flex-col gap-6 border-l border-slate-300 pl-4",
         heading: "text-slate-500 text-body-sm",
@@ -45,7 +48,7 @@ const menuVariants = tv({
         iconWrap:
             "flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-neutral-200 bg-white lg:bg-transparent",
         article: "flex w-full flex-1 flex-col",
-        title: "text-slate-500 transition-all duration-150 group-hover:text-blue-600 lg:font-semibold lg:text-slate-700 text-title-sm",
+        title: MENU_STYLES.LINK_TITLE,
         arrow: "h-3.5 w-3.5 text-blue-600 opacity-0 transition-all duration-150 group-hover:opacity-100",
         rightColumn: "w-full max-w-[30%]",
     },
@@ -54,33 +57,36 @@ const menuVariants = tv({
 const buildHref = (currentLanguage: string, href: string) =>
     `/${currentLanguage}${href}`;
 
-const resourcesCenterItems = (currentLanguage: string): MenuItem[] => [
+const resourcesCenterItems = (
+    currentLanguage: string,
+    dictionary: any,
+): MenuItem[] => [
     {
-        title: "Case Studies",
+        title: dictionary.items.case_studies,
         href: buildHref(currentLanguage, "/case-studies"),
         Icon: CaseStudiesIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Ebooks",
+        title: dictionary.items.ebooks,
         href: buildHref(currentLanguage, "/resources"),
         Icon: EbooksIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Blog",
+        title: dictionary.items.blog,
         href: buildHref(currentLanguage, "/blog"),
         Icon: BlogIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Templates",
+        title: dictionary.items.templates,
         href: buildHref(currentLanguage, "/resources"),
         Icon: TemplatesIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Calculators",
+        title: dictionary.items.calculators,
         href: buildHref(
             currentLanguage,
             "/resources/calculators/maintenance-calculators",
@@ -89,47 +95,50 @@ const resourcesCenterItems = (currentLanguage: string): MenuItem[] => [
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Events & Webinars",
+        title: dictionary.items.events_webinars,
         href: buildHref(currentLanguage, "/events/hub"),
         Icon: EventsWebinarsIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "SOPs",
+        title: dictionary.items.sops,
         href: buildHref(currentLanguage, "/assets"),
         Icon: SopsIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "ChatGPT Plugins",
+        title: dictionary.items.chatgpt_plugins,
         href: buildHref(currentLanguage, "/resources/ai-agents"),
         Icon: ChatgptPluginsIcon,
         iconClassName: "text-icon-subtle",
     },
 ];
 
-const customerHubItems = (): MenuItem[] => [
+const customerHubItems = (dictionary: any): MenuItem[] => [
     {
-        title: "Product Updates",
+        title: dictionary.items.product_updates,
         href: "https://releases.tractian.com/",
         Icon: ProductUpdatesIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Tractian Academy",
+        title: dictionary.items.tractian_academy,
         href: "https://academy.tractian.com/en",
         Icon: TractianAcademyIcon,
         iconClassName: "text-icon-subtle",
     },
     {
-        title: "Help Center",
+        title: dictionary.items.help_center,
         href: "https://faq.tractian.com/en/",
         Icon: HelpCenterIcon,
         iconClassName: "text-icon-subtle",
     },
 ];
 
-export const ResourcesMenu = ({ currentLanguage }: ResourcesMenuProps) => {
+export const ResourcesMenu = ({
+    currentLanguage,
+    dictionary,
+}: ResourcesMenuProps) => {
     const {
         root,
         overlay,
@@ -147,8 +156,8 @@ export const ResourcesMenu = ({ currentLanguage }: ResourcesMenuProps) => {
         rightColumn,
     } = menuVariants();
 
-    const resources = resourcesCenterItems(currentLanguage);
-    const customerHub = customerHubItems();
+    const resources = resourcesCenterItems(currentLanguage, dictionary);
+    const customerHub = customerHubItems(dictionary);
 
     const renderItem = (item: MenuItem) => (
         <Link key={item.title} className={link()} href={item.href}>
@@ -176,14 +185,14 @@ export const ResourcesMenu = ({ currentLanguage }: ResourcesMenuProps) => {
             <div className={container()}>
                 <div className={columns()}>
                     <div className={column()}>
-                        <p className={heading()}>Resources Center</p>
+                        <p className={heading()}>{dictionary.resources_center}</p>
                         <div className={grid()}>
                             {resources.map((item) => renderItem(item))}
                         </div>
                     </div>
 
                     <div className={`${column()} ${rightColumn()}`}>
-                        <p className={heading()}>Customer Hub</p>
+                        <p className={heading()}>{dictionary.customer_hub}</p>
                         <div className={list()}>
                             {customerHub.map((item) => renderItem(item))}
                         </div>

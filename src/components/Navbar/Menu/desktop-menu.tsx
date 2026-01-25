@@ -5,9 +5,14 @@ import { NAV_LINKS } from "../navbar.constants";
 interface DesktopMenuProps {
     openDropdown: string | null;
     onToggle: (name: string) => void;
+    dictionary: any;
 }
 
-export const DesktopMenu = ({ openDropdown, onToggle }: DesktopMenuProps) => {
+export const DesktopMenu = ({
+    openDropdown,
+    onToggle,
+    dictionary,
+}: DesktopMenuProps) => {
     return (
         <div
             data-slot="navbar-links"
@@ -15,6 +20,7 @@ export const DesktopMenu = ({ openDropdown, onToggle }: DesktopMenuProps) => {
         >
             {NAV_LINKS.map((link) => {
                 const isOpen = openDropdown === link.name;
+                const linkName = dictionary.links[link.key];
 
                 return (
                     <div
@@ -25,13 +31,13 @@ export const DesktopMenu = ({ openDropdown, onToggle }: DesktopMenuProps) => {
                         {link.hasDropdown ? (
                             <button
                                 type="button"
-                                aria-label={`Open ${link.name} menu`}
+                                aria-label={`Open ${linkName} menu`}
                                 aria-expanded={isOpen}
                                 onClick={() => onToggle(link.name)}
                                 className="group flex cursor-pointer items-center gap-x-2"
                             >
                                 <p className="select-none font-medium text-slate-500 transition-colors hover:text-blue-600 group-hover:text-blue-600 group-aria-expanded:text-blue-600">
-                                    {link.name}
+                                    {linkName}
                                 </p>
 
                                 <ChevronDown
@@ -43,7 +49,7 @@ export const DesktopMenu = ({ openDropdown, onToggle }: DesktopMenuProps) => {
                                 href={link.href}
                                 className="select-none font-medium text-slate-500 transition-colors hover:text-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
                             >
-                                {link.name}
+                                {linkName}
                             </Link>
                         )}
                     </div>

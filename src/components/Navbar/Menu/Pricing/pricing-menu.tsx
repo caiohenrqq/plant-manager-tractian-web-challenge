@@ -9,6 +9,8 @@ import { CmmsIcon } from "@/components/icons/CmmsIcon/cmms-icon";
 import { ConditionMonitoringIcon } from "@/components/icons/ConditionMonitoringIcon/condition-monitoring-icon";
 import { HoverArrowIcon } from "@/components/icons/HoverArrowIcon/hover-arrow-icon";
 
+import { MENU_STYLES } from "../menu-styles";
+
 type MenuIcon = ComponentType<{ className?: string }>;
 
 type PricingItem = {
@@ -20,6 +22,7 @@ type PricingItem = {
 
 export interface PricingMenuProps {
     currentLanguage: string;
+    dictionary: any;
 }
 
 const menuVariants = tv({
@@ -32,7 +35,7 @@ const menuVariants = tv({
         iconWrap:
             "flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-neutral-200 bg-white lg:bg-transparent",
         article: "flex w-full flex-1 flex-col",
-        title: "text-slate-500 transition-all duration-150 group-hover:text-blue-600 lg:font-semibold lg:text-slate-700 text-title-sm",
+        title: MENU_STYLES.LINK_TITLE,
         arrow: "h-3.5 w-3.5 text-blue-600 opacity-0 transition-all duration-150 group-hover:opacity-100",
     },
 });
@@ -40,7 +43,10 @@ const menuVariants = tv({
 const buildHref = (currentLanguage: string, href: string) =>
     href.startsWith("http") ? href : `/${currentLanguage}${href}`;
 
-export const PricingMenu = ({ currentLanguage }: PricingMenuProps) => {
+export const PricingMenu = ({
+    currentLanguage,
+    dictionary,
+}: PricingMenuProps) => {
     const {
         container,
         columns,
@@ -54,13 +60,13 @@ export const PricingMenu = ({ currentLanguage }: PricingMenuProps) => {
 
     const pricingItems: PricingItem[] = [
         {
-            title: "Condition Monitoring",
+            title: dictionary.items.condition_monitoring,
             href: "/smart-trac/sensor-pricing",
             Icon: ConditionMonitoringIcon,
             iconClassName: "text-icon-subtle",
         },
         {
-            title: "CMMS Software",
+            title: dictionary.items.cmms_software,
             href: "/solutions/cmms/pricing",
             Icon: CmmsIcon,
             iconClassName: "text-icon-subtle",
