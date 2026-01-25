@@ -44,7 +44,7 @@ const menuVariants = tv({
             "animate__animated animate__fadeIn animate__fast flex w-full flex-col gap-6 border-l border-slate-300 pl-4",
         rightColumn:
             "animate__animated animate__fadeIn animate__fast flex w-[40%] flex-col gap-6 border-l border-slate-300 pl-4",
-        heading: "text-slate-500 text-body-sm! lg:text-body-md!",
+        heading: "text-slate-500! text-body-sm! lg:text-body-md!",
         cardsWrap: "flex w-full flex-col gap-4 lg:flex-row",
         cardLink:
             "group ml-4 flex flex-row items-center gap-4 lg:ml-0 lg:w-[186px] lg:flex-col lg:items-start lg:gap-3",

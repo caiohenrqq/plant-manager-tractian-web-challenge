@@ -41,7 +41,7 @@ const menuVariants = tv({
             "relative mx-auto h-[254px] w-full max-w-[970px] bg-[#f8fafc] px-8 pb-12 pt-8 text-[#334155]",
         columns: "flex w-full gap-4 lg:justify-between",
         column: "animate__animated animate__fadeIn animate__fast flex w-full flex-col gap-6 border-l border-slate-300 pl-4",
-        heading: "text-slate-500 text-body-sm",
+        heading: "text-slate-500! text-body-sm",
         grid: "grid w-full grid-cols-3 gap-4",
         list: "flex w-full flex-col gap-4",
         link: "group flex w-full items-center gap-2",
