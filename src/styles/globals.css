@@ -44,6 +44,18 @@
     }
 }
 
+@utility text-title-xs {
+    font-family: var(--font-inter-tight);
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 400;
+
+    @media (min-width: 1024px) {
+        font-size: 20px;
+        line-height: 28px;
+    }
+}
+
 @utility text-body-lg {
     font-size: 18px;
     line-height: 28px;
@@ -92,6 +104,10 @@
         --animate-duration: 800ms;
     }
 
+    .animate__slow {
+        --animate-duration: 2s;
+    }
+
     .animate__fadeIn {
         animation-name: animate__fadeIn;
     }
@@ -112,6 +128,7 @@
         }
     }
 }
+
 
 :root {
     --color-background: #ffffff;
