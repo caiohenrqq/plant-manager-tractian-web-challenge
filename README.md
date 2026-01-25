@@ -65,6 +65,7 @@ Key areas:
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Biome](https://biomejs.dev/)
+- @headlessui/react & react-international-phone on the demo form.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
