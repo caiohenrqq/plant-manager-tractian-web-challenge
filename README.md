@@ -110,12 +110,25 @@ pnpm lint       # run Biome checks
 pnpm format     # format code with Biome
 ```
 
-Project structure highlights:
+Project structure:
 
-- src/app: Next.js app routes and layouts
-- src/components: UI building blocks
-- src/dictionaries: localization content by locale
-- public: static assets
+```text
+.
+├── public/                      # Static assets (images, icons, fonts)
+├── src/
+│   ├── app/
+│   │   ├── (marketing)/         # Marketing-only routes and sections (landing, feature blocks, CTAs)
+│   │   └── [lang]/              # Locale segment for language-aware routes (en, es, pt)
+│   ├── components/              # Reusable UI building blocks
+│   │   └── icons/               # SVG/icon components
+│   ├── lib/                     # Shared utilities and helpers
+│   └── dictionaries/            # Localization dictionaries by locale
+└── README.md
+```
+
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
