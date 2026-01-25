@@ -1,0 +1,88 @@
+.default-fieldset[data-cid="phone-number"] .react-international-phone-input-container {
+    width: 100%;
+    font-family: var(--font-inter);
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-button {
+    margin-right: 0;
+    height: 100%;
+    border-top-left-radius: 2px;
+    border-bottom-left-radius: 2px;
+    border-width: 0;
+    padding-left: 12px;
+    padding-right: 20px;
+    outline-style: solid;
+    outline-width: 1px;
+    outline-color: #94a3b8;
+    background: #fff;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-input-container .react-international-phone-country-selector-button {
+    margin-right: -1px;
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-button:hover {
+    background-color: #fff;
+    outline-color: #334155;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-input {
+    width: 100%;
+    height: 48px;
+    padding: 12px;
+    font-size: 16px;
+    line-height: 24px;
+    background: #fff;
+    color: #334155;
+    border-width: 0;
+    outline-style: solid;
+    outline-width: 1px;
+    outline-color: #94a3b8;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-input:hover {
+    outline-color: #334155;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-input:focus {
+    outline-width: 2px;
+    outline-color: #2563eb;
+    z-index: 10;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-dropdown {
+    top: 52px;
+    border-radius: 2px;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+        0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+
+    padding: 4px 0;
+    width: 300px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-dropdown__list-item {
+    padding: 10px 12px;
+    line-height: 24px;
+    color: #222;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-dropdown__list-item:hover {
+    background: rgb(239 246 255 / 0.5);
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-dropdown__list-item--selected {
+    font-weight: 600;
+}
+
+.default-fieldset[data-cid="phone-number"] .react-international-phone-country-selector-button .react-international-phone-flag-emoji {
+    margin-left: 11px;
+    margin-right: 8px;
+}
