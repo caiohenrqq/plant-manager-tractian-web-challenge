@@ -4,14 +4,27 @@ import type { ComponentProps } from "react";
 export interface HeroProps extends ComponentProps<"section"> {
     onGetDemoClick?: () => void;
     dictionary: any;
+    locale?: string;
 }
 
 export const Hero = ({
     onGetDemoClick,
     className,
     dictionary,
+    locale,
     ...props
 }: HeroProps) => {
+    const useAlternateHeader = locale === "es" || locale === "pt";
+    const desktopHeaderImage = useAlternateHeader
+        ? "/header-image.png"
+        : "/plant-manager-header-image.png";
+    const mobileHeaderImage = useAlternateHeader
+        ? "/header-image-mobile.png"
+        : "/plant-manager-header-image-mobile.png";
+    const desktopBackgroundClass = useAlternateHeader
+        ? "md:bg-[url('/header-image.png')]"
+        : "md:bg-[url('/plant-manager-header-image.png')]";
+
     return (
         <section
             data-slot="plant-manager-hero"
@@ -19,7 +32,7 @@ export const Hero = ({
                 "relative w-full",
                 "md:bg-cover md:bg-right md:bg-no-repeat 2xl:bg-right-top",
                 "3xl:min-h-[675px] 4xl:min-h-[695px]",
-                "md:bg-[url('https://tractian-webpage.s3.us-east-1.amazonaws.com/website/pages/who-we-serve/plant-manager/en/plant-manager-header-image.png')]",
+                desktopBackgroundClass,
                 className,
             ]
                 .filter(Boolean)
@@ -104,7 +117,7 @@ export const Hero = ({
                     height={1980}
                     className="hidden h-full w-full object-cover object-right sm:flex"
                     style={{ color: "transparent" }}
-                    src="/plant-manager-header-image.png"
+                    src={desktopHeaderImage}
                 />
 
                 <Image
@@ -114,7 +127,7 @@ export const Hero = ({
                     height={1980}
                     className="flex h-full w-full object-cover object-center sm:hidden"
                     style={{ color: "transparent" }}
-                    src="/plant-manager-header-image-mobile.png"
+                    src={mobileHeaderImage}
                 />
             </figure>
         </section>

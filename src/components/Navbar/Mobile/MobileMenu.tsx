@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { useState } from "react";
 import { twMerge } from "tailwind-merge";
+import { DemoRequestModal } from "@/components/DemoRequestModal/demo-request-modal";
 import { ChevronDown } from "@/components/icons/ChevronDownIcon/chevron-down-icon";
 import { LanguageSelector } from "@/components/LanguageSelector/language-selector";
 import { Button } from "@/components/ui/button";
@@ -27,6 +29,8 @@ export const MobileMenu = ({
     onToggleDropdown,
     dictionary,
 }: MobileMenuProps) => {
+    const [isModalOpen, setIsModalOpen] = useState(false);
+
     const buildHref = (href: string) =>
         href.startsWith("http") ? href : `/${currentLanguage}${href}`;
 
@@ -159,11 +163,18 @@ export const MobileMenu = ({
                         </Button>
                     </Link>
 
-                    <Link href="#" onClick={onClose} className="w-full">
-                        <Button className="w-full">
-                            {dictionary.actions.get_demo}
-                        </Button>
-                    </Link>
+                    <Button
+                        className="w-full"
+                        onClick={() => setIsModalOpen(true)}
+                    >
+                        {dictionary.actions.get_demo}
+                    </Button>
+
+                    <DemoRequestModal
+                        isOpen={isModalOpen}
+                        onClose={() => setIsModalOpen(false)}
+                        dictionary={dictionary.demo_request_modal}
+                    />
                 </div>
             </div>
         </div>

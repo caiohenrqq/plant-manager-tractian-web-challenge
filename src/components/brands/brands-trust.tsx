@@ -104,12 +104,19 @@ const BRANDS = [
     },
 ];
 
-export const BrandsTrust: FC = () => {
+type BrandsTrustDictionary = {
+    title: string;
+};
+
+interface BrandsTrustProps {
+    dictionary: BrandsTrustDictionary;
+}
+
+export const BrandsTrust: FC<BrandsTrustProps> = ({ dictionary }) => {
     return (
         <section className="w-full py-16">
             <h2 className="mx-auto max-w-2xl px-4 text-center text-slate-500 text-body-md lg:px-0">
-                Trusted by hundreds of leaders from U.S. and global
-                manufacturers
+                {dictionary.title}
             </h2>
 
             <div className="mx-auto mt-12 hidden w-full flex-wrap justify-center gap-12 px-4 lg:grid lg:max-w-6xl lg:grid-cols-7 lg:items-center lg:justify-items-center">

@@ -189,7 +189,8 @@ export const BuiltForSmarterOversightAndRealResults = ({
                                         </button>
 
                                         {tabs.map((tab, index) => {
-                                            const isActive = index === activeIndex;
+                                            const isActive =
+                                                index === activeIndex;
                                             return (
                                                 <Image
                                                     key={tab.imageSrc}

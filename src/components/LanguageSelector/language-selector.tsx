@@ -4,10 +4,11 @@ import { type ComponentProps, useEffect, useId, useRef, useState } from "react";
 import { twMerge } from "tailwind-merge";
 import { tv, type VariantProps } from "tailwind-variants";
 import { ChevronDown } from "../icons/ChevronDownIcon/chevron-down-icon";
-import { GlobeIcon } from "../icons/GlobeIcon/globe-icon";
 import { FlagBrazilIcon } from "../icons/FlagBrazilIcon/flag-brazil-icon";
 import { FlagMexicoIcon } from "../icons/FlagMexicoIcon/flag-mexico-icon";
 import { FlagUSAIcon } from "../icons/FlagUSAIcon/flag-usa-icon";
+import { GlobeIcon } from "../icons/GlobeIcon/globe-icon";
+import { PATHS } from "@/lib/i18n";
 
 const languageSelectorVariants = tv({
     slots: {
@@ -104,7 +105,6 @@ export const LanguageSelector = ({
         content,
         item,
         itemLabel,
-
         mobileListWrap,
         mobileItem,
         mobileItemLabel,
@@ -138,7 +138,7 @@ export const LanguageSelector = ({
     }, [isOpen]);
 
     const goToLocale = (code: LanguageCode) => {
-        window.location.href = `/${code}`;
+        window.location.href = PATHS[code];
     };
 
     return (
@@ -170,7 +170,6 @@ export const LanguageSelector = ({
                 />
             </button>
 
-            {/* MOBILE: match original (separate block below trigger) */}
             {isMobile ? (
                 isOpen ? (
                     <div className={mobileListWrap()}>
@@ -208,7 +207,6 @@ export const LanguageSelector = ({
                     </div>
                 ) : null
             ) : (
-                /* DESKTOP: keep existing behavior */
                 isOpen && (
                     <div
                         id={listboxId}

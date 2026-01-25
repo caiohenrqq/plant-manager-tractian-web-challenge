@@ -1,176 +1,67 @@
 {
+    "metadata": {
+        "title": "Para el Gerente de Planta que quiere liderar con confianza",
+        "description": "Para el Gerente de Planta que quiere liderar con confianza · Lidera una operación eficiente con resultados comprobables · Creado para una dirección inteligente y ..."
+    },
     "hero": {
-        "label": "MANTENGA LAS OPERACIONES EN MARCHA. ALCANCE SUS OBJETIVOS.",
-        "title": "Para el Gerente de Planta <br class='hidden xl:block' /> que quiere Liderar con <br class='hidden xl:block' /> Confianza",
-        "description": "Tome decisiones más inteligentes, más rápido. Tractian le da claridad, control <br class='hidden xl:block' /> y confianza - para que pueda liderar la planta y probar el ROI.",
-        "cta": "Solicitar una demo",
+        "label": "MANTÉN LA OPERACIÓN EN MARCHA. SUPERA TUS METAS.",
+        "title": "Para el Gerente de Planta <br class='hidden xl:block' /> que quiere liderar con <br class='hidden xl:block' /> confianza",
+        "description": "Toma decisiones más inteligentes, más rápido. Tractian te da <br class='hidden xl:block' /> claridad, control y confianza para liderar la operación y demostrar <br class='hidden xl:block' /> el ROI de tu estrategia.",
+        "cta": "Agenda una demo",
         "image_alt": "Panel de Control del Gerente de Planta",
         "testimonial": {
-            "text": "“Con todo centralizado en la plataforma de Tractian, finalmente tenemos la visibilidad para actuar rápido, planificar mejor y mostrar resultados reales.”",
-            "author": "Paul Morais",
+            "text": "Ya no movemos nada si no vemos qué dice Tractian. Es parte de nuestras juntas operativas y decisiones de dirección.",
+            "author": "Ricardo Cházaro",
             "role": "Gerente de Planta",
-            "company": "The Fillo Factory"
+            "company": "Cyplus Idesa"
         }
     },
-    "navbar": {
-        "actions": {
-            "login": "Iniciar Sesión",
-            "get_demo": "Obtener Demo"
-        },
-        "links": {
-            "solutions": "Soluciones",
-            "who_we_serve": "A Quién Servimos",
-            "resources": "Recursos",
-            "company": "Empresa",
-            "pricing": "Precios"
-        },
-        "solutions": {
-            "condition_monitoring": {
-                "title": "Monitoreo de Condición Tractian",
-                "items": [
-                    {
-                        "title": "Sensor de Vibración y Análisis",
-                        "description": "Herramientas para monitorear remotamente la salud de las máquinas.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Detección de Fallas con IA",
-                        "description": "Identifique problemas temprano, active alertas automáticas.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Confiabilidad y Análisis de Causa Raíz",
-                        "description": "Llegue al por qué más rápido, construya su programa de confiabilidad.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Prevención de Inactividad e Informes",
-                        "description": "Descubra tendencias de falla, actúe antes de que ocurran averías.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Especificaciones del Sensor",
-                        "description": "Monitoree vibración, temperatura, tiempo de ejecución y RPM en tiempo real.",
-                        "href": "#"
-                    }
-                ]
+    "why_plant_managers_choose_tractian": {
+        "label": "TRACTIAN PARA GERENTES DE PLANTA",
+        "title": "Lidera una operación eficiente con resultados comprobables",
+        "items": [
+            {
+                "title": "Demuestra el ROI, no solo el esfuerzo",
+                "description": "Deja de debatir sobre inversiones en mantenimiento. Tractian te da cifras reales vinculadas a resultados reales: fallas prevenidas, horas ahorradas, recursos optimizados. Este el tipo de datos que necesitas para apalancar las conversaciones sobre presupuesto.",
+                "imageAlt": "Demuestra el ROI, no solo el esfuerzo",
+                "imageSrc": "/why-plant-managers-choose-tractian/prove-the-roi.avif"
             },
-            "cmms": {
-                "title": "CMMS Tractian",
-                "items": [
-                    {
-                        "title": "Resolución de Problemas y POE",
-                        "description": "Guíe a los técnicos con POE inteligentes y listas de verificación.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Gestión de Órdenes de Trabajo",
-                        "description": "Planifique, asigne y rastree cada orden de trabajo en un solo lugar.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Gestión de Inventario de Piezas",
-                        "description": "Rastree piezas críticas y vincúlelas a tareas de mantenimiento.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Mantenimiento Preventivo",
-                        "description": "Automatice tareas, prevenga fallas y reduzca el tiempo de inactividad.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Integraciones",
-                        "description": "Conecte Tractian con ERPs, sensores y sistemas de datos.",
-                        "href": "#"
-                    }
-                ]
+            {
+                "title": "Anticipa paros antes de que escalen",
+                "description": "Detecta las primeras señales de falla y actúa antes de que se conviertan en una crisis. Tractian ayuda a tu equipo a pasar de reaccionar a planear de forma proactiva, con menos sorpresas y menos llamadas de urgencia.",
+                "imageAlt": "Anticipa paros antes de que escalen",
+                "imageSrc": "/why-plant-managers-choose-tractian/get-ahead.avif"
             },
-            "oee": {
-                "title": "OEE Tractian",
-                "items": [
-                    {
-                        "title": "Rastreo de Producción con IA",
-                        "description": "Obtenga el estado de producción, líneas, estaciones con información en vivo.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Rendimiento del Operador",
-                        "description": "Conecte y empodere a la primera línea.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Calidad Digitalizada",
-                        "description": "Lleve los formularios de calidad y mediciones a digital.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Tableros Personalizados",
-                        "description": "Impulse las operaciones con informes de datos en tiempo real.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Analítica de Servicios y Procesos",
-                        "description": "Analice el consumo de energía y métricas de proceso.",
-                        "href": "#"
-                    }
-                ]
+            {
+                "title": "Equipos más efectivos y enfocados",
+                "description": "La mano de obra es limitada, la capacitación toma tiempo y la rotación afecta. Tractian le da a tu equipo actual herramientas intuitivas y potentes que les ayudan a mejorar sus habilidades, resolver problemas más rápido, seguir planes con claridad y entregar mejores resultados en cada turno.",
+                "imageAlt": "Equipos más efectivos y enfocados",
+                "imageSrc": "/why-plant-managers-choose-tractian/run-a-leaner.avif"
+            },
+            {
+                "title": "Auditorías en cumplimiento, siempre",
+                "description": "Tractian ayuda a estandarizar tus procesos, organizar los registros de mantenimiento y generar reportes confiables, para que las auditorías sean más sencillas, se reduzcan los riesgos y el cumplimiento forme parte de la rutina diaria.",
+                "imageAlt": "Auditorías en cumplimiento, siempre",
+                "imageSrc": "/why-plant-managers-choose-tractian/keeps-audit-simple.avif"
             }
-        },
-        "company": {
-            "about_tractian": "Sobre Tractian",
-            "others": "Otros",
-            "items": {
-                "about_us": "Sobre Nosotros",
-                "careers": "Carreras",
-                "newsroom": "Sala de Prensa",
-                "contact_us": "Contáctenos",
-                "referrals": "Referencias",
-                "trust_center": "Centro de Confianza"
+        ]
+    },
+    "we_ve_got_your_back": {
+        "title": "Tú lideras.\nNosotros aseguramos que funcione mejor.",
+        "items": [
+            {
+                "title": "Una plataforma para toda la operación",
+                "description": "Unifica equipos, elimina sistemas aislados y toma decisiones más rápidas con todos los datos en un solo lugar."
+            },
+            {
+                "title": "Impacto desde el día uno",
+                "description": "Olvídate de meses de capacitación. Desde el primer día, Tractian entrega valor con herramientas intuitivas y sin necesidad de refuerzos externos."
+            },
+            {
+                "title": "Soporte especializado",
+                "description": "Te acompañamos en cada paso: desde la instalación, configuración y hasta el crecimiento. Estamos contigo en planta para asegurar que tu equipo aproveche todo el potencial de la plataforma."
             }
-        },
-        "pricing": {
-            "items": {
-                "condition_monitoring": "Monitoreo de Condición",
-                "cmms_software": "Software CMMS"
-            }
-        },
-        "resources": {
-            "resources_center": "Centro de Recursos",
-            "customer_hub": "Hub del Cliente",
-            "items": {
-                "case_studies": "Casos de Estudio",
-                "ebooks": "Ebooks",
-                "blog": "Blog",
-                "templates": "Plantillas",
-                "calculators": "Calculadoras",
-                "events_webinars": "Eventos y Webinars",
-                "sops": "POE",
-                "chatgpt_plugins": "Plugins ChatGPT",
-                "product_updates": "Actualizaciones de Producto",
-                "tractian_academy": "Academia Tractian",
-                "help_center": "Centro de Ayuda"
-            }
-        },
-        "who_we_serve": {
-            "by_role": "Por Rol",
-            "by_sector": "Por Sector",
-            "items": {
-                "plant_manager": "Gerente de Planta",
-                "reliability_engineer": "Ingeniero de Confiabilidad",
-                "maintenance_engineer": "Ingeniero de Mantenimiento",
-                "manufacturing_engineer": "Ingeniero de Manufactura",
-                "automotive_parts": "Automotriz y Piezas",
-                "chemicals": "Químicos",
-                "facilities": "Instalaciones",
-                "fleet": "Flota",
-                "food_beverage": "Alimentos y Bebidas",
-                "heavy_equipment": "Equipo Pesado",
-                "manufacturing": "Manufactura",
-                "mills_agriculture": "Molinos y Agricultura",
-                "mining_metals": "Minería y Metales",
-                "oil_gas": "Petróleo y Gas"
-            }
-        }
+        ]
     },
     "form": {
         "title": "Solicita una demo",
@@ -180,53 +71,118 @@
         "success_message": "¡Hemos recibido tu solicitud!"
     },
     "oversight": {
-        "title": "Diseñado para una supervisión inteligente y resultados reales",
+        "title": "Creado para una dirección inteligente y estratégica",
         "tabs": [
             {
-                "label": "Informes para Escalabilidad",
-                "title": "Muestre lo que funciona con informes creados para la visibilidad del liderazgo.",
-                "description": "Tractian rastrea as métricas que importan - desde tendencias de inactividad hasta tasas de ejecución - para que pueda demostrar valor en cada revisión.",
+                "label": "Reportes con valor escalable",
+                "title": "Muestra lo que está funcionando con reportes pensados para dar visibilidad a la dirección.",
+                "description": "Tractian calcula las métricas que importan,\n desde tendencias de tiempo muerto hasta tasas\n de ejecución, para que puedas demostrar valor\n en cada revisión.",
                 "bullets": [
-                    "Monitoree backlog, tiempo de inactividad, costos de mantenimiento, planificación financiera",
-                    "Exporte datos para auditorías, informes y justificación de presupuesto",
-                    "Use filtros por área, activo, tipo de falla o período",
-                    "Tome mejores decisiones basadas en tendencias reales de rendimiento"
+                    "Monitorea backlog, tiempo de paro, costos de mantenimiento y planificación financiera",
+                    "Exporta datos para auditorías, reportes y justificación de presupuestos",
+                    "Usa filtros por área, activo, tipo de falla o periodo de tiempo",
+                    "Toma mejores decisiones basadas en tendencias reales de desempeño"
                 ]
             },
             {
-                "label": "Supervisión Operativa",
-                "title": "Dirija la planta con claridad y control.",
-                "description": "Estandarice los procedimientos de mantenimiento, reduzca los riesgos de seguridad y esté siempre listo para las auditorías. Con Tractian, el cumplimiento ya no es un proceso secundario, está integrado en la ejecución diaria de su equipo.",
+                "label": "Supervisión operativa",
+                "title": "Opera la planta con claridad y control.",
+                "description": "Estandariza los procedimientos de mantenimiento, reduce riesgos de seguridad y mantente siempre listo para auditorías. Con Tractian, el cumplimiento deja de ser un proceso paralelo: está integrado en la ejecución diaria del equipo.",
                 "bullets": [
-                    "POE y permisos de trabajo adjuntos directamente a las órdenes de trabajo e inspecciones",
-                    "Rastree tareas relacionadas con la seguridad, validaciones y acciones vencidas",
-                    "Garantice la repetibilidad y la rendición de cuentas entre equipos y turnos",
-                    "Informes automáticos de qué se hizo, cuándo y por quién",
-                    "Exporte instantáneamente registros de tareas para auditorías y revisiones de cumplimiento"
+                    "SOPs y permisos de trabajo adjuntos directamente a órdenes de trabajo e inspecciones",
+                    "Seguimiento de tareas relacionadas con seguridad, validaciones y acciones vencidas",
+                    "Asegura repetibilidad y responsabilidad entre equipos y turnos",
+                    "Reportes automáticos de qué se hizo, cuándo y por quién",
+                    "Exportación instantánea de registros y bitácoras para auditorías y revisiones de cumplimiento"
                 ]
             },
             {
-                "label": "Visibilidad Multi-Sitio",
-                "title": "Estandarice los esfuerzos de mantenimiento y confiabilidad en múltiples instalaciones sin aumentar la complejidad.",
-                "description": "Gestione y compare el rendimiento de activos y equipos en un solo lugar.",
+                "label": "Visibilidad Multisitio",
+                "title": "Estandariza los esfuerzos de mantenimiento y confiabilidad en múltiples plantas sin aumentar la complejidad.",
+                "description": "Gestiona y compara el desempeño de activos y equipos en un solo lugar.",
                 "bullets": [
-                    "Rastree KPIs en plantas o unidades de negocio",
-                    "Unifique procesos, alertas y planificación bajo una única plataforma",
-                    "Compare la eficiencia y el tiempo de actividad entre sitios",
-                    "Aplique los aprendizajes de una instalación a otras rápidamente"
+                    "Rastrea KPIs entre plantas o unidades de negocio",
+                    "Unifica procesos, alertas y planificación en una sola plataforma",
+                    "Compara eficiencia y tiempo de actividad entre sitios",
+                    "Aplica aprendizajes de una planta a las demás rápidamente"
                 ]
             },
             {
-                "label": "Sin Brechas Laborales",
-                "title": "Anticípese a los desequilibrios de carga de trabajo y asegúrese de que su personal se centre en lo que más importa.",
-                "description": "Visualice la carga de trabajo de cada técnico o equipo. Tome decisiones basadas en datos para garantizar que no haya brechas ni equipos sobrecargados.",
+                "label": "Sin brechas de personal",
+                "title": "Anticípate a los desequilibrios de carga laboral y asegúrate de que tu equipo tiene sus prioridades alineadas",
+                "description": "Visualiza la carga de trabajo de cada técnico o equipo. Toma decisiones basadas en datos para evitar brechas o equipos sobrecargados.",
                 "bullets": [
-                    "Señale brechas o cuellos de botella en su planificación",
-                    "Reduzca el estrés y mejore los resultados alineando las tareas preventivas con las prioridades reales",
-                    "Automatice la programación para que todo siga en marcha"
+                    "Detecta brechas o cuellos de botella en tu planificación",
+                    "Reduce el estrés y mejora los resultados alineando las tareas preventivas con las prioridades reales"
                 ]
             }
         ]
+    },
+    "testimonials": {
+        "title": "Esto opinan quienes lo usan a diario",
+        "items": [
+            {
+                "quote": "Ya no movemos nada si no vemos qué dice Tractian. Es parte de nuestras juntas operativas y decisiones de dirección.",
+                "author": "Ricardo C.",
+                "role": "Gerente de Planta",
+                "company": "Cyplus Idesa",
+                "imageSrc": "/testimonials/ricardo.avif"
+            },
+            {
+                "quote": "Con todo centralizado en una sola plataforma, dentro de Tractian, por fin tuvimos la visibilidad para actuar rápido, planear mejor y mostrar resultados reales.",
+                "author": "Paul M.",
+                "role": "Director de Mantenimiento",
+                "company": "The Fillo Factory",
+                "imageSrc": "/testimonials/paul-v2.avif"
+            },
+            {
+                "quote": "Tractian nos hace sentir como un verdadero socio estratégico. Tenemos muchas expectativas para el futuro, y esto nos da la confianza de poder contar con ustedes para el mantenimiento adecuado de nuestros sistemas.",
+                "author": "Miguel A.",
+                "role": "Director de Mantenimiento",
+                "company": "DHL",
+                "imageSrc": "/testimonials/miguel.avif"
+            },
+            {
+                "quote": "El mayor beneficio de la inversión en tecnología es la rentabilidad. Aunque parece un gasto de manera inmediata, realmente termina siendo una inversión.",
+                "author": "Oliver O.",
+                "role": "Director de Mantenimiento y Manufactura",
+                "company": "HOPE",
+                "imageSrc": "/testimonials/oliver.avif"
+            }
+        ]
+    },
+    "brands_trust": {
+        "title": "Empresas líderes de sector confían en nosotros"
+    },
+    "from_first_call_to_full_rollout": {
+        "label": "PASO A PASO",
+        "title": "Desde la primera llamada hasta la implementación: te acompañamos en todo el proceso",
+        "steps": [
+            {
+                "number": 1,
+                "title": "Conoceremos tu planta",
+                "description": "Agenda una llamada rápida para que podamos entender tus procesos, desafíos y estructura de equipo. Te mostraremos cómo Tractian se integra a tu día a día y en qué áreas verás resultados y ROI más rápido."
+            },
+            {
+                "number": 2,
+                "title": "Te entregaremos una demo personalizada",
+                "description": "Invita a tus líderes clave a una demo práctica alineada con tus prioridades. Compartiremos casos de uso relevantes de operaciones similares y te mostraremos exactamente cómo puede beneficiarse tu equipo."
+            },
+            {
+                "number": 3,
+                "title": "Construiremos un caso de negocio y análisis de ROI",
+                "description": "Presentaremos proyecciones de retorno y justificación de costos con base en tus objetivos. Al mismo tiempo, nuestros ingenieros garantizarán conectividad, seguridad e integración sin fricciones con tus sistemas."
+            },
+            {
+                "number": 4,
+                "title": "Desplegaremos, capacitaremos y activaremos",
+                "description": "Nuestros ingenieros implementarán Tractian en tu equipo con soporte personalizado, entrenamiento en campo y sin interrumpir tus operaciones. Desde el primer día, comenzarás a generar valor y escalar la adopción sin fricciones."
+            }
+        ]
+    },
+    "more_than_machines": {
+        "title": "Para las personas detrás <br /> de las máquinas.",
+        "cta": "Elige Tractian"
     },
     "faq": {
         "label": "FAQ",
@@ -234,7 +190,7 @@
         "items": [
             {
                 "question": "¿Cómo puedo reducir el tiempo de inactividad no planificado en mi planta?",
-                "answer": "El monitoreo de condición de Tractian detecta fallas en etapa inicial y envía alertas antes de que ocurran averías, lo que le da tiempo para actuar. Combinado con nuestro CMMS, esas alertas generan automáticamente órdenes de trabajo, asignan tareas y rastrean el progreso, para que nada se pase por alto. Usted previene fallas y se mantiene organizado mientras lo hace."
+                "answer": "El <a class='underline' href='https://tractian.com/es/soluciones/monitoreo-condicion/smart-trac' target='_blank' rel='noreferrer'>monitoreo de condición de Tractian</a> detecta fallas en etapa inicial y envía alertas antes de que ocurran averías, lo que le da tiempo para actuar. Combinado con nuestro CMMS, esas alertas generan automáticamente órdenes de trabajo, asignan tareas y rastrean el progreso, para que nada se pase por alto. Usted previene fallas y se mantiene organizado mientras lo hace."
             },
             {
                 "question": "¿Puedo demostrar el ROI usando Tractian?",

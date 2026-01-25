@@ -21,16 +21,31 @@ export default async function PlantManagerPage({
 
     return (
         <div className="flex flex-col">
-            <Hero dictionary={dictionary.plantManager.hero} />
-            <WhyPlantManagersChooseTractian />
+            <Hero
+                dictionary={dictionary.plantManager.hero}
+                locale={localeLang}
+            />
+            <WhyPlantManagersChooseTractian
+                dictionary={
+                    dictionary.plantManager.why_plant_managers_choose_tractian
+                }
+            />
             <BuiltForSmarterOversightAndRealResults
                 dictionary={dictionary.plantManager.oversight}
             />
-            <WeVeGotYourBack />
-            <Testimonials />
-            <BrandsTrust />
-            <FromFirstCallToFullRollout />
-            <MoreThanMachines />
+            <WeVeGotYourBack
+                dictionary={dictionary.plantManager.we_ve_got_your_back}
+            />
+            <Testimonials dictionary={dictionary.plantManager.testimonials} />
+            <BrandsTrust dictionary={dictionary.plantManager.brands_trust} />
+            <FromFirstCallToFullRollout
+                dictionary={
+                    dictionary.plantManager.from_first_call_to_full_rollout
+                }
+            />
+            <MoreThanMachines
+                dictionary={dictionary.plantManager.more_than_machines}
+            />
             <FAQ dictionary={dictionary.plantManager.faq} />
         </div>
     );

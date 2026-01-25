@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { twMerge } from "tailwind-merge";
 import { G2BadgeIcon } from "@/components/icons/G2BadgeIcon/g2-badge-icon";
 import { QuoteMarkIcon } from "@/components/icons/QuoteMarkIcon/quote-mark-icon";
@@ -15,47 +15,23 @@ type Testimonial = {
     hasG2Badge?: boolean;
 };
 
-export const Testimonials = () => {
-    const testimonials = useMemo<Testimonial[]>(
-        () => [
-            {
-                quote: "With everything centralized within Tractian platform, we finally have the visibility to act fast, plan smarter, and show real results.",
-                author: "Paul M.",
-                role: "Maintenance Director",
-                company: "The Fillo Factory",
-                imageSrc: "/testimonials/paul-v2.avif",
-            },
-            {
-                quote: "I like that I can track all of our assets from one location. If a motor is having issues in one part of the plant, and another on the other side of the plant, I am able to basically troubleshoot both motors from the same place.",
-                author: "Nicholas D.",
-                role: "Maintenance Lead Supervisor",
-                company: "Koch Foods",
-                imageSrc: "/testimonials/nicholas.avif",
-                hasG2Badge: true,
-            },
-            {
-                quote: "Now when I get to the plant, I just log in and everything I need is right there - step-by-step instructions, what I need to do. It’s a lot easier, way faster, and less of a hassle.",
-                author: "Fabiano J.",
-                role: "Rental Fleet Manager",
-                company: "CZM",
-                imageSrc: "/testimonials/fabiano.avif",
-            },
-            {
-                quote: "Nothing was too much trouble for them, and they went to the 'nth' degree to understand Lyka's business and asset care short & long-term strategic plan. This level of seeking to understand made the implementation particularly user friendly.",
-                author: "Andy B.",
-                role: "Head of Manufacturing and Supply Chain",
-                company: "Lyka",
-                imageSrc: "/testimonials/andy.avif",
-            },
-        ],
-        [],
-    );
+type TestimonialsDictionary = {
+    title: string;
+    items: Testimonial[];
+};
+
+interface TestimonialsProps {
+    dictionary: TestimonialsDictionary;
+}
+
+export const Testimonials = ({ dictionary }: TestimonialsProps) => {
+    const testimonials = dictionary.items;
 
     return (
         <section className="w-full bg-white py-12 sm:px-4 lg:py-16 xl:px-0">
             <div className="mx-auto flex w-full max-w-2xl flex-col items-center gap-8 md:gap-12 lg:max-w-6xl">
                 <h2 className="px-4 text-left font-bold! text-title-md sm:px-0 lg:text-center text-slate-700">
-                    Hear it from the people who use it every day
+                    {dictionary.title}
                 </h2>
 
                 <div className="hidden h-auto w-full items-stretch gap-8 sm:grid sm:grid-cols-2 lg:flex lg:flex-row lg:justify-between lg:gap-12 text-slate-700">

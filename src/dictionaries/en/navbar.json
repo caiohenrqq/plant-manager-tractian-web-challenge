@@ -1,0 +1,307 @@
+{
+    "actions": {
+        "login": "Login",
+        "get_demo": "Get Demo"
+    },
+    "links": {
+        "solutions": "Solutions",
+        "who_we_serve": "Who We Serve",
+        "resources": "Resources",
+        "company": "Company",
+        "pricing": "Pricing"
+    },
+    "solutions": {
+        "condition_monitoring": {
+            "title": "Tractian Condition Monitoring",
+            "items": [
+                {
+                    "title": "Vibration Sensor & Analysis",
+                    "description": "All the tools you need to remotely monitor machine health.",
+                    "href": "#"
+                },
+                {
+                    "title": "AI Failure Detection",
+                    "description": "Spot issues early, trigger automatic alerts.",
+                    "href": "#"
+                },
+                {
+                    "title": "Reliability & Root Cause Analysis",
+                    "description": "Get to the why faster, build your reliability program.",
+                    "href": "#"
+                },
+                {
+                    "title": "Downtime Prevention & Reporting",
+                    "description": "Uncover failure trends, act before breakdowns happen.",
+                    "href": "#"
+                },
+                {
+                    "title": "Sensor Specifications",
+                    "description": "Monitor real-time vibration, temperature, runtime, and RPM.",
+                    "href": "#"
+                }
+            ]
+        },
+        "cmms": {
+            "title": "Tractian CMMS",
+            "items": [
+                {
+                    "title": "Troubleshooting & SOPs",
+                    "description": "Guide technicians with smart SOPs and checklists.",
+                    "href": "#"
+                },
+                {
+                    "title": "Work Order Management",
+                    "description": "Plan, assign, and track every work order in one place.",
+                    "href": "#"
+                },
+                {
+                    "title": "Parts Inventory Management",
+                    "description": "Track critical parts and link them to maintenance tasks.",
+                    "href": "#"
+                },
+                {
+                    "title": "Preventive Maintenance",
+                    "description": "Automate tasks, prevent failures, and cut downtime.",
+                    "href": "#"
+                },
+                {
+                    "title": "Integrations",
+                    "description": "Connect Tractian with ERPs, sensors, and data systems.",
+                    "href": "#"
+                }
+            ]
+        },
+        "oee": {
+            "title": "Tractian OEE",
+            "items": [
+                {
+                    "title": "AI Production Tracking",
+                    "description": "Get status of production, lines, stations with live insights.",
+                    "href": "#"
+                },
+                {
+                    "title": "Operator Performance",
+                    "description": "Connect and empower the frontline.",
+                    "href": "#"
+                },
+                {
+                    "title": "Digitized Quality",
+                    "description": "Take quality forms and measurements digital.",
+                    "href": "#"
+                },
+                {
+                    "title": "Custom Dashboards",
+                    "description": "Drive operations with real-time data reports.",
+                    "href": "#"
+                },
+                {
+                    "title": "Utility & Process Analytics",
+                    "description": "Analyze energy consumption and process metrics.",
+                    "href": "#"
+                }
+            ]
+        }
+    },
+    "company": {
+        "about_tractian": "About Tractian",
+        "others": "Others",
+        "items": {
+            "about_us": "About Us",
+            "careers": "Careers",
+            "newsroom": "Newsroom",
+            "contact_us": "Contact Us",
+            "referrals": "Referrals",
+            "trust_center": "Trust Center"
+        }
+    },
+    "pricing": {
+        "items": {
+            "condition_monitoring": "Condition Monitoring",
+            "cmms_software": "CMMS Software"
+        }
+    },
+    "resources": {
+        "resources_center": "Resources Center",
+        "customer_hub": "Customer Hub",
+        "items": {
+            "case_studies": "Case Studies",
+            "ebooks": "Ebooks",
+            "blog": "Blog",
+            "templates": "Templates",
+            "calculators": "Calculators",
+            "events_webinars": "Events & Webinars",
+            "sops": "SOPs",
+            "chatgpt_plugins": "ChatGPT Plugins",
+            "product_updates": "Product Updates",
+            "tractian_academy": "Tractian Academy",
+            "help_center": "Help Center"
+        }
+    },
+    "who_we_serve": {
+        "by_role": "By Role",
+        "by_sector": "By Sector",
+        "items": {
+            "plant_manager": "Plant Manager",
+            "reliability_engineer": "Reliability Engineer",
+            "maintenance_engineer": "Maintenance Engineer",
+            "manufacturing_engineer": "Manufacturing Engineer",
+            "automotive_parts": "Automotive & Parts",
+            "chemicals": "Chemicals",
+            "facilities": "Facilities",
+            "fleet": "Fleet",
+            "food_beverage": "Food & Beverage",
+            "heavy_equipment": "Heavy Equipment",
+            "manufacturing": "Manufacturing",
+            "mills_agriculture": "Mills & Agriculture",
+            "mining_metals": "Mining & Metals",
+            "oil_gas": "Oil & Gas"
+        }
+    },
+    "demo_request_modal": {
+        "title": "Request your demo",
+        "subtitle": "Fill in the fields to speak with a specialist and understand the benefits our solutions can bring to your operations.",
+        "placeholders": {
+            "name": "Name",
+            "email": "Work email",
+            "job_title": "Job title",
+            "industry_sector": "Industry sector",
+            "solution_of_interest": "Select the solution of greatest interest"
+        },
+        "submit_button": "Request demo",
+        "job_titles": [
+            { "label": "Assistant", "value": "assistant" },
+            { "label": "Automation Analyst", "value": "automation-analyst" },
+            { "label": "Automation Director", "value": "automation-director" },
+            { "label": "Automation Manager", "value": "automation-manager" },
+            { "label": "Business Consultant", "value": "business-consultant" },
+            { "label": "Buyer", "value": "buyer" },
+            { "label": "Commercial Director", "value": "commercial-director" },
+            { "label": "Digital Manager", "value": "digital-manager" },
+            { "label": "Operations Director", "value": "operations-director" },
+            { "label": "Industrial Director", "value": "industrial-director" },
+            { "label": "Industrial Manager", "value": "industrial-manager" },
+            { "label": "Innovation Analyst", "value": "innovation-analyst" },
+            { "label": "Innovation Manager", "value": "innovation-manager" },
+            { "label": "Intern", "value": "intern" },
+            { "label": "IT Consultant", "value": "it-consultant" },
+            { "label": "IT Director", "value": "it-director" },
+            { "label": "IT Manager", "value": "it-manager" },
+            {
+                "label": "Maintenance Consultant",
+                "value": "maintenance-consultant"
+            },
+            {
+                "label": "Maintenance Coordinator",
+                "value": "maintenance-coordinator"
+            },
+            {
+                "label": "Maintenance Engineer",
+                "value": "maintenance-engineer"
+            },
+            { "label": "Maintenance Manager", "value": "maintenance-manager" },
+            { "label": "Maintenance Planner", "value": "maintenance-planner" },
+            {
+                "label": "Maintenance Supervisor",
+                "value": "maintenance-supervisor"
+            },
+            {
+                "label": "Maintenance Technician",
+                "value": "maintenance-technician"
+            },
+            {
+                "label": "Operations Coordinator",
+                "value": "operations-coordinator"
+            },
+            { "label": "Operations Manager", "value": "operations-manager" },
+            {
+                "label": "Partnership Director",
+                "value": "partnership-director"
+            },
+            { "label": "Predictive Analyst", "value": "predictive-analyst" },
+            {
+                "label": "Predictive Technician",
+                "value": "predictive-technician"
+            },
+            { "label": "Process Coordinator", "value": "process-coordinator" },
+            { "label": "Process Manager", "value": "process-manager" },
+            { "label": "Procurement Manager", "value": "procurement-manager" },
+            { "label": "Production Operator", "value": "production-operator" },
+            { "label": "Plant Manager", "value": "plant-manager" },
+            {
+                "label": "Reliability Engineer",
+                "value": "reliability-engineer"
+            },
+            { "label": "Reliability Manager", "value": "reliability-manager" },
+            { "label": "Sales Executive", "value": "sales-executive" },
+            {
+                "label": "Sales Representative",
+                "value": "sales-representative"
+            },
+            { "label": "Supply Manager", "value": "supply-manager" }
+        ],
+        "industry_sectors": [
+            { "label": "Aeronautics", "value": "aeronautics" },
+            { "label": "Agriculture", "value": "agriculture" },
+            { "label": "Animal Nutrition", "value": "animal-nutrition" },
+            { "label": "Airports", "value": "airports" },
+            { "label": "Automotive", "value": "automotive" },
+            { "label": "Beverage", "value": "beverage" },
+            { "label": "Bioenergy", "value": "bioenergy" },
+            { "label": "Buildings", "value": "buildings" },
+            { "label": "Building Complex", "value": "building-complex" },
+            { "label": "Cement", "value": "cement" },
+            { "label": "Ceramics", "value": "ceramics" },
+            { "label": "Chemical", "value": "chemical" },
+            { "label": "Construction", "value": "construction" },
+            { "label": "Consumer Goods", "value": "consumer-goods" },
+            { "label": "Cosmetics", "value": "cosmetics" },
+            { "label": "Data Center", "value": "data-center" },
+            { "label": "Distributors", "value": "distributors" },
+            { "label": "Education", "value": "education" },
+            { "label": "Electronics", "value": "electronics" },
+            { "label": "Energy", "value": "energy" },
+            { "label": "Facilities", "value": "facilities" },
+            { "label": "Fertilizers", "value": "fertilizers" },
+            { "label": "Food", "value": "food" },
+            { "label": "Foundry", "value": "foundry" },
+            { "label": "Furniture", "value": "furniture" },
+            { "label": "Franchising", "value": "franchising" },
+            { "label": "Glass", "value": "glass" },
+            { "label": "Hospitals", "value": "hospitals" },
+            { "label": "Hygiene", "value": "hygiene" },
+            { "label": "Logistics", "value": "logistics" },
+            { "label": "Machinery", "value": "machinery" },
+            { "label": "Machining CNC", "value": "machining-cnc" },
+            { "label": "Maritime", "value": "maritime" },
+            { "label": "Metal-mechanics", "value": "metal-mechanics" },
+            { "label": "Metallurgy", "value": "metallurgy" },
+            { "label": "Mills", "value": "mills" },
+            { "label": "Mining", "value": "mining" },
+            { "label": "Oil And Gas", "value": "oil-and-gas" },
+            { "label": "Other", "value": "other" },
+            { "label": "Packaging", "value": "packaging" },
+            { "label": "Pulp and Paper", "value": "pulp-and-paper" },
+            { "label": "Pulp And Paper", "value": "pulp-and-paper-2" },
+            { "label": "Shopping Mall", "value": "shopping-mall" },
+            { "label": "Sanitation", "value": "sanitation" },
+            { "label": "Service Provider", "value": "service-provider" },
+            { "label": "Stores", "value": "stores" },
+            { "label": "Solar Energy", "value": "solar-energy" },
+            { "label": "Sugar And Alcohol", "value": "sugar-and-alcohol" },
+            { "label": "Supermarket", "value": "supermarket" },
+            { "label": "Textile", "value": "textile" },
+            { "label": "Waste", "value": "waste" },
+            { "label": "Wholesaler", "value": "wholesaler" },
+            { "label": "Wood", "value": "wood" }
+        ],
+        "solutions": [
+            {
+                "label": "Condition Monitoring",
+                "value": "condition-monitoring"
+            },
+            { "label": "CMMS", "value": "cmms" },
+            { "label": "Energy Monitoring", "value": "energy-monitoring" },
+            { "label": "Asset Performance", "value": "asset-performance" }
+        ]
+    }
+}

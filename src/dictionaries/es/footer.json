@@ -1,70 +1,220 @@
 {
     "conditionMonitoring": {
-        "title": "Tractian Monitoreo de Condición",
-        "vibrationSensorAnalysis": "Sensor y Análisis de Vibración",
-        "aiFailureDetection": "Detección de Fallas por IA",
-        "reliabilityRootCauseAnalysis": "Análisis de Confiabilidad y Causa Raíz",
-        "downtimePreventionReporting": "Prevención e Informe de Tiempo de Inactividad",
-        "sensorSpecifications": "Especificaciones del Sensor"
+        "title": "Monitoreo de Condición Tractian",
+        "links": [
+            {
+                "text": "Sensor y análisis de vibración",
+                "href": "/es/soluciones/monitoreo-condicion/analisis-de-vibraciones"
+            },
+            {
+                "text": "Detección de fallas con IA",
+                "href": "/es/soluciones/monitoreo-condicion/deteccion-de-fallas"
+            },
+            {
+                "text": "Confiabilidad y análisis de causa raíz",
+                "href": "/es/soluciones/monitoreo-condicion"
+            },
+            {
+                "text": "Prevención de indisponibilidad y reportes",
+                "href": "/es/soluciones/monitoreo-condicion/prevencion-de-reportes-y-paradas"
+            },
+            {
+                "text": "Especificaciones del sensor",
+                "href": "/es/soluciones/monitoreo-condicion/especificaciones-del-sensor"
+            }
+        ]
     },
     "cmms": {
         "title": "Tractian CMMS",
-        "troubleshootingSOPs": "Resolución de Problemas y SOPs",
-        "workOrderManagement": "Gestión de Órdenes de Trabajo",
-        "partsInventoryManagement": "Gestión de Inventario de Piezas",
-        "preventiveMaintenance": "Mantenimiento Preventivo",
-        "mobileApp": "Aplicación Móvil"
+        "links": [
+            {
+                "text": "Diagnóstico de fallas y SOPs",
+                "href": "/es/soluciones/cmms/sops-de-mantenimiento"
+            },
+            {
+                "text": "Gestión de órdenes de trabajo",
+                "href": "/es/soluciones/cmms/software-gestion-de-ordenes-de-trabajo"
+            },
+            {
+                "text": "Gestión de inventario de refacciones",
+                "href": "/es/soluciones/cmms/software-gestion-de-materiales"
+            },
+            {
+                "text": "Mantenimiento preventivo",
+                "href": "/es/soluciones/cmms/software-mantenimiento-preventivo"
+            },
+            {
+                "text": "Aplicacion Móvil",
+                "href": "/es/soluciones/cmms/aplicacion-movil"
+            }
+        ]
     },
     "oee": {
         "title": "Tractian OEE",
-        "aiProductionTracking": "Seguimiento de Producción por IA",
-        "operatorPerformance": "Rendimiento del Operador",
-        "digitizedQuality": "Calidad Digitalizada",
-        "customDashboards": "Paneles de Control Personalizados",
-        "utilityProcessAnalytics": "Análisis de Procesos y Utilidades"
+        "links": [
+            {
+                "text": "Seguimiento de producción con IA",
+                "href": "/es/soluciones/oee/lector-plc"
+            },
+            {
+                "text": "Desempeño del operador",
+                "href": "/es/soluciones/oee/energy-trac"
+            },
+            {
+                "text": "Calidad digitalizada",
+                "href": "/es/soluciones/oee/supervisor"
+            },
+            {
+                "text": "Tableros personalizados",
+                "href": "/es/soluciones/oee/monitoreo-de-corriente"
+            },
+            {
+                "text": "Analítica de utilidades y procesos",
+                "href": "/es/eficiencia-energetica-industrial"
+            }
+        ]
     },
     "pricing": {
         "title": "Precios",
-        "conditionMonitoring": "Monitoreo de Condición",
-        "cmmsSoftware": "Software CMMS",
-        "oeePlatform": "Plataforma OEE"
+        "links": [
+            {
+                "text": "Monitoreo de condición",
+                "href": "/es/soluciones/monitoreo-condicion/smart-trac/planes"
+            },
+            {
+                "text": "CMMS Software",
+                "href": "/es/soluciones/cmms/planes"
+            }
+        ]
     },
     "integrations": {
         "title": "Integraciones",
-        "oracleNetSuite": "Oracle NetSuite",
-        "sap": "SAP",
-        "powerBi": "Power BI",
-        "allIntegrations": "Todas las Integraciones"
+        "links": [
+            {
+                "text": "Oracle NetSuite",
+                "href": "/es/soluciones/integraciones/oracle-netsuite"
+            },
+            {
+                "text": "SAP",
+                "href": "/es/soluciones/integraciones/sap"
+            },
+            {
+                "text": "Power BI",
+                "href": "/es/soluciones/integraciones/power-bi"
+            },
+            {
+                "text": "Todas las Integraciones",
+                "href": "/es/soluciones/integraciones"
+            }
+        ]
     },
     "resources": {
         "title": "Recursos",
-        "caseStudies": "Casos de Estudio",
-        "ebooks": "Ebooks",
-        "blog": "Blog",
-        "sops": "SOPs",
-        "productUpdates": "Actualizaciones de Productos",
-        "tractianAcademy": "Academia Tractian",
-        "helpCenter": "Centro de Ayuda",
-        "maintenanceCalculators": "Calculadoras de Mantenimiento"
+        "links": [
+            {
+                "text": "Casos de estudio",
+                "href": "/es/casos-de-estudio"
+            },
+            {
+                "text": "Ebooks",
+                "href": "/es/materiales"
+            },
+            {
+                "text": "Blog",
+                "href": "/es/blog"
+            },
+            {
+                "text": "SOPs",
+                "href": "/es/assets"
+            },
+            {
+                "text": "Actualizaciones de producto",
+                "href": "https://releases.tractian.com/es",
+                "isExternal": true
+            },
+            {
+                "text": "Tractian Academy",
+                "href": "https://academy.tractian.com/es",
+                "isExternal": true
+            },
+            {
+                "text": "Centro de Ayuda",
+                "href": "https://faq.tractian.com/es/",
+                "isExternal": true
+            }
+        ]
     },
     "support": {
-        "title": "Soporte",
-        "aboutUs": "Sobre Nosotros",
-        "referrals": "Referencias",
-        "careers": "Carreras",
-        "newsroom": "Sala de Prensa",
-        "hardwareWarranty": "Garantía de Hardware",
-        "hostedSoftwareSLA": "SLA de Software Alojado",
-        "trustCenter": "Centro de Confianza"
+        "title": "Compañía",
+        "links": [
+            {
+                "text": "Sobre nosotros",
+                "href": "/es/sobre"
+            },
+            {
+                "text": "Carreras",
+                "href": "https://careers.tractian.com/",
+                "isExternal": true
+            },
+            {
+                "text": "Prensa",
+                "href": "/es/prensa"
+            },
+            {
+                "text": "Contacto",
+                "href": "/es/contacto"
+            },
+            {
+                "text": "Referidos",
+                "href": "/en/referrals"
+            },
+            {
+                "text": "Garantía de Hardware",
+                "href": "/es/hardware-warranty"
+            },
+            {
+                "text": "Acuerdo de Nivel de Servicio",
+                "href": "/es/service-level-agreement"
+            },
+            {
+                "text": "Trust Center",
+                "href": "https://trust.tractian.com/",
+                "isExternal": true
+            }
+        ]
     },
     "downloadOurApp": {
-        "title": "Descarga Nuestra Aplicación",
-        "appleStore": "Apple Store",
-        "googlePlayStore": "Google Play Store",
-        "sapStore": "SAP Store"
+        "title": "Descarga nuestra app",
+        "links": [
+            {
+                "text": "Apple Store",
+                "href": "https://apps.apple.com/app/tractian/id1590498655",
+                "isExternal": true
+            },
+            {
+                "text": "Google Play Store",
+                "href": "https://play.google.com/store/apps/details?id=com.tractian.app&pli=1",
+                "isExternal": true
+            },
+            {
+                "text": "SAP Store",
+                "href": "https://store.sap.com/dcp/en/product/display-2001016127_live_v1/tractian-ai-machine-intelligence-software",
+                "isExternal": true
+            }
+        ]
+    },
+    "social": {
+        "linkedin": "https://www.linkedin.com/company/get-tractian/",
+        "facebook": "https://www.facebook.com/get.tractian/",
+        "instagram": "https://www.instagram.com/get.tractian/",
+        "youtube": "https://www.youtube.com/channel/UCmrRZOCxvMbDnR5haGfFe8w",
+        "x": "https://x.com/tractian",
+        "tiktok": "https://www.tiktok.com/@tractian"
     },
     "yourPrivacyChoices": "Tus Opciones de Privacidad",
     "copy": "© 2025 Tractian Technologies Inc. Todos los Derechos Reservados.",
-    "phone": "+1 (833) GET-TRAC",
-    "address": "201 17th Street NW, Atlanta, GA 30363"
+    "phone": "+52 800 953 8998",
+    "phoneHref": "tel:+528009538998",
+    "address": "Córdoba 23, Cuauhtémoc, 06700, Ciudad de México, CDMX",
+    "addressHref": "https://maps.app.goo.gl/U72zBvk5H5hbZW4L6"
 }

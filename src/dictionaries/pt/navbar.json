@@ -1,0 +1,322 @@
+{
+    "actions": {
+        "login": "Login",
+        "get_demo": "Agendar Demo"
+    },
+    "links": {
+        "solutions": "Soluções",
+        "who_we_serve": "Quem Atendemos",
+        "resources": "Materiais",
+        "company": "Sobre",
+        "pricing": "Planos"
+    },
+    "solutions": {
+        "condition_monitoring": {
+            "title": "Monitoramento Online",
+            "items": [
+                {
+                    "title": "Sensor de Vibração e Análise",
+                    "description": "Ferramentas para monitorar remotamente a saúde das máquinas.",
+                    "href": "#"
+                },
+                {
+                    "title": "Detecção de Falhas com IA",
+                    "description": "Identifique problemas cedo, dispare alertas automáticos.",
+                    "href": "#"
+                },
+                {
+                    "title": "Confiabilidade e Análise de Causa Raiz",
+                    "description": "Descubra o porquê mais rápido, construa seu programa de confiabilidade.",
+                    "href": "#"
+                },
+                {
+                    "title": "Prevenção de Downtime",
+                    "description": "Descubra tendências de falha, aja antes que quebras aconteçam.",
+                    "href": "#"
+                },
+                {
+                    "title": "Especificações do Sensor",
+                    "description": "Monitore vibração, temperatura, horímetro e RPM em tempo real.",
+                    "href": "#"
+                }
+            ]
+        },
+        "cmms": {
+            "title": "Software de Manutenção (CMMS)",
+            "items": [
+                {
+                    "title": "Procedimentos e Checklists",
+                    "description": "Guie técnicos com procedimentos e checklists inteligentes.",
+                    "href": "#"
+                },
+                {
+                    "title": "Gestão de Ordens de Serviço",
+                    "description": "Planeje, atribua e acompanhe cada ordem de serviço em um só lugar.",
+                    "href": "#"
+                },
+                {
+                    "title": "Gestão de Estoque e Peças",
+                    "description": "Rastreie peças críticas e vincule-as a tarefas de manutenção.",
+                    "href": "#"
+                },
+                {
+                    "title": "Manutenção Preventiva",
+                    "description": "Automatize tarefas, previna falhas e reduza o tempo de inatividade.",
+                    "href": "#"
+                },
+                {
+                    "title": "Integrações",
+                    "description": "Conecte a Tractian com ERPs, sensores e sistemas de dados.",
+                    "href": "#"
+                }
+            ]
+        },
+        "oee": {
+            "title": "Gestão de Eficiência (OEE)",
+            "items": [
+                {
+                    "title": "Rastreamento de Produção com IA",
+                    "description": "Obtenha status de produção, linhas e estações com insights ao vivo.",
+                    "href": "#"
+                },
+                {
+                    "title": "Performance do Operador",
+                    "description": "Conecte e empodere a linha de frente.",
+                    "href": "#"
+                },
+                {
+                    "title": "Qualidade Digitalizada",
+                    "description": "Digitalize formulários de qualidade e medições.",
+                    "href": "#"
+                },
+                {
+                    "title": "Dashboards Personalizados",
+                    "description": "Opere com relatórios de dados em tempo real.",
+                    "href": "#"
+                },
+                {
+                    "title": "Analítico de Utilidades e Processos",
+                    "description": "Analise o consumo de energia e métricas de processo.",
+                    "href": "#"
+                }
+            ]
+        }
+    },
+    "company": {
+        "about_tractian": "Sobre a Tractian",
+        "others": "Outros",
+        "items": {
+            "about_us": "Sobre Nós",
+            "careers": "Carreiras",
+            "newsroom": "Imprensa",
+            "contact_us": "Fale Conosco",
+            "referrals": "Indicações",
+            "trust_center": "Trust Center"
+        }
+    },
+    "pricing": {
+        "items": {
+            "condition_monitoring": "Monitoramento Online",
+            "cmms_software": "Software de Manutenção"
+        }
+    },
+    "resources": {
+        "resources_center": "Central de Recursos",
+        "customer_hub": "Área do Cliente",
+        "items": {
+            "case_studies": "Casos de Sucesso",
+            "ebooks": "Ebooks",
+            "blog": "Blog",
+            "templates": "Modelos",
+            "calculators": "Calculadoras",
+            "events_webinars": "Eventos e Webinars",
+            "sops": "Procedimentos",
+            "chatgpt_plugins": "Plugins ChatGPT",
+            "product_updates": "Novidades do Produto",
+            "tractian_academy": "Tractian Academy",
+            "help_center": "Central de Ajuda"
+        }
+    },
+    "who_we_serve": {
+        "by_role": "Por Cargo",
+        "by_sector": "Por Setor",
+        "items": {
+            "plant_manager": "Gerente de Planta",
+            "reliability_engineer": "Engenheiro de Confiabilidade",
+            "maintenance_engineer": "Engenheiro de Manutenção",
+            "manufacturing_engineer": "Engenheiro de Produção",
+            "automotive_parts": "Automotivo e Peças",
+            "chemicals": "Químico",
+            "facilities": "Facilities",
+            "fleet": "Frotas",
+            "food_beverage": "Alimentos e Bebidas",
+            "heavy_equipment": "Equipamentos Pesados",
+            "manufacturing": "Manufatura",
+            "mills_agriculture": "Papel, Celulose e Agronegócio",
+            "mining_metals": "Mineração e Metais",
+            "oil_gas": "Óleo e Gás"
+        }
+    },
+    "demo_request_modal": {
+        "title": "Solicite sua demo",
+        "subtitle": "Preencha os campos para falar com um especialista e entender os benefícios que nossas soluções podem trazer para suas operações.",
+        "placeholders": {
+            "name": "Nome",
+            "email": "Email corporativo",
+            "job_title": "Cargo",
+            "industry_sector": "Setor industrial",
+            "solution_of_interest": "Selecione a solução de maior interesse"
+        },
+        "submit_button": "Solicitar demo",
+        "job_titles": [
+            { "label": "Assistente", "value": "assistant" },
+            { "label": "Analista de Automação", "value": "automation-analyst" },
+            { "label": "Diretor de Automação", "value": "automation-director" },
+            { "label": "Gerente de Automação", "value": "automation-manager" },
+            {
+                "label": "Consultor de Negócios",
+                "value": "business-consultant"
+            },
+            { "label": "Comprador", "value": "buyer" },
+            { "label": "Diretor Comercial", "value": "commercial-director" },
+            { "label": "Gerente Digital", "value": "digital-manager" },
+            { "label": "Diretor de Operações", "value": "operations-director" },
+            { "label": "Diretor Industrial", "value": "industrial-director" },
+            { "label": "Gerente Industrial", "value": "industrial-manager" },
+            { "label": "Analista de Inovação", "value": "innovation-analyst" },
+            { "label": "Gerente de Inovação", "value": "innovation-manager" },
+            { "label": "Estagiário", "value": "intern" },
+            { "label": "Consultor de TI", "value": "it-consultant" },
+            { "label": "Diretor de TI", "value": "it-director" },
+            { "label": "Gerente de TI", "value": "it-manager" },
+            {
+                "label": "Consultor de Manutenção",
+                "value": "maintenance-consultant"
+            },
+            {
+                "label": "Coordenador de Manutenção",
+                "value": "maintenance-coordinator"
+            },
+            {
+                "label": "Engenheiro de Manutenção",
+                "value": "maintenance-engineer"
+            },
+            {
+                "label": "Gerente de Manutenção",
+                "value": "maintenance-manager"
+            },
+            {
+                "label": "Planejador de Manutenção",
+                "value": "maintenance-planner"
+            },
+            {
+                "label": "Supervisor de Manutenção",
+                "value": "maintenance-supervisor"
+            },
+            {
+                "label": "Técnico de Manutenção",
+                "value": "maintenance-technician"
+            },
+            {
+                "label": "Coordenador de Operações",
+                "value": "operations-coordinator"
+            },
+            { "label": "Gerente de Operações", "value": "operations-manager" },
+            {
+                "label": "Diretor de Parcerias",
+                "value": "partnership-director"
+            },
+            { "label": "Analista Preditivo", "value": "predictive-analyst" },
+            { "label": "Técnico Preditivo", "value": "predictive-technician" },
+            {
+                "label": "Coordenador de Processos",
+                "value": "process-coordinator"
+            },
+            { "label": "Gerente de Processos", "value": "process-manager" },
+            { "label": "Gerente de Compras", "value": "procurement-manager" },
+            { "label": "Operador de Produção", "value": "production-operator" },
+            { "label": "Gerente de Planta", "value": "plant-manager" },
+            {
+                "label": "Engenheiro de Confiabilidade",
+                "value": "reliability-engineer"
+            },
+            {
+                "label": "Gerente de Confiabilidade",
+                "value": "reliability-manager"
+            },
+            { "label": "Executivo de Vendas", "value": "sales-executive" },
+            {
+                "label": "Representante de Vendas",
+                "value": "sales-representative"
+            },
+            { "label": "Gerente de Suprimentos", "value": "supply-manager" }
+        ],
+        "industry_sectors": [
+            { "label": "Aeronáutica", "value": "aeronautics" },
+            { "label": "Agricultura", "value": "agriculture" },
+            { "label": "Nutrição Animal", "value": "animal-nutrition" },
+            { "label": "Aeroportos", "value": "airports" },
+            { "label": "Automotivo", "value": "automotive" },
+            { "label": "Bebidas", "value": "beverage" },
+            { "label": "Bioenergia", "value": "bioenergy" },
+            { "label": "Edificações", "value": "buildings" },
+            { "label": "Complexo de Edifícios", "value": "building-complex" },
+            { "label": "Cimento", "value": "cement" },
+            { "label": "Cerâmicos", "value": "ceramics" },
+            { "label": "Química", "value": "chemical" },
+            { "label": "Construção", "value": "construction" },
+            { "label": "Bens de Consumo", "value": "consumer-goods" },
+            { "label": "Cosméticos", "value": "cosmetics" },
+            { "label": "Data Centers", "value": "data-center" },
+            { "label": "Distribuidores", "value": "distributors" },
+            { "label": "Educação", "value": "education" },
+            { "label": "Eletrônicos", "value": "electronics" },
+            { "label": "Energia", "value": "energy" },
+            { "label": "Facilities", "value": "facilities" },
+            { "label": "Fertilizantes", "value": "fertilizers" },
+            { "label": "Alimentos", "value": "food" },
+            { "label": "Fundição", "value": "foundry" },
+            { "label": "Móveis", "value": "furniture" },
+            { "label": "Franchising", "value": "franchising" },
+            { "label": "Vidro", "value": "glass" },
+            { "label": "Hospitais", "value": "hospitals" },
+            { "label": "Higiene", "value": "hygiene" },
+            { "label": "Logística", "value": "logistics" },
+            { "label": "Máquinas", "value": "machinery" },
+            { "label": "Usinagem CNC", "value": "machining-cnc" },
+            { "label": "Marítimo", "value": "maritime" },
+            { "label": "Metal-mecânica", "value": "metal-mechanics" },
+            { "label": "Metalurgia", "value": "metallurgy" },
+            { "label": "Moinhos", "value": "mills" },
+            { "label": "Mineração", "value": "mining" },
+            { "label": "Óleo e Gás", "value": "oil-and-gas" },
+            { "label": "Outros", "value": "other" },
+            { "label": "Embalagens", "value": "packaging" },
+            { "label": "Celulose e Papel", "value": "pulp-and-paper" },
+            { "label": "Celulose e Papel", "value": "pulp-and-paper-2" },
+            { "label": "Shopping Center", "value": "shopping-mall" },
+            { "label": "Saneamento", "value": "sanitation" },
+            { "label": "Prestador de Serviços", "value": "service-provider" },
+            { "label": "Lojas", "value": "stores" },
+            { "label": "Energia Solar", "value": "solar-energy" },
+            { "label": "Açúcar e Álcool", "value": "sugar-and-alcohol" },
+            { "label": "Supermercado", "value": "supermarket" },
+            { "label": "Têxtil", "value": "textile" },
+            { "label": "Resíduos", "value": "waste" },
+            { "label": "Atacadista", "value": "wholesaler" },
+            { "label": "Madeira", "value": "wood" }
+        ],
+        "solutions": [
+            {
+                "label": "Monitoramento de Condição",
+                "value": "condition-monitoring"
+            },
+            { "label": "CMMS", "value": "cmms" },
+            {
+                "label": "Monitoramento de Energia",
+                "value": "energy-monitoring"
+            },
+            { "label": "Desempenho de Ativos", "value": "asset-performance" }
+        ]
+    }
+}

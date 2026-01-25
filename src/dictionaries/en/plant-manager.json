@@ -1,4 +1,8 @@
 {
+    "metadata": {
+        "title": "For the Plant Manager Who Wants to Lead with Confidence",
+        "description": "Make smarter decisions, faster. Tractian gives you clarity, control, and confidence - so you can lead the plant and prove the ROI. Get a Demo."
+    },
     "hero": {
         "label": "KEEP OPERATIONS RUNNING. HIT YOUR TARGETS.",
         "title": "For the Plant Manager <br class='hidden xl:block' /> Who Wants to Lead with <br class='hidden xl:block' /> Confidence",
@@ -12,165 +16,52 @@
             "company": "The Fillo Factory"
         }
     },
-    "navbar": {
-        "actions": {
-            "login": "Login",
-            "get_demo": "Get Demo"
-        },
-        "links": {
-            "solutions": "Solutions",
-            "who_we_serve": "Who We Serve",
-            "resources": "Resources",
-            "company": "Company",
-            "pricing": "Pricing"
-        },
-        "solutions": {
-            "condition_monitoring": {
-                "title": "Tractian Condition Monitoring",
-                "items": [
-                    {
-                        "title": "Vibration Sensor & Analysis",
-                        "description": "All the tools you need to remotely monitor machine health.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "AI Failure Detection",
-                        "description": "Spot issues early, trigger automatic alerts.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Reliability & Root Cause Analysis",
-                        "description": "Get to the why faster, build your reliability program.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Downtime Prevention & Reporting",
-                        "description": "Uncover failure trends, act before breakdowns happen.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Sensor Specifications",
-                        "description": "Monitor real-time vibration, temperature, runtime, and RPM.",
-                        "href": "#"
-                    }
-                ]
+    "why_plant_managers_choose_tractian": {
+        "label": "WHY PLANT MANAGERS CHOOSE TRACTIAN",
+        "title": "Run a tighter ship without extra burden",
+        "items": [
+            {
+                "title": "Prove the ROI, not just the effort",
+                "description": "Stop debating maintenance investments. Tractian gives you real numbers tied to real results - failures prevented, hours saved, resources optimized. It’s the kind of data that makes budget conversations easier.",
+                "imageAlt": "Prove the ROI, not just the effort",
+                "imageSrc": "/why-plant-managers-choose-tractian/prove-the-roi.avif"
             },
-            "cmms": {
-                "title": "Tractian CMMS",
-                "items": [
-                    {
-                        "title": "Troubleshooting & SOPs",
-                        "description": "Guide technicians with smart SOPs and checklists.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Work Order Management",
-                        "description": "Plan, assign, and track every work order in one place.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Parts Inventory Management",
-                        "description": "Track critical parts and link them to maintenance tasks.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Preventive Maintenance",
-                        "description": "Automate tasks, prevent failures, and cut downtime.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Integrations",
-                        "description": "Connect Tractian with ERPs, sensors, and data systems.",
-                        "href": "#"
-                    }
-                ]
+            {
+                "title": "Get ahead of downtime before it escalates",
+                "description": "See the earliest signs of failure and take action before it snowballs into a crisis. Tractian helps your team to go from reactive firefighting to proactive planning - with fewer surprises and fewer urgent calls.",
+                "imageAlt": "Get ahead of downtime before it escalates",
+                "imageSrc": "/why-plant-managers-choose-tractian/get-ahead.avif"
             },
-            "oee": {
-                "title": "Tractian OEE",
-                "items": [
-                    {
-                        "title": "AI Production Tracking",
-                        "description": "Get status of production, lines, stations with live insights.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Operator Performance",
-                        "description": "Connect and empower the frontline.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Digitized Quality",
-                        "description": "Take quality forms and measurements digital.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Custom Dashboards",
-                        "description": "Drive operations with real-time data reports.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Utility & Process Analytics",
-                        "description": "Analyze energy consumption and process metrics.",
-                        "href": "#"
-                    }
-                ]
+            {
+                "title": "Run a leaner, more effective team",
+                "description": "Labor is tight, training takes time, and turnover hurts. Tractian gives your existing team tools that are intuitive and powerful - helping them improve their skills, solve problems faster, follow plans clearly, and deliver more every shift.",
+                "imageAlt": "Run a leaner, more effective team",
+                "imageSrc": "/why-plant-managers-choose-tractian/run-a-leaner.avif"
+            },
+            {
+                "title": "Keep audits simple, compliance covered",
+                "description": "Tractian helps standardize your processes, organize maintenance records, and generate reliable reports - so audits are easier, risks are reduced, and compliance becomes part of the daily routine.",
+                "imageAlt": "Keep audits simple, compliance covered",
+                "imageSrc": "/why-plant-managers-choose-tractian/keeps-audit-simple.avif"
             }
-        },
-        "company": {
-            "about_tractian": "About Tractian",
-            "others": "Others",
-            "items": {
-                "about_us": "About Us",
-                "careers": "Careers",
-                "newsroom": "Newsroom",
-                "contact_us": "Contact Us",
-                "referrals": "Referrals",
-                "trust_center": "Trust Center"
+        ]
+    },
+    "we_ve_got_your_back": {
+        "title": "You run the plant. We’ve got your back.",
+        "items": [
+            {
+                "title": "Built for the whole plant",
+                "description": "Get everyone on the same page - no more silos or scattered systems. Our solutions help you track maintenance, reliability, and execution in one place so your team moves faster."
+            },
+            {
+                "title": "Execution-ready from day one",
+                "description": "Skip the lengthy training and slow ramp-up. With tools your team actually uses, you’ll see impact quickly - without needing extra headcount, expensive consultants, or complex rollouts."
+            },
+            {
+                "title": "White-glove support",
+                "description": "Our expert team works shoulder-to-shoulder with you, from install to scale-up. With hands-on support, we’re on site when it matters - helping you train teams, fine-tune setups, and hit your goals faster."
             }
-        },
-        "pricing": {
-            "items": {
-                "condition_monitoring": "Condition Monitoring",
-                "cmms_software": "CMMS Software"
-            }
-        },
-        "resources": {
-            "resources_center": "Resources Center",
-            "customer_hub": "Customer Hub",
-            "items": {
-                "case_studies": "Case Studies",
-                "ebooks": "Ebooks",
-                "blog": "Blog",
-                "templates": "Templates",
-                "calculators": "Calculators",
-                "events_webinars": "Events & Webinars",
-                "sops": "SOPs",
-                "chatgpt_plugins": "ChatGPT Plugins",
-                "product_updates": "Product Updates",
-                "tractian_academy": "Tractian Academy",
-                "help_center": "Help Center"
-            }
-        },
-        "who_we_serve": {
-            "by_role": "By Role",
-            "by_sector": "By Sector",
-            "items": {
-                "plant_manager": "Plant Manager",
-                "reliability_engineer": "Reliability Engineer",
-                "maintenance_engineer": "Maintenance Engineer",
-                "manufacturing_engineer": "Manufacturing Engineer",
-                "automotive_parts": "Automotive & Parts",
-                "chemicals": "Chemicals",
-                "facilities": "Facilities",
-                "fleet": "Fleet",
-                "food_beverage": "Food & Beverage",
-                "heavy_equipment": "Heavy Equipment",
-                "manufacturing": "Manufacturing",
-                "mills_agriculture": "Mills & Agriculture",
-                "mining_metals": "Mining & Metals",
-                "oil_gas": "Oil & Gas"
-            }
-        }
+        ]
     },
     "form": {
         "title": "Book a demo",
@@ -227,6 +118,73 @@
                 ]
             }
         ]
+    },
+    "testimonials": {
+        "title": "Hear it from the people who use it every day",
+        "items": [
+            {
+                "quote": "With everything centralized within Tractian platform, we finally have the visibility to act fast, plan smarter, and show real results.",
+                "author": "Paul M.",
+                "role": "Maintenance Director",
+                "company": "The Fillo Factory",
+                "imageSrc": "/testimonials/paul-v2.avif"
+            },
+            {
+                "quote": "I like that I can track all of our assets from one location. If a motor is having issues in one part of the plant, and another on the other side of the plant, I am able to basically troubleshoot both motors from the same place.",
+                "author": "Nicholas D.",
+                "role": "Maintenance Lead Supervisor",
+                "company": "Koch Foods",
+                "imageSrc": "/testimonials/nicholas.avif",
+                "hasG2Badge": true
+            },
+            {
+                "quote": "Now when I get to the plant, I just log in and everything I need is right there - step-by-step instructions, what I need to do. It’s a lot easier, way faster, and less of a hassle.",
+                "author": "Fabiano J.",
+                "role": "Rental Fleet Manager",
+                "company": "CZM",
+                "imageSrc": "/testimonials/fabiano.avif"
+            },
+            {
+                "quote": "Nothing was too much trouble for them, and they went to the 'nth' degree to understand Lyka's business and asset care short & long-term strategic plan. This level of seeking to understand made the implementation particularly user friendly.",
+                "author": "Andy B.",
+                "role": "Head of Manufacturing and Supply Chain",
+                "company": "Lyka",
+                "imageSrc": "/testimonials/andy.avif"
+            }
+        ]
+    },
+    "brands_trust": {
+        "title": "Trusted by hundreds of leaders from U.S. and global manufacturers"
+    },
+    "from_first_call_to_full_rollout": {
+        "label": "STEP BY STEP",
+        "title": "From first call to full rollout - we’ve got you covered",
+        "steps": [
+            {
+                "number": 1,
+                "title": "We’ll get to know your plant",
+                "description": "Schedule a quick call so we can understand your processes, challenges, and team structure. We’ll walk you through how Tractian fits into your day-to-day and highlight where you’ll see the fastest wins and ROI."
+            },
+            {
+                "number": 2,
+                "title": "We’ll deliver a tailored demo",
+                "description": "Bring in your key stakeholders for a hands-on demo aligned with your priorities. We’ll share relevant use cases from similar operations and show exactly how your team can benefit."
+            },
+            {
+                "number": 3,
+                "title": "We’ll build a business case and ROI analysis",
+                "description": "We’ll outline ROI projections and cost justification based on your goals. Meanwhile, our engineers will ensure seamless connectivity, security, and integration with your current systems."
+            },
+            {
+                "number": 4,
+                "title": "We’ll deploy, train, and go live",
+                "description": "Our engineers will roll out Tractian to your team with white-glove support, field training, and no disruption to operations. From day one, you’ll start tracking value and scaling adoption without friction."
+            }
+        ]
+    },
+    "more_than_machines": {
+        "title": "More Than Machines. <br /> It&apos;s About People.",
+        "cta": "Choose Tractian"
     },
     "faq": {
         "label": "FAQ",

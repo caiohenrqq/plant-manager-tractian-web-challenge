@@ -17,6 +17,14 @@ export type FooterSection = {
     links: FooterLink[];
 };
 
+const resolveLinks = (
+    section: { links?: FooterLink[] } | undefined,
+    fallback: FooterLink[],
+): FooterLink[] => {
+    if (section?.links?.length) return section.links;
+    return fallback;
+};
+
 export const FOOTER_BADGES: FooterBadge[] = [
     {
         alt: "Front Runners",
@@ -80,7 +88,7 @@ export const FOOTER_BADGES: FooterBadge[] = [
 export const getFooterSections = (footerDictionary: any): FooterSection[] => [
     {
         title: footerDictionary.conditionMonitoring.title,
-        links: [
+        links: resolveLinks(footerDictionary.conditionMonitoring, [
             {
                 text: footerDictionary.conditionMonitoring
                     .vibrationSensorAnalysis,
@@ -104,11 +112,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 text: footerDictionary.conditionMonitoring.sensorSpecifications,
                 href: "/solutions/condition-monitoring/sensor-specifications",
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.cmms.title,
-        links: [
+        links: resolveLinks(footerDictionary.cmms, [
             {
                 text: footerDictionary.cmms.troubleshootingSOPs,
                 href: "/solutions/cmms/maintenance-sop",
@@ -129,11 +137,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 text: footerDictionary.cmms.mobileApp,
                 href: "/solutions/cmms/mobile-app",
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.oee.title,
-        links: [
+        links: resolveLinks(footerDictionary.oee, [
             {
                 text: footerDictionary.oee.aiProductionTracking,
                 href: "/solutions/oee/plc-reader",
@@ -154,11 +162,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 text: footerDictionary.oee.utilityProcessAnalytics,
                 href: "/solutions/oee/energy-trac",
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.pricing.title,
-        links: [
+        links: resolveLinks(footerDictionary.pricing, [
             {
                 text: footerDictionary.pricing.conditionMonitoring,
                 href: "/solutions/condition-monitoring/vibration-sensor/pricing",
@@ -171,11 +179,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 text: footerDictionary.pricing.oeePlatform,
                 href: "/solutions/oee",
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.integrations.title,
-        links: [
+        links: resolveLinks(footerDictionary.integrations, [
             {
                 text: footerDictionary.integrations.oracleNetSuite,
                 href: "/solutions/integrations/oracle-netsuite",
@@ -193,11 +201,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 text: footerDictionary.integrations.allIntegrations,
                 href: "/solutions/integrations",
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.resources.title,
-        links: [
+        links: resolveLinks(footerDictionary.resources, [
             {
                 text: footerDictionary.resources.caseStudies,
                 href: "/case-studies",
@@ -234,11 +242,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 text: footerDictionary.resources.maintenanceCalculators,
                 href: "/resources/calculators/maintenance-calculators",
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.support.title,
-        links: [
+        links: resolveLinks(footerDictionary.support, [
             {
                 text: footerDictionary.support.aboutUs,
                 href: "/about",
@@ -269,11 +277,11 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 href: "https://trust.tractian.com/",
                 isExternal: true,
             },
-        ],
+        ]),
     },
     {
         title: footerDictionary.downloadOurApp.title,
-        links: [
+        links: resolveLinks(footerDictionary.downloadOurApp, [
             {
                 text: footerDictionary.downloadOurApp.appleStore,
                 href: "https://apps.apple.com/app/tractian/id1590498655",
@@ -289,6 +297,6 @@ export const getFooterSections = (footerDictionary: any): FooterSection[] => [
                 href: "https://store.sap.com/dcp/en/product/display-2001016127_live_v1/tractian-ai-machine-intelligence-software",
                 isExternal: true,
             },
-        ],
+        ]),
     },
 ];

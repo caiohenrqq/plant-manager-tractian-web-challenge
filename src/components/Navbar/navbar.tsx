@@ -10,11 +10,11 @@ import { HamburgerIcon } from "../icons/HamburgerIcon/hamburger-icon";
 import { TractianLogo } from "../TractianLogo/tractian-logo";
 import { CompanyMenu } from "./Menu/Company/company-menu";
 import { DesktopMenu } from "./Menu/desktop-menu";
-import { MobileMenu } from "./Mobile/MobileMenu";
 import { PricingMenu } from "./Menu/Pricing/pricing-menu";
 import { ResourcesMenu } from "./Menu/Resources/resources-menu";
 import { SolutionsMenu } from "./Menu/Solutions/solutions-menu";
 import { WhoWeServeMenu } from "./Menu/WhoWeServe/who-we-serve-menu";
+import { MobileMenu } from "./Mobile/MobileMenu";
 import { NavbarActions } from "./navbar-actions";
 
 interface NavbarProps {
@@ -95,7 +95,10 @@ export const Navbar = ({ dictionary }: NavbarProps) => {
                             />
                         </div>
 
-                        <NavbarActions currentLanguage={currentLanguage} />
+                        <NavbarActions
+                            currentLanguage={currentLanguage}
+                            dictionary={dictionary}
+                        />
                     </div>
 
                     <div
@@ -129,6 +132,14 @@ export const Navbar = ({ dictionary }: NavbarProps) => {
                         </Button>
                     </div>
                 </div>
+
+                {openDropdown !== null && (
+                    <button
+                        type="button"
+                        className="absolute top-full left-0 hidden h-screen w-full bg-black/60 backdrop-blur-[1px] lg:block"
+                        onClick={() => setOpenDropdown(null)}
+                    />
+                )}
 
                 {isSolutionsOpen ? (
                     <SolutionsMenu

@@ -1,176 +1,67 @@
 {
+    "metadata": {
+        "title": "Tractian para Gerentes Industriais",
+        "description": "Para o Gerente Industrial que decide com dados, sem adivinhação. Veja riscos, custos e desempenho em tempo real. A Tractian entrega a visibilidade financeira ..."
+    },
     "hero": {
-        "label": "MANTENHA A OPERAÇÃO RODANDO. ATINJA SUAS METAS.",
-        "title": "Para o Gerente de Planta <br class='hidden xl:block' /> que quer Liderar com <br class='hidden xl:block' /> Confiança",
-        "description": "Tome decisões mais inteligentes, mais rápido. A Tractian te dá clareza, controle <br class='hidden xl:block' /> e confiança - para você liderar a planta e provar o ROI.",
-        "cta": "Agendar demonstração",
+        "label": "OPERAÇÃO CONTÍNUA, ROI COMPROVADO",
+        "title": "Para o Gerente Industrial <br class='hidden xl:block' /> que decide com dados, <br class='hidden xl:block' /> sem adivinhação",
+        "description": "Veja riscos, custos e desempenho em tempo real. A Tractian <br class='hidden xl:block' /> entrega a visibilidade financeira e operacional que sustenta cada <br class='hidden xl:block' /> decisão e mantém a planta no ritmo certo.",
+        "cta": "Solicitar Demo",
         "image_alt": "Dashboard do Gerente de Planta",
         "testimonial": {
-            "text": "“Com tudo centralizado na plataforma da Tractian, finalmente temos a visibilidade para agir rápido, planejar melhor e mostrar resultados reais.”",
-            "author": "Paul Morais",
-            "role": "Gerente de Planta",
-            "company": "The Fillo Factory"
+            "text": "“A solução da Tractian nos proporciona maior visibilidade e confiabilidade operacional, além de contribuir significativamente para o aumento da disponibilidade dos ativos e a assertividade no planejamento.”",
+            "author": "Jari S.",
+            "role": "Diretor Agroindustrial",
+            "company": "UISA"
         }
     },
-    "navbar": {
-        "actions": {
-            "login": "Login",
-            "get_demo": "Agendar Demo"
-        },
-        "links": {
-            "solutions": "Soluções",
-            "who_we_serve": "Quem Atendemos",
-            "resources": "Materiais",
-            "company": "Sobre",
-            "pricing": "Planos"
-        },
-        "solutions": {
-            "condition_monitoring": {
-                "title": "Monitoramento Online",
-                "items": [
-                    {
-                        "title": "Sensor de Vibração e Análise",
-                        "description": "Ferramentas para monitorar remotamente a saúde das máquinas.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Detecção de Falhas com IA",
-                        "description": "Identifique problemas cedo, dispare alertas automáticos.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Confiabilidade e Análise de Causa Raiz",
-                        "description": "Descubra o porquê mais rápido, construa seu programa de confiabilidade.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Prevenção de Downtime",
-                        "description": "Descubra tendências de falha, aja antes que quebras aconteçam.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Especificações do Sensor",
-                        "description": "Monitore vibração, temperatura, horímetro e RPM em tempo real.",
-                        "href": "#"
-                    }
-                ]
+    "why_plant_managers_choose_tractian": {
+        "label": "POR QUE GERENTES INDUSTRIAIS ESCOLHEM A TRACTIAN",
+        "title": "Visibilidade total, zero sobrecarga",
+        "items": [
+            {
+                "title": "Dados precisos comprovam cada centavo de ROI",
+                "description": "Com os dashboards da Tractian, você centraliza custos evitados, horas de parada eliminadas e produtividade extra. Cada centavo economizado aparece em tempo real, sem planilhas, pronto justificar decisões nas reuniões com a diretoria.",
+                "imageAlt": "Dados precisos comprovam cada centavo de ROI",
+                "imageSrc": "/why-plant-managers-choose-tractian/prove-the-roi.avif"
             },
-            "cmms": {
-                "title": "Software de Manutenção (CMMS)",
-                "items": [
-                    {
-                        "title": "Procedimentos e Checklists",
-                        "description": "Guie técnicos com procedimentos e checklists inteligentes.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Gestão de Ordens de Serviço",
-                        "description": "Planeje, atribua e acompanhe cada ordem de serviço em um só lugar.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Gestão de Estoque e Peças",
-                        "description": "Rastreie peças críticas e vincule-as a tarefas de manutenção.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Manutenção Preventiva",
-                        "description": "Automatize tarefas, previna falhas e reduza o tempo de inatividade.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Integrações",
-                        "description": "Conecte a Tractian com ERPs, sensores e sistemas de dados.",
-                        "href": "#"
-                    }
-                ]
+            {
+                "title": "Antecipe falhas críticas, evite paradas caras",
+                "description": "Identifique falhas logo nos primeiros sinais e evite paradas inesperadas. Com a Tractian, seu time de manutenção sai do modo reativo de “apagar incêndios” para o planejamento proativo, com menos surpresas e menos chamados urgentes e fora de turno.",
+                "imageAlt": "Antecipe falhas críticas, evite paradas caras",
+                "imageSrc": "/why-plant-managers-choose-tractian/get-ahead.avif"
             },
-            "oee": {
-                "title": "Gestão de Eficiência (OEE)",
-                "items": [
-                    {
-                        "title": "Rastreamento de Produção com IA",
-                        "description": "Obtenha status de produção, linhas e estações com insights ao vivo.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Performance do Operador",
-                        "description": "Conecte e empodere a linha de frente.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Qualidade Digitalizada",
-                        "description": "Digitalize formulários de qualidade e medições.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Dashboards Personalizados",
-                        "description": "Opere com relatórios de dados em tempo real.",
-                        "href": "#"
-                    },
-                    {
-                        "title": "Analítico de Utilidades e Processos",
-                        "description": "Analise o consumo de energia e métricas de processo.",
-                        "href": "#"
-                    }
-                ]
+            {
+                "title": "Equipes enxutas, performance máxima",
+                "description": "Falta de mão de obra qualificada e treinamentos demorados afetam seu ritmo. A Tractian oferece ferramentas que priorizam OS com base na criticidade, automatizam diagnósticos e orientam intervenções passo a passo. Assim, seu time resolve problemas mais rápido, evita retrabalho e entrega mais a cada turno.",
+                "imageAlt": "Equipes enxutas, performance máxima",
+                "imageSrc": "/why-plant-managers-choose-tractian/run-a-leaner.avif"
+            },
+            {
+                "title": "Auditorias e compliance sem papelada",
+                "description": "Certificações, normas e exigências corporativas ainda exigem papelada e consomem HH do seu time. A Tractian registra cada intervenção em tempo real, carimba data e responsável e arquiva tudo na nuvem. Em auditorias, você gera relatórios completos em poucos cliques: zero papel, zero risco de não conformidade.",
+                "imageAlt": "Auditorias e compliance sem papelada",
+                "imageSrc": "/why-plant-managers-choose-tractian/keeps-audit-simple.avif"
             }
-        },
-        "company": {
-            "about_tractian": "Sobre a Tractian",
-            "others": "Outros",
-            "items": {
-                "about_us": "Sobre Nós",
-                "careers": "Carreiras",
-                "newsroom": "Imprensa",
-                "contact_us": "Fale Conosco",
-                "referrals": "Indicações",
-                "trust_center": "Trust Center"
+        ]
+    },
+    "we_ve_got_your_back": {
+        "title": "Você controla a operação.\nNós te apoiamos.",
+        "items": [
+            {
+                "title": "Feito para a planta inteira",
+                "description": "Unifique manutenção, confiabilidade e execução em um só painel. Sem silos, planilhas paralelas ou sistemas soltos. Todos se baseiam na mesma fonte de verdade. Decisões mais rápidas, entregas mais ágeis."
+            },
+            {
+                "title": "Pronto para usar desde o dia 1",
+                "description": "Esqueça treinamentos intermináveis e implementações lentas. Ferramentas intuitivas entregam resultados imediatos, sem ampliar seu time, contratar consultorias caras ou adotar soluções complexas."
+            },
+            {
+                "title": "Suporte especialista dedicado",
+                "description": "Nossa equipe de especialistas trabalha junto com a sua, da instalação à expansão. Estamos no chão de fábrica quando necessário, treinamos seu time, ajustamos configurações e aceleramos a conquista das metas."
             }
-        },
-        "pricing": {
-            "items": {
-                "condition_monitoring": "Monitoramento Online",
-                "cmms_software": "Software de Manutenção"
-            }
-        },
-        "resources": {
-            "resources_center": "Central de Recursos",
-            "customer_hub": "Área do Cliente",
-            "items": {
-                "case_studies": "Casos de Sucesso",
-                "ebooks": "Ebooks",
-                "blog": "Blog",
-                "templates": "Modelos",
-                "calculators": "Calculadoras",
-                "events_webinars": "Eventos e Webinars",
-                "sops": "Procedimentos",
-                "chatgpt_plugins": "Plugins ChatGPT",
-                "product_updates": "Novidades do Produto",
-                "tractian_academy": "Tractian Academy",
-                "help_center": "Central de Ajuda"
-            }
-        },
-        "who_we_serve": {
-            "by_role": "Por Cargo",
-            "by_sector": "Por Setor",
-            "items": {
-                "plant_manager": "Gerente de Planta",
-                "reliability_engineer": "Engenheiro de Confiabilidade",
-                "maintenance_engineer": "Engenheiro de Manutenção",
-                "manufacturing_engineer": "Engenheiro de Produção",
-                "automotive_parts": "Automotivo e Peças",
-                "chemicals": "Químico",
-                "facilities": "Facilities",
-                "fleet": "Frotas",
-                "food_beverage": "Alimentos e Bebidas",
-                "heavy_equipment": "Equipamentos Pesados",
-                "manufacturing": "Manufatura",
-                "mills_agriculture": "Papel, Celulose e Agronegócio",
-                "mining_metals": "Mineração e Metais",
-                "oil_gas": "Óleo e Gás"
-            }
-        }
+        ]
     },
     "form": {
         "title": "Agende uma demonstração",
@@ -228,77 +119,147 @@
             }
         ]
     },
+    "testimonials": {
+        "title": "Saiba a opinião de quem usa Tractian todos os dias",
+        "items": [
+            {
+                "quote": "Fazer uma preventiva baseada em horas ou ouvindo se tem algum ruído diferente é arriscado, você pode ver o problema tarde demais. Agora, com o sistema da Tractian, o gerente de manutenção, coordenadores e o pessoal do PCM têm todos os dados em mãos. Então, você decide quando a máquina para e não a máquina decide parar quando ela quebra.",
+                "author": "Roberto P.",
+                "role": "Gerente Industrial - Caxias do Sul (RS)",
+                "company": "M. Dias Branco",
+                "imageSrc": "/testimonials/roberto.avif"
+            },
+            {
+                "quote": "A solução da Tractian nos proporciona maior visibilidade e confiabilidade operacional, além de contribuir significativamente para o aumento da disponibilidade dos ativos e a assertividade no planejamento. Tudo isso sustentado pela IA, que nos apoia no dia a dia.",
+                "author": "Jari S.",
+                "role": "Diretor Agroindustrial",
+                "company": "UISA",
+                "imageSrc": "/testimonials/jari.avif"
+            },
+            {
+                "quote": "Quando analisamos os sensores, além de recebermos o alerta de que o equipamento está falhando ou prestes a falhar, também recebemos uma indicação da causa provável, o que orienta nossa correção. [...] São vários equipamentos mapeando em tempo real, gerando insights e estatísticas que nos direcionam no troubleshooting com muito mais precisão.",
+                "author": "Bruno R.",
+                "role": "Gerente Industrial - Duque de Caxias (RJ)",
+                "company": "ICONIC",
+                "imageSrc": "/testimonials/bruno-v2.avif"
+            },
+            {
+                "quote": "A Tractian é um parceiro que proporcionou diversas reduções financeiras para nossa manutenção. Hoje, contribui efetivamente para que nosso equipamento principal, o alto-forno, possa operar de forma contínua e ininterrupta, e que as manutenções sejam efetivamente programadas, e não mais intervenções corretivas.",
+                "author": "Edimilson R.",
+                "role": "Superintendente - Ribas do Rio Pardo (MS)",
+                "company": "Vetorial",
+                "imageSrc": "/testimonials/edmilson.avif"
+            }
+        ]
+    },
+    "brands_trust": {
+        "title": "Líderes industriais do Brasil e do mundo confiam na Tractian"
+    },
+    "from_first_call_to_full_rollout": {
+        "label": "PASSO A PASSO",
+        "title": "Do primeiro contato ao rollout completo, conte conosco",
+        "steps": [
+            {
+                "number": 1,
+                "title": "Entendemos sua planta de ponta a ponta",
+                "description": "Agende uma conversa rápida para mapear processos, desafios e estrutura da equipe. Mostraremos onde a Tractian se encaixa no seu dia a dia e em quais pontos você verá os ganhos e o ROI mais rápidos."
+            },
+            {
+                "number": 2,
+                "title": "Demonstração sob medida para suas prioridades",
+                "description": "Reúna as partes interessadas e veja, na prática, casos de uso parecidos com a sua operação. A demonstração é 100% alinhada aos seus objetivos, deixando claro como cada área pode se beneficiar."
+            },
+            {
+                "number": 3,
+                "title": "Construímos o business case e a projeção de ROI",
+                "description": "Apresentamos projeções de retorno e justificativa de custos de acordo com suas metas. Nossos engenheiros garantem conectividade, segurança e integração perfeita aos sistemas que você já utiliza."
+            },
+            {
+                "number": 4,
+                "title": "Implantamos, treinamos e conduzimos o go-live",
+                "description": "Nossa equipe técnica conduz a implementação sem parar a produção, oferece treinamento em campo e acompanha o desempenho. Desde o primeiro dia, você monitora valor gerado e escala a adoção sem atrito."
+            }
+        ]
+    },
+    "more_than_machines": {
+        "title": "Decida com clareza. <br /> Produza sem paradas.",
+        "cta": "Escolha a Tractian"
+    },
     "faq": {
         "label": "FAQ",
         "title": "Perguntas Frequentes",
         "items": [
             {
-                "question": "Como posso reduzir o tempo de inatividade não planejado em minha planta?",
-                "answer": "O monitoramento de condição da Tractian detecta falhas em estágio inicial e envia alertas antes que as quebras aconteçam - dando a você tempo para agir. Combinado com nosso CMMS, esses alertas geram automaticamente ordens de serviço, atribuem tarefas e acompanham o progresso, para que nada passe despercebido. Você previne falhas e se mantém organizado enquanto faz isso."
+                "question": "Como a Tractian ajuda a reduzir paradas não planejadas?",
+                "answer": "O <a class='underline' href='https://tractian.com/solucoes/monitoramento-condicao/smart-trac' target='_blank' rel='noreferrer'>monitoramento de condição da Tractian</a> detecta falhas em estágio inicial e envia alertas antes da quebra, aumentando seu tempo de reação. Combinado com nosso <a class='underline' href='https://tractian.com/cmms/tracos' target='_blank' rel='noreferrer'>CMMS</a>, esses alertas geram automaticamente ordens de serviço, atribuem tarefas e acompanham o progresso. Tudo em um só fluxo, do alerta à correção. Sua planta roda com menos surpresas e mais controle."
             },
             {
-                "question": "Posso provar o ROI usando a Tractian?",
-                "answer": "A Tractian é construída para ativos industriais - de motores e bombas a compressores, redutores e muito mais. Se ele se move, vibra ou aquece, podemos ajudá-lo a monitorar."
+                "question": "Consigo comprovar ROI usando a Tractian?",
+                "answer": "Sim. A Tractian fornece os dados para demonstrar ROI claro através da redução do tempo de downtime não planejado, menores custos de manutenção (prevenindo reparos de emergência) e prolongando a vida útil dos ativos. Assim, você quantifica o impacto financeiro com assertividade e otimiza sua eficiência operacional."
             },
             {
-                "question": "Quão difícil é instalar e começar a usar a Tractian?",
-                "answer": "É plug-and-play. Os sensores de vibração são instalados em minutos e nossa plataforma é intuitiva - sem necessidade de integração ou treinamento complexo. A maioria das equipes está operando em um dia."
+                "question": "É difícil instalar e começar a usar a Tractian?",
+                "answer": "Não. Os sensores são plug-and-play, instalados em minutos, e o software é intuitivo – sem curva de aprendizado ou processos demorados. A maioria das equipes começa a usar no mesmo dia."
             },
             {
-                "question": "A Tractian realmente pode ajudar se minha equipe estiver com falta de pessoal?",
-                "answer": "Sim. Nosso monitoramento de condição aponta os problemas, enquanto o CMMS os transforma em tarefas claras e acionáveis. Juntos, eles eliminam o tempo gasto analisando dados, adivinhando prioridades ou perseguindo papelada. Você recebe alertas diretos ao ponto, agendamento inteligente e visibilidade total para que sua equipe possa agir rápido - mesmo com menos mãos."
+                "question": "A Tractian funciona mesmo com equipe reduzida?",
+                "answer": "Sim. Nosso monitoramento de condição identifica os problemas, enquanto o CMMS os transforma em tarefas claras e acionáveis. Juntos, eles eliminam o tempo gasto analisando dados, adivinhando prioridades ou buscando papelada. Você recebe alertas diretos, agendamento inteligente e total visibilidade para que sua equipe possa agir rapidamente – mesmo com menos pessoas."
             },
             {
-                "question": "Preciso substituir meus sistemas atuais para usar a Tractian?",
-                "answer": "Não. A Tractian foi projetada para funcionar junto com suas ferramentas existentes, incluindo ERPs, sistemas de manutenção e planilhas. Você pode começar de onde está e escalar sem interrupções."
+                "question": "Preciso trocar meus sistemas atuais para usar a Tractian?",
+                "answer": "Não. A solução se integra aos sistemas que você já usa: ERP, ferramentas de BI, planilhas ou softwares de manutenção. Dá pra começar leve, sem interrupções, e escalar com o tempo."
             },
             {
-                "question": "Como a Tractian apoia a conformidade e a preparação para auditorias?",
-                "answer": "A Tractian incorpora o compliance na manutenção diária. Ela rastreia validações de segurança, permissões de trabalho, procedimentos (SOPs) e logs históricos em um só lugar - para que você possa exportar relatórios instantaneamente e provar a devida diligência durante auditorias ou inspeções."
+                "question": "A Tractian ajuda na conformidade e preparação para auditorias?",
+                "answer": "Sim. A plataforma centraliza POPs, ordens de serviço, apontamentos e validações de segurança, tudo com rastreabilidade e exportação instantânea. Você reduz o esforço nas auditorias e garante que a operação esteja sempre dentro do esperado."
             },
             {
-                "question": "Que tipo de relatório a Tractian oferece?",
-                "answer": "A Tractian oferece insights prontos para a liderança, incluindo custos de manutenção, backlog, taxas de execução, saúde dos ativos e produtividade da mão de obra. Os relatórios podem ser personalizados por área, período ou tipo de ativo - e exportados para planejamento ou apresentações."
+                "question": "Quais relatórios a Tractian oferece?",
+                "answer": "A Tractian oferece insights prontos para liderança, incluindo custos de manutenção, backlog, taxas de execução, saúde dos ativos e produtividade da mão de obra. Os relatórios podem ser filtrados por setor, período ou tipo de ativo – prontos para tomada de decisão ou apresentação para liderança."
             },
             {
-                "question": "A Tractian é fácil de usar para os técnicos?",
-                "answer": "Sim. A Tractian é mobile-first e construída para o campo. Tarefas, checklists e diagnósticos estão disponíveis em apenas alguns toques - ajudando sua equipe a executar ordens de serviço, validar reparos e manter a produtividade sem administração extra."
+                "question": "A Tractian é fácil de usar para Técnicos de Manutenção?",
+                "answer": "Sim. A plataforma é feita para o chão de fábrica. Ordens, checklists e diagnósticos são acessados em poucos cliques – o que acelera a execução, reduz dúvidas e mantém o ritmo sem precisar de preenchimento manual."
             },
             {
-                "question": "Que tipo de suporte está incluído com a Tractian?",
-                "answer": "Você terá suporte total na integração, um gerente de conta dedicado e acesso total à nossa equipe de engenharia certificada pela CAT. Seja treinamento, integração ou estratégia, estamos com você em cada etapa do caminho."
+                "question": "Que tipo de suporte está incluso?",
+                "answer": "Você terá apoio completo de onboarding, acompanhamento com gerente de conta e acesso total à equipe técnica da Tractian. Seja integração, treinamento ou estratégia, a estrutura está pronta para acelerar o uso e garantir impacto."
             },
             {
                 "question": "Posso usar a Tractian em várias unidades?",
-                "answer": "Com certeza. A Tractian suporta visibilidade multissite nativamente. Você pode monitorar o desempenho em várias instalações, comparar resultados e padronizar processos em escala."
+                "answer": "Sim. A plataforma oferece visibilidade multi-planta nativa, permitindo comparar desempenho entre fábricas, padronizar processos e tomar decisões em escala, tudo em um único ambiente."
             },
             {
-                "question": "Com quais tipos de máquinas ou equipamentos a Tractian trabalha?",
-                "answer": "A Tractian foi projetada para suportar uma ampla gama de equipamentos críticos - de motores e bombas a compressores e outros ativos industriais - sejam eles modernos ou antigos."
+                "question": "Quais tipos de máquinas ou ativos a Tractian monitora?",
+                "answer": "A Tractian é compatível com ativos industriais críticos, independentemente da idade ou complexidade, como motores, bombas, compressores, redutores e muito mais."
             },
             {
-                "question": "A Tractian requer Wi-Fi ou redes internas?",
-                "answer": "Os sensores da Tractian usam conectividade independente, portanto não há necessidade de acesso à rede interna ou configuração complexa de TI. Seus dados são sincronizados automaticamente com nossa plataforma de nuvem segura. Você pode acessar o software de qualquer computador com acesso à internet ou usar o aplicativo móvel - mesmo offline - direto do chão de fábrica."
+                "question": "A Tractian depende de Wi-Fi ou rede interna?",
+                "answer": "Não. Os sensores funcionam com conectividade própria e segura, sem necessidade de infraestrutura de TI local. Os dados são enviados automaticamente para a nuvem e podem ser acessados via navegador ou app – inclusive offline, direto do chão de fábrica."
             },
             {
-                "question": "A Tractian pode ajudar na padronização de processos entre equipes?",
-                "answer": "A Tractian oferece insights prontos para a liderança, incluindo custos de manutenção, backlog, taxas de execução, saúde dos ativos e produtividade da mão de obra. Os relatórios podem ser personalizados por área, período ou tipo de ativo - e exportados para planejamento ou apresentações."
+                "question": "A Tractian ajuda a padronizar processos entre turnos e times?",
+                "answer": "Sim. As POPs digitais, checklists de segurança e rastreabilidade completa permitem saber exatamente o que foi feito, quando e por quem. Você garante repetibilidade e consistência entre equipes, turnos e plantas."
             },
             {
-                "question": "Posso migrar meus dados de manutenção existentes?",
-                "answer": "Sim. Fornecemos ferramentas fáceis de migração de dados e suporte prático para trazer seus registros históricos do Excel, ERP, CMMS ou outros sistemas. Você não perderá seus dados legados."
+                "question": "Posso migrar meus dados atuais de manutenção?",
+                "answer": "Sim. A Tractian possui ferramentas intuitivas e suporte técnico para importar históricos de ERPs, planilhas, softwares legados ou CMMSs antigos, sem perda de dados."
             },
             {
-                "question": "A Tractian se integra às minhas ferramentas existentes?",
-                "answer": "Sim. Oferecemos integrações com ERPs e suportamos fluxos de trabalho personalizados por meio de nossa API aberta. Também fornecemos migração gratuita do seu CMMS atual, juntamente com ferramentas fáceis de usar para importar dados do Excel ou outros formatos de arquivo."
+                "question": "A Tractian integra com meus sistemas atuais?",
+                "answer": "Sim. Oferecemos API aberta para fluxos personalizados e compatibilidade com ERPs. Também migramos dados do seu CMMS atual sem custo adicional, e aceitamos formatos como Excel, CSV ou similares."
             },
             {
                 "question": "A Tractian é segura?",
-                "answer": "Sim. A Tractian está em conformidade com os principais padrões de segurança e qualidade, incluindo SOC 2, ISO 27001 e ISO 9001. Nossa plataforma suporta Single Sign-On (SSO), autenticação de dois fatores (MFA) e controles de acesso granulares baseados em funções para garantir que os dados estejam protegidos e acessíveis apenas a usuários autorizados. Todos os dados são criptografados em trânsito e em repouso. Visite nossa página do Trust Center para mais informações."
+                "answer": "Sim. A Tractian é certificada em segurança e qualidade (SOC 2, ISO 27001 e ISO 9001). Nossa plataforma possui login único (SSO), autenticação multifator (MFA) e controle de acesso granular por função. Todos os dados são criptografados em trânsito e em repouso. Visite nosso Trust Center para saber mais."
             },
             {
-                "question": "Quanto custa a Tractian?",
-                "answer": "Para o nosso plano Bundled, combinando Sensores de Monitoramento de Condição e Software de Gestão de Manutenção, o preço depende do tamanho e da complexidade da sua operação. Trabalharemos com você para construir uma cotação personalizada com base nas suas necessidades, sem taxas ocultas. Tudo o que você precisa está incluído em um pacote simples e integrado."
+                "question": "Quanto custa as soluções da Tractian?",
+                "answer": "Depende da sua operação. Para nosso plano Bundle, combinamos sensores de monitoramento com o CMMS e montamos uma proposta sob medida, considerando número de ativos, sensores e usuários – tudo em um pacote integrado e sem taxas escondidas. Transparência total desde o primeiro contato."
+            },
+            {
+                "question": "A Tractian atende apenas Gerentes Industriais?",
+                "answer": "Não. A Tractian é usada por todos os níveis envolvidos na operação: supervisores, engenheiros, gerentes de manutenção, técnicos e analistas de confiabilidade. Se você precisa manter a planta funcionando, a Tractian é para você."
             }
         ]
     }

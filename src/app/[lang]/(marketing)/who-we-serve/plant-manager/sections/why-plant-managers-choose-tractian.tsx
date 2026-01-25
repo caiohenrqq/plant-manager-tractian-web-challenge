@@ -3,7 +3,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 type WhyTab = {
     title: string;
@@ -11,6 +11,16 @@ type WhyTab = {
     imageAlt: string;
     imageSrc: string;
 };
+
+type WhyDictionary = {
+    label: string;
+    title: string;
+    items: WhyTab[];
+};
+
+interface WhyPlantManagersChooseTractianProps {
+    dictionary: WhyDictionary;
+}
 
 const CheckBadgeIcon = () => {
     return (
@@ -36,43 +46,10 @@ const CheckBadgeIcon = () => {
     );
 };
 
-export const WhyPlantManagersChooseTractian = () => {
-    const tabs = useMemo<WhyTab[]>(
-        () => [
-            {
-                title: "Prove the ROI, not just the effort",
-                description:
-                    "Stop debating maintenance investments. Tractian gives you real numbers tied to real results - failures prevented, hours saved, resources optimized. It’s the kind of data that makes budget conversations easier.",
-                imageAlt: "Prove the ROI, not just the effort",
-                imageSrc:
-                    "/why-plant-managers-choose-tractian/prove-the-roi.avif",
-            },
-            {
-                title: "Get ahead of downtime before it escalates",
-                description:
-                    "See the earliest signs of failure and take action before it snowballs into a crisis. Tractian helps your team to go from reactive firefighting to proactive planning - with fewer surprises and fewer urgent calls.",
-                imageAlt: "Get ahead of downtime before it escalates",
-                imageSrc: "/why-plant-managers-choose-tractian/get-ahead.avif",
-            },
-            {
-                title: "Run a leaner, more effective team",
-                description:
-                    "Labor is tight, training takes time, and turnover hurts. Tractian gives your existing team tools that are intuitive and powerful - helping them improve their skills, solve problems faster, follow plans clearly, and deliver more every shift.",
-                imageAlt: "Run a leaner, more effective team",
-                imageSrc:
-                    "/why-plant-managers-choose-tractian/run-a-leaner.avif",
-            },
-            {
-                title: "Keep audits simple, compliance covered",
-                description:
-                    "Tractian helps standardize your processes, organize maintenance records, and generate reliable reports - so audits are easier, risks are reduced, and compliance becomes part of the daily routine.",
-                imageAlt: "Keep audits simple, compliance covered",
-                imageSrc:
-                    "/why-plant-managers-choose-tractian/keeps-audit-simple.avif",
-            },
-        ],
-        [],
-    );
+export const WhyPlantManagersChooseTractian = ({
+    dictionary,
+}: WhyPlantManagersChooseTractianProps) => {
+    const tabs = dictionary.items;
 
     const [activeIndex, setActiveIndex] = useState(0);
     const sectionRef = useRef<HTMLElement>(null);
@@ -124,10 +101,10 @@ export const WhyPlantManagersChooseTractian = () => {
                     className="flex w-full flex-col gap-4"
                 >
                     <p className="text-body-md uppercase text-blue-600">
-                        WHY PLANT MANAGERS CHOOSE TRACTIAN
+                        {dictionary.label}
                     </p>
                     <h2 className="text-title-lg font-bold text-slate-700">
-                        Run a tighter ship without extra burden
+                        {dictionary.title}
                     </h2>
                 </article>
 

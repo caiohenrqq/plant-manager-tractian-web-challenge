@@ -12,14 +12,24 @@ const interTight = Inter_Tight({
     variable: "--font-inter-tight",
 });
 
-export const metadata: Metadata = {
-    title: "For the Plant Manager Who Wants to Lead with Confidence",
-    description:
-        "Make smarter decisions, faster. Tractian gives you clarity, control, and confidence - so you can lead the plant and prove the ROI. Get a Demo.",
-    icons: {
-        icon: "/favicon.svg",
-    },
-};
+export async function generateMetadata({
+    params,
+}: {
+    params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+    const { lang } = await params;
+    const localeLang = lang as Locale;
+    const dictionary = await getDictionary(localeLang);
+    const metadata = dictionary.plantManager.metadata;
+
+    return {
+        title: metadata?.title,
+        description: metadata?.description,
+        icons: {
+            icon: "/favicon.svg",
+        },
+    };
+}
 
 interface RootLayoutProps {
     children: React.ReactNode;
@@ -43,7 +53,7 @@ export default async function RootLayout({
                 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
             </head>
             <body className={inter.className}>
-                <Navbar dictionary={dictionary.plantManager.navbar} />
+                <Navbar dictionary={dictionary.navbar} />
                 <main>{children}</main>
                 <Footer lang={localeLang} />
             </body>

@@ -76,9 +76,11 @@ export const FAQ = ({ dictionary }: FAQProps) => {
                                         "overflow-hidden text-left text-slate-500 text-body-md transition-all ease-in-out",
                                         isOpen ? "max-h-[400px]" : "max-h-0",
                                     )}
-                                >
-                                    {item.answer}
-                                </p>
+                                    // biome-ignore lint/security/noDangerouslySetInnerHtml: <rich text links>
+                                    dangerouslySetInnerHTML={{
+                                        __html: item.answer,
+                                    }}
+                                />
                             </button>
                         );
                     })}

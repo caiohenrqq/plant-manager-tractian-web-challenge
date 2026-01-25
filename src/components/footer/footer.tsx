@@ -7,6 +7,7 @@ import { InstagramIcon } from "../icons/instagram-icon/instagram-icon";
 import { LinkedinIcon } from "../icons/linkedin-icon/linkedin-icon";
 import { PhoneIcon } from "../icons/phone-icon/phone-icon";
 import { PrivacyChoicesIcon } from "../icons/privacy-choices-icon/privacy-choices-icon";
+import { TiktokIcon } from "../icons/TiktokIcon/tiktok-icon";
 import { XIcon } from "../icons/x-icon/x-icon";
 import { YoutubeIcon } from "../icons/youtube-icon/youtube-icon";
 import { TractianLogo } from "../TractianLogo/tractian-logo";
@@ -15,6 +16,17 @@ import { FOOTER_BADGES, getFooterSections } from "./footer.constants";
 export const Footer = async ({ lang }: { lang: Locale }) => {
     const dictionary = await getDictionary(lang);
     const footerDictionary = dictionary.footer;
+
+    const socialLinks = footerDictionary.social ?? {
+        linkedin: "https://www.linkedin.com/company/get-tractian/",
+        facebook: "https://www.facebook.com/get.tractian/",
+        instagram: "https://www.instagram.com/get.tractian/",
+        youtube: "https://www.youtube.com/channel/UCmrRZOCxvMbDnR5haGfFe8w",
+        x: "https://x.com/tractian",
+    };
+
+    const showTiktok =
+        (lang === "es" || lang === "pt") && Boolean(socialLinks.tiktok);
 
     const footerSections = getFooterSections(footerDictionary);
 
@@ -68,7 +80,9 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                                     const isExternal = Boolean(link.isExternal);
                                     const href = isExternal
                                         ? link.href
-                                        : `/${lang}${link.href}`;
+                                        : /^\/(en|es|pt)(\/|$)/.test(link.href)
+                                          ? link.href
+                                          : `/${lang}${link.href}`;
 
                                     if (isExternal) {
                                         return (
@@ -115,7 +129,11 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                                         );
                                         const href = isExternal
                                             ? link.href
-                                            : `/${lang}${link.href}`;
+                                            : /^\/(en|es|pt)(\/|$)/.test(
+                                                    link.href,
+                                                )
+                                              ? link.href
+                                              : `/${lang}${link.href}`;
 
                                         if (isExternal) {
                                             return (
@@ -155,7 +173,9 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                                     const isExternal = Boolean(link.isExternal);
                                     const href = isExternal
                                         ? link.href
-                                        : `/${lang}${link.href}`;
+                                        : /^\/(en|es|pt)(\/|$)/.test(link.href)
+                                          ? link.href
+                                          : `/${lang}${link.href}`;
 
                                     if (isExternal) {
                                         return (
@@ -224,7 +244,7 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                         <div className="flex items-center gap-x-4 lg:gap-x-6">
                             <a
                                 className="transition-all ease-in-out lg:hover:brightness-110 "
-                                href="https://www.linkedin.com/company/get-tractian/"
+                                href={socialLinks.linkedin}
                                 target="_blank"
                                 rel="noreferrer"
                                 title="Linkedin"
@@ -235,7 +255,7 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
 
                             <a
                                 className="transition-all ease-in-out lg:hover:brightness-110 "
-                                href="https://www.facebook.com/get.tractian/"
+                                href={socialLinks.facebook}
                                 target="_blank"
                                 rel="noreferrer"
                                 title="Facebook"
@@ -246,7 +266,7 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
 
                             <a
                                 className="transition-all ease-in-out lg:hover:brightness-110 "
-                                href="https://www.instagram.com/get.tractian/"
+                                href={socialLinks.instagram}
                                 target="_blank"
                                 rel="noreferrer"
                                 title="Instagram"
@@ -257,7 +277,7 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
 
                             <a
                                 className="transition-all ease-in-out lg:hover:brightness-110 "
-                                href="https://www.youtube.com/channel/UCmrRZOCxvMbDnR5haGfFe8w"
+                                href={socialLinks.youtube}
                                 target="_blank"
                                 rel="noreferrer"
                                 title="Youtube"
@@ -266,9 +286,22 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                                 <YoutubeIcon className="h-4 w-4 text-slate-400 transition hover:text-slate-500" />
                             </a>
 
+                            {showTiktok ? (
+                                <a
+                                    className="transition-all ease-in-out lg:hover:brightness-110 "
+                                    href={socialLinks.tiktok}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    title="TikTok"
+                                >
+                                    <span className="sr-only">TikTok</span>
+                                    <TiktokIcon className="h-4 w-4 text-slate-400 transition hover:text-slate-500" />
+                                </a>
+                            ) : null}
+
                             <a
                                 className="transition-all ease-in-out lg:hover:brightness-110 "
-                                href="https://x.com/tractian"
+                                href={socialLinks.x}
                                 target="_blank"
                                 rel="noreferrer"
                                 title="Twitter"
@@ -279,7 +312,10 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
 
                             <a
                                 className="group relative flex items-center gap-x-2 text-slate-400 transition "
-                                href="tel:+18334388722"
+                                href={
+                                    footerDictionary.phoneHref ??
+                                    "tel:+18334388722"
+                                }
                             >
                                 <PhoneIcon
                                     className="h-4 w-4"
@@ -294,7 +330,10 @@ export const Footer = async ({ lang }: { lang: Locale }) => {
                         <div className="flex flex-col lg:items-end">
                             <a
                                 className=" "
-                                href="https://maps.app.goo.gl/DTDjgu4zXJrxbfWT9"
+                                href={
+                                    footerDictionary.addressHref ??
+                                    "https://maps.app.goo.gl/DTDjgu4zXJrxbfWT9"
+                                }
                                 target="_blank"
                                 rel="noreferrer"
                             >
