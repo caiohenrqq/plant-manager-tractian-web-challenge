@@ -45,6 +45,8 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
+<img width="1711" height="1016" alt="{18E7077B-2CB2-468C-B6D8-EE5814B9F40D}" src="https://github.com/user-attachments/assets/50d88bcf-c5b4-4d71-8b94-4bafdbe7f7cf" />
+
 This repository contains a localized marketing experience for Tractian’s Plant Manager audience. It is a technical challenge project and is not intended for reuse.
 
 Live URL: https://plant-manager-tractian-web-challeng.vercel.app/en/who-we-serve/plant-manager
