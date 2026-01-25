@@ -1,101 +1,174 @@
 {
     "hero": {
-        "title": "Feito para o Gerente de Planta",
-        "description": "O único Sistema de Manutenção desenvolvido pensando na rotina de quem gerencia a operação industrial.",
-        "cta": "Solicitar uma demonstração",
-        "image_alt": "Dashboard do Gerente de Planta"
+        "label": "MANTENHA A OPERAÇÃO RODANDO. ATINJA SUAS METAS.",
+        "title": "Para o Gerente de Planta <br class='hidden xl:block' /> que quer Liderar com <br class='hidden xl:block' /> Confiança",
+        "description": "Tome decisões mais inteligentes, mais rápido. A Tractian te dá clareza, controle <br class='hidden xl:block' /> e confiança - para você liderar a planta e provar o ROI.",
+        "cta": "Agendar demonstração",
+        "image_alt": "Dashboard do Gerente de Planta",
+        "testimonial": {
+            "text": "“Com tudo centralizado na plataforma da Tractian, finalmente temos a visibilidade para agir rápido, planejar melhor e mostrar resultados reais.”",
+            "author": "Paul Morais",
+            "role": "Gerente de Planta",
+            "company": "The Fillo Factory"
+        }
     },
     "navbar": {
+        "actions": {
+            "login": "Login",
+            "get_demo": "Agendar Demo"
+        },
+        "links": {
+            "solutions": "Soluções",
+            "who_we_serve": "Quem Atendemos",
+            "resources": "Materiais",
+            "company": "Sobre",
+            "pricing": "Planos"
+        },
         "solutions": {
             "condition_monitoring": {
-                "title": "Tractian Condition Monitoring",
+                "title": "Monitoramento Online",
                 "items": [
                     {
-                        "title": "Vibration Sensor & Analysis",
-                        "description": "All the tools you need to remotely monitor machine health.",
+                        "title": "Sensor de Vibração e Análise",
+                        "description": "Ferramentas para monitorar remotamente a saúde das máquinas.",
                         "href": "#"
                     },
                     {
-                        "title": "AI Failure Detection",
-                        "description": "Spot issues early, trigger automatic alerts.",
+                        "title": "Detecção de Falhas com IA",
+                        "description": "Identifique problemas cedo, dispare alertas automáticos.",
                         "href": "#"
                     },
                     {
-                        "title": "Reliability & Root Cause Analysis",
-                        "description": "Get to the why faster, build your reliability program.",
+                        "title": "Confiabilidade e Análise de Causa Raiz",
+                        "description": "Descubra o porquê mais rápido, construa seu programa de confiabilidade.",
                         "href": "#"
                     },
                     {
-                        "title": "Downtime Prevention & Reporting",
-                        "description": "Uncover failure trends, act before breakdowns happen.",
+                        "title": "Prevenção de Downtime",
+                        "description": "Descubra tendências de falha, aja antes que quebras aconteçam.",
                         "href": "#"
                     },
                     {
-                        "title": "Sensor Specifications",
-                        "description": "Monitor real-time vibration, temperature, runtime, and RPM.",
+                        "title": "Especificações do Sensor",
+                        "description": "Monitore vibração, temperatura, horímetro e RPM em tempo real.",
                         "href": "#"
                     }
                 ]
             },
             "cmms": {
-                "title": "Tractian CMMS",
+                "title": "Software de Manutenção (CMMS)",
                 "items": [
                     {
-                        "title": "Troubleshooting & SOPs",
-                        "description": "Guide technicians with smart SOPs and checklists.",
+                        "title": "Procedimentos e Checklists",
+                        "description": "Guie técnicos com procedimentos e checklists inteligentes.",
                         "href": "#"
                     },
                     {
-                        "title": "Work Order Management",
-                        "description": "Plan, assign, and track every work order in one place.",
+                        "title": "Gestão de Ordens de Serviço",
+                        "description": "Planeje, atribua e acompanhe cada ordem de serviço em um só lugar.",
                         "href": "#"
                     },
                     {
-                        "title": "Parts Inventory Management",
-                        "description": "Track critical parts and link them to maintenance tasks.",
+                        "title": "Gestão de Estoque e Peças",
+                        "description": "Rastreie peças críticas e vincule-as a tarefas de manutenção.",
                         "href": "#"
                     },
                     {
-                        "title": "Preventive Maintenance",
-                        "description": "Automate tasks, prevent failures, and cut downtime.",
+                        "title": "Manutenção Preventiva",
+                        "description": "Automatize tarefas, previna falhas e reduza o tempo de inatividade.",
                         "href": "#"
                     },
                     {
-                        "title": "Integrations",
-                        "description": "Connect Tractian with ERPs, sensors, and data systems.",
+                        "title": "Integrações",
+                        "description": "Conecte a Tractian com ERPs, sensores e sistemas de dados.",
                         "href": "#"
                     }
                 ]
             },
             "oee": {
-                "title": "Tractian OEE",
+                "title": "Gestão de Eficiência (OEE)",
                 "items": [
                     {
-                        "title": "AI Production Tracking",
-                        "description": "Get status of production, lines, stations with live insights.",
+                        "title": "Rastreamento de Produção com IA",
+                        "description": "Obtenha status de produção, linhas e estações com insights ao vivo.",
                         "href": "#"
                     },
                     {
-                        "title": "Operator Performance",
-                        "description": "Connect and empower the frontline.",
+                        "title": "Performance do Operador",
+                        "description": "Conecte e empodere a linha de frente.",
                         "href": "#"
                     },
                     {
-                        "title": "Digitized Quality",
-                        "description": "Take quality forms and measurements digital.",
+                        "title": "Qualidade Digitalizada",
+                        "description": "Digitalize formulários de qualidade e medições.",
                         "href": "#"
                     },
                     {
-                        "title": "Custom Dashboards",
-                        "description": "Drive operations with real-time data reports.",
+                        "title": "Dashboards Personalizados",
+                        "description": "Opere com relatórios de dados em tempo real.",
                         "href": "#"
                     },
                     {
-                        "title": "Utility & Process Analytics",
-                        "description": "Analyze energy consumption and process metrics.",
+                        "title": "Analítico de Utilidades e Processos",
+                        "description": "Analise o consumo de energia e métricas de processo.",
                         "href": "#"
                     }
                 ]
+            }
+        },
+        "company": {
+            "about_tractian": "Sobre a Tractian",
+            "others": "Outros",
+            "items": {
+                "about_us": "Sobre Nós",
+                "careers": "Carreiras",
+                "newsroom": "Imprensa",
+                "contact_us": "Fale Conosco",
+                "referrals": "Indicações",
+                "trust_center": "Trust Center"
+            }
+        },
+        "pricing": {
+            "items": {
+                "condition_monitoring": "Monitoramento Online",
+                "cmms_software": "Software de Manutenção"
+            }
+        },
+        "resources": {
+            "resources_center": "Central de Recursos",
+            "customer_hub": "Área do Cliente",
+            "items": {
+                "case_studies": "Casos de Sucesso",
+                "ebooks": "Ebooks",
+                "blog": "Blog",
+                "templates": "Modelos",
+                "calculators": "Calculadoras",
+                "events_webinars": "Eventos e Webinars",
+                "sops": "Procedimentos",
+                "chatgpt_plugins": "Plugins ChatGPT",
+                "product_updates": "Novidades do Produto",
+                "tractian_academy": "Tractian Academy",
+                "help_center": "Central de Ajuda"
+            }
+        },
+        "who_we_serve": {
+            "by_role": "Por Cargo",
+            "by_sector": "Por Setor",
+            "items": {
+                "plant_manager": "Gerente de Planta",
+                "reliability_engineer": "Engenheiro de Confiabilidade",
+                "maintenance_engineer": "Engenheiro de Manutenção",
+                "manufacturing_engineer": "Engenheiro de Produção",
+                "automotive_parts": "Automotivo e Peças",
+                "chemicals": "Químico",
+                "facilities": "Facilities",
+                "fleet": "Frotas",
+                "food_beverage": "Alimentos e Bebidas",
+                "heavy_equipment": "Equipamentos Pesados",
+                "manufacturing": "Manufatura",
+                "mills_agriculture": "Papel, Celulose e Agronegócio",
+                "mining_metals": "Mineração e Metais",
+                "oil_gas": "Óleo e Gás"
             }
         }
     },
