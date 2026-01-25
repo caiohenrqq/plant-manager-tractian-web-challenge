@@ -7,7 +7,7 @@ import { DigitizedQualityIcon } from "@/components/icons/DigitizedQualityIcon/di
 import { DowntimePreventionIcon } from "@/components/icons/DowntimePreventionIcon/downtime-prevention-icon";
 import { IntegrationsIcon } from "@/components/icons/IntegrationsIcon/integrations-icon";
 import { InventoryIcon } from "@/components/icons/InventoryIcon/inventory-icon";
-import { ItemIcon } from "@/components/icons/ItemIcon/item-icon";
+import { ItemIcon as DefaultItemIcon } from "@/components/icons/ItemIcon/item-icon";
 import { OeeIcon } from "@/components/icons/OeeIcon/oee-icon";
 import { OperatorPerformanceIcon } from "@/components/icons/OperatorPerformanceIcon/operator-performance-icon";
 import { PreventiveMaintenanceIcon } from "@/components/icons/PreventiveMaintenanceIcon/preventive-maintenance-icon";
@@ -106,7 +106,8 @@ export const SolutionsMenu = ({
 
                     <div className="ml-4 flex w-full flex-col gap-3">
                         {category.items.map((item: any, index: number) => {
-                            const ItemIcon = category.itemIcons[index] ?? ItemIcon;
+                            const ItemIcon =
+                                category.itemIcons[index] ?? DefaultItemIcon;
                             return (
                                 <MobileMenuLink
                                     key={item.title}

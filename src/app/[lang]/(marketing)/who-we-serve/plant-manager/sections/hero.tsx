@@ -29,10 +29,6 @@ export const Hero = ({
             <div className="relative z-10 flex w-full max-w-full justify-end bg-blue-950 px-4 pb-12 pt-14 md:max-w-[50%] md:items-center md:bg-blue-950/80 lg:px-12 lg:py-16 xl:py-20 xl:pl-16 xl:pr-24 3xl:min-h-[675px] 4xl:min-h-[695px]">
                 <div className="flex w-full flex-col items-center gap-8 md:w-fit md:items-start">
                     <article className="relative z-20 flex w-full flex-col items-center gap-4 md:items-start">
-                        {/* FIXED: Mobile-first logic
-                            1. text-body-sm (Default/Mobile)
-                            2. md:text-body-md (Desktop override)
-                        */}
                         <p className="text-center text-body-sm md:text-body-md font-light! text-white">
                             {dictionary.label}
                         </p>
@@ -45,11 +41,6 @@ export const Hero = ({
                             }}
                         />
 
-                        {/* FIXED: Mobile-first logic
-                            1. text-body-sm (Default/Mobile)
-                            2. md:text-body-md (Desktop override)
-                            3. md:text-left (Desktop alignment)
-                        */}
                         <p
                             className="text-center text-body-sm md:text-body-md font-light! text-white md:text-left"
                             // biome-ignore lint/security/noDangerouslySetInnerHtml: <pixel-perfect reason>
@@ -63,9 +54,9 @@ export const Hero = ({
                         data-slot="hero-cta"
                         type="button"
                         onClick={onGetDemoClick}
-                        className="relative z-30 mx-auto flex h-10 w-full max-w-fit items-center justify-center gap-2 rounded-xs bg-blue-600 px-4 text-center text-white text-body-md transition duration-150 ease-in-out hover:bg-blue-900 active:bg-blue-950 disabled:cursor-not-allowed disabled:bg-slate-300 md:mx-0"
+                        className="cursor-pointer relative z-30 mx-auto flex h-10 w-full max-w-fit items-center justify-center gap-2 rounded-xs bg-blue-600 px-4 text-center text-white text-body-md transition duration-150 ease-in-out hover:bg-blue-900 active:bg-blue-950 disabled:cursor-not-allowed disabled:bg-slate-300 md:mx-0"
                     >
-                        <span className="text-label-lg text-white font-medium!">
+                        <span className="text-label-md text-white font-medium!">
                             {dictionary.cta}
                         </span>
                         <svg
