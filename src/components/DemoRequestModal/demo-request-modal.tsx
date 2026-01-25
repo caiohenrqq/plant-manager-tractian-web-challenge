@@ -60,19 +60,29 @@ export const DemoRequestModal = ({
     const [industrySectorValue, setIndustrySectorValue] = useState<string>("");
     const [solutionValue, setSolutionValue] = useState<string>("");
 
+    const isFormComplete =
+        name.trim().length > 0 &&
+        email.trim().length > 0 &&
+        phone.trim().length > 0 &&
+        jobTitleValue.trim().length > 0 &&
+        industrySectorValue.trim().length > 0 &&
+        solutionValue.trim().length > 0;
+
     const handleSubmit = (event: FormEvent) => {
         event.preventDefault();
 
+        if (!isFormComplete) return;
+
         const payload = {
-            name,
-            email,
-            phone,
-            jobTitle: jobTitleValue,
-            industrySector: industrySectorValue,
-            solutionOfInterest: solutionValue,
+            name: name.trim(),
+            email: email.trim(),
+            phone: phone.trim(),
+            jobTitle: jobTitleValue.trim(),
+            industrySector: industrySectorValue.trim(),
+            solutionOfInterest: solutionValue.trim(),
         };
 
-        console.log(payload);
+        console.log("Expected back-end format:", payload);
 
         onClose();
     };
@@ -203,6 +213,7 @@ export const DemoRequestModal = ({
                                         <button
                                             className="duration-150 min-w-full max-w-fit rounded-sm bg-green-600 px-6 py-3 text-center font-medium text-body-lg leading-[22px] text-white transition ease-in-out hover:bg-green-900 active:bg-green-950 disabled:cursor-not-allowed disabled:bg-slate-300 lg:leading-6"
                                             type="submit"
+                                            disabled={!isFormComplete}
                                         >
                                             {submitButton}
                                         </button>
