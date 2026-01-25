@@ -6,7 +6,7 @@ export const i18n = {
 export type Locale = (typeof i18n.locales)[number];
 
 export const PATHS = {
-    en: "/who-we-serve/plant-manager",
-    es: "/who-we-serve/gerente-de-planta",
+    en: "/en/who-we-serve/plant-manager",
+    es: "/es/who-we-serve/plant-manager",
     pt: "/solucoes-para-gerentes-industriais",
 } as const;
