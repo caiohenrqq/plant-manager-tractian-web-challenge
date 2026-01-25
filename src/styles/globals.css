@@ -73,6 +73,22 @@
     }
 }
 
+@layer utilities {
+    .text-title-md {
+        font-family: var(--font-inter-tight);
+        font-size: 1.25rem;
+        line-height: 2rem;
+        font-weight: 400;
+    }
+
+    @media (min-width: 1024px) {
+        .text-title-md {
+            font-size: 2rem;
+            line-height: 2.5rem;
+        }
+    }
+}
+
 @utility text-body-sm {
     font-size: 14px;
     line-height: 22px;
