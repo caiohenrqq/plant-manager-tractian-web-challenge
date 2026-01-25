@@ -227,5 +227,79 @@
                 ]
             }
         ]
+    },
+    "faq": {
+        "label": "FAQ",
+        "title": "Preguntas Frecuentes",
+        "items": [
+            {
+                "question": "¿Cómo puedo reducir el tiempo de inactividad no planificado en mi planta?",
+                "answer": "El monitoreo de condición de Tractian detecta fallas en etapa inicial y envía alertas antes de que ocurran averías, lo que le da tiempo para actuar. Combinado con nuestro CMMS, esas alertas generan automáticamente órdenes de trabajo, asignan tareas y rastrean el progreso, para que nada se pase por alto. Usted previene fallas y se mantiene organizado mientras lo hace."
+            },
+            {
+                "question": "¿Puedo demostrar el ROI usando Tractian?",
+                "answer": "Tractian está diseñado para activos industriales: desde motores y bombas hasta compresores, reductores y más. Si se mueve, vibra o se calienta, podemos ayudarlo a monitorearlo."
+            },
+            {
+                "question": "¿Qué tan difícil es instalar y empezar a usar Tractian?",
+                "answer": "Es plug-and-play. Los sensores de vibración se instalan en minutos y nuestra plataforma es intuitiva: no se requiere una incorporación o capacitación compleja. La mayoría de los equipos están funcionando en un día."
+            },
+            {
+                "question": "¿Puede Tractian realmente ayudar si mi equipo tiene poco personal?",
+                "answer": "Sí. Nuestro monitoreo de condición señala los problemas, mientras que el CMMS los convierte en tareas claras y ejecutables. Juntos, eliminan el tiempo dedicado a analizar datos, adivinar prioridades o perseguir papeleo. Obtiene alertas directas, programación inteligente y visibilidad total para que su equipo pueda actuar rápido, incluso con menos manos."
+            },
+            {
+                "question": "¿Necesito reemplazar mis sistemas actuales para usar Tractian?",
+                "answer": "No. Tractian está diseñado para funcionar junto con sus herramientas existentes, incluidos ERP, sistemas de mantenimiento y hojas de cálculo. Puede comenzar donde está y escalar sin interrupciones."
+            },
+            {
+                "question": "¿Cómo apoya Tractian el cumplimiento y la preparación para auditorías?",
+                "answer": "Tractian integra el cumplimiento en el mantenimiento diario. Rastrea validaciones de seguridad, permisos de trabajo, POE y registros históricos en un solo lugar, para que pueda exportar informes instantáneamente y demostrar la debida diligencia durante las auditorías o inspecciones."
+            },
+            {
+                "question": "¿Qué tipo de informes ofrece Tractian?",
+                "answer": "Tractian ofrece información lista para el liderazgo, incluidos costos de mantenimiento, backlog, tasas de ejecución, salud de los activos y productividad laboral. Los informes se pueden personalizar por área, período de tiempo o tipo de activo, y exportarse para planificación o presentaciones."
+            },
+            {
+                "question": "¿Es Tractian fácil de usar para los técnicos?",
+                "answer": "Sí. Tractian es mobile-first y está diseñado para el campo. Las tareas, listas de verificación y diagnósticos están disponibles en solo unos pocos toques, lo que ayuda a su equipo a ejecutar órdenes de trabajo, validar arreglos y mantenerse productivo sin administración adicional."
+            },
+            {
+                "question": "¿Qué tipo de soporte se incluye con Tractian?",
+                "answer": "Obtendrá soporte completo de incorporación, un gerente de cuenta dedicado y acceso total a nuestro equipo de ingeniería certificado por CAT. Ya sea capacitación, integración o estrategia, estamos con usted en cada paso del camino."
+            },
+            {
+                "question": "¿Puedo usar Tractian en múltiples sitios?",
+                "answer": "Absolutamente. Tractian admite la visibilidad de sitios múltiples de forma nativa. Puede monitorear el rendimiento en todas las instalaciones, comparar resultados y estandarizar procesos a escala."
+            },
+            {
+                "question": "¿Con qué tipos de máquinas o equipos trabaja Tractian?",
+                "answer": "Tractian está diseñado para admitir una amplia gama de equipos críticos, desde motores y bombas hasta compresores y otros activos industriales, ya sean modernos o antiguos."
+            },
+            {
+                "question": "¿Requiere Tractian Wi-Fi o redes internas?",
+                "answer": "Los sensores Tractian utilizan conectividad independiente, por lo que no hay necesidad de acceso a la red interna o una configuración de TI compleja. Sus datos se sincronizan automáticamente con nuestra plataforma segura en la nube. Puede acceder al software desde cualquier computadora con acceso a Internet o usar la aplicación móvil, incluso sin conexión, directamente desde la planta."
+            },
+            {
+                "question": "¿Puede Tractian ayudar a estandarizar procesos entre equipos?",
+                "answer": "Tractian ofrece información lista para el liderazgo, incluidos costos de mantenimiento, backlog, tasas de ejecución, salud de los activos y productividad laboral. Los informes se pueden personalizar por área, período de tiempo o tipo de activo, y exportarse para planificación o presentaciones."
+            },
+            {
+                "question": "¿Puedo migrar mis datos de mantenimiento existentes?",
+                "answer": "Sí. Proporcionamos herramientas de migración de datos sencillas y soporte práctico para traer sus registros históricos de Excel, ERP, CMMS u otros sistemas. No perderá sus datos heredados."
+            },
+            {
+                "question": "¿Se integra Tractian con mis herramientas existentes?",
+                "answer": "Sí. Ofrecemos integraciones con ERP y admitimos flujos de trabajo personalizados a través de nuestra API abierta. También proporcionamos migración gratuita desde su CMMS actual, junto con herramientas fáciles de usar para importar datos de Excel u otros formatos de archivo."
+            },
+            {
+                "question": "¿Es Tractian seguro?",
+                "answer": "Sí. Tractian cumple con los estándares clave de seguridad y calidad, incluidos SOC 2, ISO 27001 e ISO 9001. Nuestra plataforma admite el inicio de sesión único (SSO), la autenticación de múltiples factores (MFA) y controles de acceso granulares basados en roles para garantizar que los datos estén protegidos y solo sean accesibles para usuarios autorizados. Todos los datos están encriptados en tránsito y en reposo. Visite nuestra página del Trust Center para obtener más información."
+            },
+            {
+                "question": "¿Cuánto cuesta Tractian?",
+                "answer": "Para nuestro plan Bundled, que combina sensores de monitoreo de condición y software de gestión de mantenimiento, el precio depende del tamaño y la complejidad de su operación. Trabajaremos con usted para crear una cotización personalizada basada en sus necesidades, sin cargos ocultos. Todo lo que necesita está incluido en un paquete simple e integrado."
+            }
+        ]
     }
 }
