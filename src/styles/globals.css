@@ -19,11 +19,51 @@
     --color-on-brand: var(--color-on-brand);
     --color-on-danger: var(--color-on-danger);
     --font-mono: var(--font-mono);
-    --color-slate-500: var(--color-slate-500);
-    --color-slate-700: var(--color-slate-700);
-    --color-blue-600: var(--color-blue-600);
-    --color-blue-950: var(--color-blue-950);
-    --color-neutral-200: var(--color-neutral-200);
+    --color-slate-50: #f8fafc;
+    --color-slate-300: #cbd5e1;
+    --color-slate-400: #94a3b8;
+    --color-slate-500: #64748b;
+    --color-slate-700: #334155;
+    --color-slate-900: #0f172a;
+    --color-blue-50: #eff6ff;
+    --color-blue-600: #2563eb;
+    --color-blue-950: #172554;
+    --color-green-600: #16a34a;
+    --color-green-900: #14532d;
+    --color-green-950: #052e16;
+    --color-neutral-200: #e5e7eb;
+    --font-inter: Inter, sans-serif;
+    --font-inter-tight: "Inter Tight", sans-serif;
+}
+
+/* typography */
+
+@utility text-tag {
+    font-size: 12px;
+    line-height: 20px;
+}
+
+@utility text-body-sm {
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+}
+
+@utility text-quote {
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 400;
+    font-style: italic;
+}
+
+@utility text-body-md {
+    font-size: 14px;
+    line-height: 22px;
+
+    @media (min-width: 1024px) {
+        font-size: 16px;
+        line-height: 24px;
+    }
 }
 
 @utility text-label-md {
@@ -32,14 +72,13 @@
     font-weight: 400;
 }
 
-@utility text-title-lg {
-    font-family: var(--font-inter-tight);
-    font-size: 24px;
-    line-height: 32px;
+@utility text-body-lg {
+    font-size: 16px;
+    line-height: 28px;
 
     @media (min-width: 1024px) {
-        font-size: 40px;
-        line-height: 52px;
+        font-size: 18px;
+        line-height: 28px;
     }
 }
 
@@ -54,67 +93,45 @@
     }
 }
 
-@utility text-body-lg {
-    font-size: 16px;
-    line-height: 28px;
-}
-
-@utility text-body-md {
-    font-size: 14px;
-    line-height: 22px;
+@utility text-title-md {
+    font-family: var(--font-inter-tight);
+    font-size: 1.25rem;
+    line-height: 2rem;
 
     @media (min-width: 1024px) {
-        font-size: 16px;
-        line-height: 24px;
+        font-size: 32px;
+        line-height: 40px;
     }
 }
 
-@utility text-quote {
-    font-size: 14px;
-    line-height: 22px;
-    font-weight: 400;
-    font-style: italic;
+@utility text-title-lg {
+    font-family: var(--font-inter-tight);
+    font-size: 24px;
+    line-height: 32px;
+
+    @media (min-width: 1024px) {
+        font-size: 40px;
+        line-height: 52px;
+    }
+}
+
+/* utilities  */
+
+@utility duration-default {
+    transition-duration: 150ms;
+}
+
+@utility form-input {
+    @apply h-12 w-full rounded-sm bg-white px-3 text-body-md text-slate-700 outline outline-1 outline-slate-400 hover:outline-slate-700 focus:outline-2 focus:outline-blue-600 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:opacity-70 placeholder:text-slate-500;
 }
 
 @layer utilities {
-    .text-title-md {
-        font-family: var(--font-inter-tight);
-        font-size: 1.25rem;
-        line-height: 2rem;
-        font-weight: 400;
-    }
-
-    @media (min-width: 1024px) {
-        .text-title-md {
-            font-size: 2rem;
-            line-height: 2.5rem;
-        }
-    }
-}
-
-@utility text-body-sm {
-    font-size: 14px;
-    line-height: 22px;
-    font-weight: 400;
-}
-
-@utility text-tag {
-    font-size: 12px;
-    line-height: 20px;
-}
-
-@layer utilities {
-    .duration-default {
-        transition-duration: 150ms;
-    }
-
     .lg\:font-semibold {
         @media (min-width: 1024px) {
             font-weight: 600;
         }
     }
 
-    /* Swiper Pagination Styles */
     .swiper-pagination {
         position: relative;
         display: flex;
@@ -140,7 +157,6 @@
         background: #2563eb;
     }
 
-    /* Infinite Scroll Animation */
     @keyframes clientsCarousel_scroll {
         0% {
             transform: translateX(0);
@@ -148,7 +164,6 @@
 
         100% {
             transform: translateX(-1750px);
-            /* Half of 3500px */
         }
     }
 
@@ -198,6 +213,7 @@
     }
 }
 
+/* base setup */
 
 :root {
     --color-background: #ffffff;
