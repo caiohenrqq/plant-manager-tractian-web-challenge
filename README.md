@@ -64,8 +64,10 @@ Key areas:
 - [React](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
+    - [tailwind-merge](https://github.com/dcastil/tailwind-merge) for safe class merging
+    - [tailwind-variants](https://www.tailwind-variants.org/) for reusable, typed variants
 - [Biome](https://biomejs.dev/)
-- @headlessui/react & react-international-phone on the demo form.
+- [@headlessui/react](https://headlessui.com/react) & [react-international-phone](https://www.npmjs.com/package/react-international-phone) on the demo form.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
