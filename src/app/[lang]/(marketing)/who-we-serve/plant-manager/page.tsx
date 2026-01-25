@@ -1,9 +1,14 @@
 import { getDictionary } from "@/lib/dictionary";
 import type { Locale } from "@/lib/i18n";
+import { BrandsTrust } from "@/components/brands/brands-trust";
 import { BuiltForSmarterOversightAndRealResults } from "./sections/built-for-smarter-oversight-and-real-results";
+import { FromFirstCallToFullRollout } from "./sections/from-first-call-to-full-rollout";
 import { Hero } from "./sections/hero";
-import { WhyPlantManagersChooseTractian } from "./sections/why-plant-managers-choose-tractian";
+import { MoreThanMachines } from "./sections/more-than-machines";
+import { Testimonials } from "./sections/testimonials";
 import { WeVeGotYourBack } from "./sections/we-ve-got-your-back";
+import { WhyPlantManagersChooseTractian } from "./sections/why-plant-managers-choose-tractian";
+import { FAQ } from "./sections/faq";
 
 export default async function PlantManagerPage({
     params,
@@ -22,6 +27,11 @@ export default async function PlantManagerPage({
                 dictionary={dictionary.plantManager.oversight}
             />
             <WeVeGotYourBack />
+            <Testimonials />
+            <BrandsTrust />
+            <FromFirstCallToFullRollout />
+            <MoreThanMachines />
+            <FAQ dictionary={dictionary.plantManager.faq} />
         </div>
     );
 }

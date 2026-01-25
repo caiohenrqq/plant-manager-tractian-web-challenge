@@ -49,7 +49,7 @@ export const WeVeGotYourBack = () => {
                                 </figure>
 
                                 <article className="flex w-full flex-col sm:gap-1 lg:items-center lg:gap-4">
-                                    <h3 className="text-left font-bold! text-body-lg lg:text-center lg:text-title-xs">
+                                    <h3 className="text-left font-bold! text-body-lg! lg:text-center lg:text-title-xs!">
                                         {item.title}
                                     </h3>
 

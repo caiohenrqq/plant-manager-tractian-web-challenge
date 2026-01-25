@@ -13,7 +13,7 @@ type OversightTab = {
     imageSrc: string;
 };
 
-const LOOP_INTERVAL_MS = 8000;
+const LOOP_INTERVAL_MS = 30000;
 
 const TAB_IMAGES = [
     {
@@ -102,7 +102,7 @@ export const BuiltForSmarterOversightAndRealResults = ({
         >
             <div className="mx-auto flex max-w-xl flex-col items-center gap-8 text-slate-700 lg:max-w-6xl lg:gap-12">
                 <article className="flex w-full flex-col items-start gap-4 lg:items-center">
-                    <h2 className="mt-4 w-full text-left text-title-md font-bold lg:text-center">
+                    <h2 className="mt-4 w-full text-left text-title-md font-bold! lg:text-center">
                         {dictionary.title}
                     </h2>
                 </article>
@@ -130,9 +130,9 @@ export const BuiltForSmarterOversightAndRealResults = ({
                                             aria-pressed={isActive}
                                             onClick={() => handleSelect(index)}
                                             className={twMerge(
-                                                "cursor-pointer w-full rounded-sm px-6 py-1.5 transition-all duration-100 text-body-md sm:w-auto sm:items-start sm:p-4 sm:duration-300 sm:text-tag md:text-body-sm lg:rounded-none lg:px-2 lg:text-body-md xl:px-4 2xl:px-6",
+                                                "cursor-pointer w-full rounded-sm px-6 py-1.5 transition-all duration-100 text-body-sm! sm:w-auto sm:items-start sm:p-4 sm:duration-300 sm:text-tag md:text-body-sm lg:text-body-md! lg:rounded-none lg:px-2 lg:text-body-md xl:px-4 2xl:px-6",
                                                 isActive
-                                                    ? "bg-white font-semibold! text-slate-700 shadow-sm sm:bg-transparent sm:font-bold sm:shadow-none"
+                                                    ? "bg-white font-bold! text-slate-700 shadow-sm sm:bg-transparent sm:font-bold sm:shadow-none"
                                                     : "text-slate-500 hover:text-slate-600 sm:bg-transparent",
                                             )}
                                         >
@@ -178,8 +178,8 @@ export const BuiltForSmarterOversightAndRealResults = ({
                                     </article>
                                 </div>
 
-                                <figure className="w-full rounded-sm">
-                                    <div className="relative">
+                                <figure className="aspect-video w-full rounded-sm">
+                                    <div className="relative h-full w-full">
                                         <button
                                             type="button"
                                             aria-label="Zoom In"
@@ -188,15 +188,28 @@ export const BuiltForSmarterOversightAndRealResults = ({
                                             <div className="group absolute inset-0 flex h-full w-full items-center justify-center" />
                                         </button>
 
-                                        <Image
-                                            key={activeTab.imageSrc}
-                                            alt={activeTab.imageAlt}
-                                            src={activeTab.imageSrc}
-                                            width={1920}
-                                            height={1080}
-                                            className="animate__animated animate__fadeIn animate__slow object-contain"
-                                            style={{ color: "transparent" }}
-                                        />
+                                        {tabs.map((tab, index) => {
+                                            const isActive = index === activeIndex;
+                                            return (
+                                                <Image
+                                                    key={tab.imageSrc}
+                                                    alt={tab.imageAlt}
+                                                    src={tab.imageSrc}
+                                                    priority={index === 0}
+                                                    width={1920}
+                                                    height={1080}
+                                                    className={[
+                                                        "h-full w-full object-contain",
+                                                        isActive
+                                                            ? "animate__animated animate__fadeIn animate__slow block"
+                                                            : "hidden",
+                                                    ].join(" ")}
+                                                    style={{
+                                                        color: "transparent",
+                                                    }}
+                                                />
+                                            );
+                                        })}
                                     </div>
                                 </figure>
                             </div>

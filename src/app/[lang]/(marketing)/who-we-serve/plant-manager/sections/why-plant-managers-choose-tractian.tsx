@@ -3,7 +3,7 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 type WhyTab = {
     title: string;
@@ -76,19 +76,42 @@ export const WhyPlantManagersChooseTractian = () => {
 
     const [activeIndex, setActiveIndex] = useState(0);
     const activeTab = tabs[activeIndex];
+    const sectionRef = useRef<HTMLElement>(null);
+    const [isInView, setIsInView] = useState(false);
 
     useEffect(() => {
-        if (activeIndex >= tabs.length - 1) return;
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                setIsInView(entry?.isIntersecting ?? false);
+            },
+            { threshold: 0.3 },
+        );
+
+        if (sectionRef.current) {
+            observer.observe(sectionRef.current);
+        }
+
+        return () => {
+            if (sectionRef.current) {
+                observer.unobserve(sectionRef.current);
+            }
+        };
+    }, []);
+
+    // biome-ignore lint/correctness/useExhaustiveDependencies: <preventing infinite loop>
+    useEffect(() => {
+        if (!isInView) return;
 
         const timer = setTimeout(() => {
-            setActiveIndex((prev) => prev + 1);
-        }, 5000);
+            setActiveIndex((prev) => (prev + 1) % tabs.length);
+        }, 20000);
 
         return () => clearTimeout(timer);
-    }, [activeIndex, tabs.length]);
+    }, [activeIndex, tabs.length, isInView]);
 
     return (
         <section
+            ref={sectionRef}
             data-slot="why-plant-managers-choose-tractian"
             className="w-full bg-slate-100 px-4 py-12 lg:py-16"
             style={{ overflowAnchor: "none" }}
@@ -186,20 +209,29 @@ export const WhyPlantManagersChooseTractian = () => {
 
                     <figure
                         data-slot="why-plant-managers-choose-tractian-image"
-                        className="relative flex h-full w-full justify-center rounded-sm lg:h-[320px]"
+                        className="relative flex aspect-[1071/749] h-full w-full justify-center rounded-sm lg:h-[320px] lg:aspect-auto"
                     >
-                        {activeTab && (
-                            <Image
-                                key={activeTab.imageSrc}
-                                alt={activeTab.imageAlt}
-                                loading="lazy"
-                                width={1071}
-                                height={749}
-                                className="animate__animated animate__fadeIn animate__slow h-full w-full rounded-sm object-contain transition-all duration-300 ease-in-out md:object-cover lg:object-contain"
-                                style={{ color: "transparent" }}
-                                src={activeTab.imageSrc}
-                            />
-                        )}
+                        {tabs.map((tab, index) => {
+                            const isActive = index === activeIndex;
+                            return (
+                                <Image
+                                    key={tab.imageSrc}
+                                    alt={tab.imageAlt}
+                                    priority={index === 0}
+                                    loading={index === 0 ? "eager" : "lazy"}
+                                    width={1071}
+                                    height={749}
+                                    className={[
+                                        "h-full w-full rounded-sm object-contain transition-all duration-300 ease-in-out md:object-cover lg:object-contain",
+                                        isActive
+                                            ? "animate__animated animate__fadeIn animate__slow block"
+                                            : "hidden",
+                                    ].join(" ")}
+                                    style={{ color: "transparent" }}
+                                    src={tab.imageSrc}
+                                />
+                            );
+                        })}
                     </figure>
                 </div>
             </div>
