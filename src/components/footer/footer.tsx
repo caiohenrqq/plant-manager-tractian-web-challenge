@@ -15,7 +15,20 @@ import { FOOTER_BADGES, getFooterSections } from "./footer.constants";
 
 export const Footer = async ({ lang }: { lang: Locale }) => {
     const dictionary = await getDictionary(lang);
-    const footerDictionary = dictionary.footer;
+    type SocialLinks = {
+        linkedin: string;
+        facebook: string;
+        instagram: string;
+        youtube: string;
+        x: string;
+        tiktok?: string;
+    };
+
+    const footerDictionary = dictionary.footer as typeof dictionary.footer & {
+        social?: SocialLinks;
+        phoneHref?: string;
+        addressHref?: string;
+    };
 
     const socialLinks = footerDictionary.social ?? {
         linkedin: "https://www.linkedin.com/company/get-tractian/",
