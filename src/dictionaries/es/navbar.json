@@ -1,7 +1,7 @@
 {
     "actions": {
-        "login": "Iniciar Sesión",
-        "get_demo": "Obtener Demo"
+        "login": "Login",
+        "get_demo": "Solicita una demo"
     },
     "links": {
         "solutions": "Soluciones",
@@ -158,16 +158,16 @@
         }
     },
     "demo_request_modal": {
-        "title": "Solicita tu demo",
-        "subtitle": "Completa los campos para hablar con un especialista y entender los beneficios que nuestras soluciones ofrecen para tus operaciones.",
+        "title": "Solicita tu Demostración",
+        "subtitle": "Completa los campos para hablar con un especialista y entender los beneficios que Tractian ofrece para tus operaciones de mantenimiento.",
         "placeholders": {
-            "name": "Nombre",
-            "email": "Correo laboral",
+            "name": "Nombre completo",
+            "email": "E-mail profesional",
             "job_title": "Cargo",
-            "industry_sector": "Sector industrial",
-            "solution_of_interest": "Selecciona la solución de mayor interés"
+            "industry_sector": "Sector",
+            "solution_of_interest": "Seleccione la solución de mayor interés"
         },
-        "submit_button": "Solicitar demo",
+        "submit_button": "Solicitar demostración",
         "job_titles": [
             { "label": "Asistente", "value": "assistant" },
             {

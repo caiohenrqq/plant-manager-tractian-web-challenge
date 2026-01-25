@@ -26,10 +26,9 @@ export const ResourcesMenu = ({
 }: ResourcesMenuProps) => {
     const buildHref = (href: string) => `/${currentLanguage}${href}`;
 
-    const sections = [
-        {
-            title: dictionary.resources.resources_center,
-            items: [
+    const resourcesCenterItems = () => {
+        if (currentLanguage === "pt") {
+            return [
                 {
                     title: dictionary.resources.items.case_studies,
                     href: buildHref("/case-studies"),
@@ -51,18 +50,6 @@ export const ResourcesMenu = ({
                     Icon: TemplatesIcon,
                 },
                 {
-                    title: dictionary.resources.items.calculators,
-                    href: buildHref(
-                        "/resources/calculators/maintenance-calculators",
-                    ),
-                    Icon: CalculatorsIcon,
-                },
-                {
-                    title: dictionary.resources.items.events_webinars,
-                    href: buildHref("/events/hub"),
-                    Icon: EventsWebinarsIcon,
-                },
-                {
                     title: dictionary.resources.items.sops,
                     href: buildHref("/assets"),
                     Icon: SopsIcon,
@@ -72,7 +59,59 @@ export const ResourcesMenu = ({
                     href: buildHref("/resources/ai-agents"),
                     Icon: ChatgptPluginsIcon,
                 },
-            ],
+            ].filter((item) => Boolean(item.title));
+        }
+
+        return [
+            {
+                title: dictionary.resources.items.case_studies,
+                href: buildHref("/case-studies"),
+                Icon: CaseStudiesIcon,
+            },
+            {
+                title: dictionary.resources.items.ebooks,
+                href: buildHref("/resources"),
+                Icon: EbooksIcon,
+            },
+            {
+                title: dictionary.resources.items.blog,
+                href: buildHref("/blog"),
+                Icon: BlogIcon,
+            },
+            {
+                title: dictionary.resources.items.templates,
+                href: buildHref("/resources"),
+                Icon: TemplatesIcon,
+            },
+            {
+                title: dictionary.resources.items.calculators,
+                href: buildHref(
+                    "/resources/calculators/maintenance-calculators",
+                ),
+                Icon: CalculatorsIcon,
+            },
+            {
+                title: dictionary.resources.items.events_webinars,
+                href: buildHref("/events/hub"),
+                Icon: EventsWebinarsIcon,
+            },
+            {
+                title: dictionary.resources.items.sops,
+                href: buildHref("/assets"),
+                Icon: SopsIcon,
+            },
+            {
+                title: dictionary.resources.items.chatgpt_plugins,
+                href: buildHref("/resources/ai-agents"),
+                Icon: ChatgptPluginsIcon,
+            },
+        ].filter((item) => Boolean(item.title));
+    };
+
+    const sections = [
+        {
+            title: dictionary.resources.resources_center,
+            items: resourcesCenterItems(),
         },
         {
             title: dictionary.resources.customer_hub,

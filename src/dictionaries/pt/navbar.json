@@ -1,115 +1,116 @@
 {
     "actions": {
         "login": "Login",
-        "get_demo": "Agendar Demo"
+        "get_demo": "Demonstração"
     },
     "links": {
         "solutions": "Soluções",
-        "who_we_serve": "Quem Atendemos",
-        "resources": "Materiais",
+        "who_we_serve": "Indústrias",
+        "resources": "Recursos",
         "company": "Sobre",
         "pricing": "Planos"
     },
     "solutions": {
         "condition_monitoring": {
-            "title": "Monitoramento Online",
+            "title": "Monitoramento de Condição",
             "items": [
                 {
-                    "title": "Sensor de Vibração e Análise",
-                    "description": "Ferramentas para monitorar remotamente a saúde das máquinas.",
+                    "title": "Sensor e Análise de Vibração",
+                    "description": "Monitoramento remoto da saúde do ativo",
                     "href": "#"
                 },
                 {
                     "title": "Detecção de Falhas com IA",
-                    "description": "Identifique problemas cedo, dispare alertas automáticos.",
+                    "description": "Identifique problemas cedo e receba alertas automáticos",
                     "href": "#"
                 },
                 {
                     "title": "Confiabilidade e Análise de Causa Raiz",
-                    "description": "Descubra o porquê mais rápido, construa seu programa de confiabilidade.",
+                    "description": "Acelere o diagnóstico, fortaleça seu plano de confiabilidade",
                     "href": "#"
                 },
                 {
-                    "title": "Prevenção de Downtime",
-                    "description": "Descubra tendências de falha, aja antes que quebras aconteçam.",
+                    "title": "Prevenção de Downtime e Relatórios",
+                    "description": "Identifique tendências de falha e atue antes da quebra",
                     "href": "#"
                 },
                 {
                     "title": "Especificações do Sensor",
-                    "description": "Monitore vibração, temperatura, horímetro e RPM em tempo real.",
+                    "description": "Vibração, temperatura, horímetro e RPM em tempo real",
                     "href": "#"
                 }
             ]
         },
         "cmms": {
-            "title": "Software de Manutenção (CMMS)",
+            "title": "Software de Gestão",
             "items": [
                 {
-                    "title": "Procedimentos e Checklists",
-                    "description": "Guie técnicos com procedimentos e checklists inteligentes.",
+                    "title": "Checklists & POPs Inteligentes",
+                    "description": "Oriente as ações dos técnicos com um passo a passo",
                     "href": "#"
                 },
                 {
                     "title": "Gestão de Ordens de Serviço",
-                    "description": "Planeje, atribua e acompanhe cada ordem de serviço em um só lugar.",
+                    "description": "Planeje, atribua e acompanhe cada OS em um só lugar",
                     "href": "#"
                 },
                 {
-                    "title": "Gestão de Estoque e Peças",
-                    "description": "Rastreie peças críticas e vincule-as a tarefas de manutenção.",
+                    "title": "Gerenciamento de Estoque & Inventário",
+                    "description": "Controle peças críticas e as vincule às ações de manutenção",
                     "href": "#"
                 },
                 {
                     "title": "Manutenção Preventiva",
-                    "description": "Automatize tarefas, previna falhas e reduza o tempo de inatividade.",
+                    "description": "Automatize tarefas, previna falhas e reduza paradas",
                     "href": "#"
                 },
                 {
                     "title": "Integrações",
-                    "description": "Conecte a Tractian com ERPs, sensores e sistemas de dados.",
+                    "description": "Conecte a Tractian a ERPs, sensores e sistemas de dados",
                     "href": "#"
                 }
             ]
         },
         "oee": {
-            "title": "Gestão de Eficiência (OEE)",
+            "title": "Monitoramento de Produção",
             "items": [
                 {
-                    "title": "Rastreamento de Produção com IA",
-                    "description": "Obtenha status de produção, linhas e estações com insights ao vivo.",
+                    "title": "Monitoramento de Produção com IA",
+                    "description": "Acompanhe status da produção com insights na hora certa",
                     "href": "#"
                 },
                 {
                     "title": "Performance do Operador",
-                    "description": "Conecte e empodere a linha de frente.",
+                    "description": "Conecte e capacite o time da linha de frente",
                     "href": "#"
                 },
                 {
                     "title": "Qualidade Digitalizada",
-                    "description": "Digitalize formulários de qualidade e medições.",
+                    "description": "Digitalize formulários e medições de qualidade",
                     "href": "#"
                 },
                 {
                     "title": "Dashboards Personalizados",
-                    "description": "Opere com relatórios de dados em tempo real.",
+                    "description": "Oriente a operação com relatórios em tempo real",
                     "href": "#"
                 },
                 {
-                    "title": "Analítico de Utilidades e Processos",
-                    "description": "Analise o consumo de energia e métricas de processo.",
+                    "title": "Análise de Utilidades & Processos",
+                    "description": "Analise consumo de energia e métricas de processo",
                     "href": "#"
                 }
             ]
         }
     },
     "company": {
-        "about_tractian": "Sobre a Tractian",
+        "about_tractian": "A Tractian",
         "others": "Outros",
         "items": {
-            "about_us": "Sobre Nós",
+            "about_us": "Sobre nós",
             "careers": "Carreiras",
             "newsroom": "Imprensa",
-            "contact_us": "Fale Conosco",
+            "support": "Suporte",
+            "contact_us": "Entre em Contato",
             "referrals": "Indicações",
             "trust_center": "Trust Center"
         }
@@ -122,52 +123,46 @@
     },
     "resources": {
         "resources_center": "Central de Recursos",
-        "customer_hub": "Área do Cliente",
+        "customer_hub": "Central do Cliente",
         "items": {
-            "case_studies": "Casos de Sucesso",
+            "case_studies": "Estudos de Caso",
             "ebooks": "Ebooks",
             "blog": "Blog",
-            "templates": "Modelos",
-            "calculators": "Calculadoras",
-            "events_webinars": "Eventos e Webinars",
-            "sops": "Procedimentos",
-            "chatgpt_plugins": "Plugins ChatGPT",
-            "product_updates": "Novidades do Produto",
+            "templates": "Templates",
+            "sops": "POPs",
+            "chatgpt_plugins": "GPTs para Manutenção",
+            "customer_hub": "Central do Cliente",
+            "product_updates": "Atualizações de Produto",
             "tractian_academy": "Tractian Academy",
-            "help_center": "Central de Ajuda"
+            "help_center": "Help Center"
         }
     },
     "who_we_serve": {
-        "by_role": "Por Cargo",
-        "by_sector": "Por Setor",
+        "by_role": "Por cargo",
+        "by_sector": "Por setor",
         "items": {
-            "plant_manager": "Gerente de Planta",
-            "reliability_engineer": "Engenheiro de Confiabilidade",
-            "maintenance_engineer": "Engenheiro de Manutenção",
-            "manufacturing_engineer": "Engenheiro de Produção",
-            "automotive_parts": "Automotivo e Peças",
-            "chemicals": "Químico",
-            "facilities": "Facilities",
-            "fleet": "Frotas",
-            "food_beverage": "Alimentos e Bebidas",
-            "heavy_equipment": "Equipamentos Pesados",
-            "manufacturing": "Manufatura",
-            "mills_agriculture": "Papel, Celulose e Agronegócio",
-            "mining_metals": "Mineração e Metais",
-            "oil_gas": "Óleo e Gás"
+            "plant_manager": "Gerência",
+            "reliability_engineer": "Confiabilidade",
+            "maintenance_engineer": "Manutenção",
+            "automotive_parts": "Automotiva",
+            "mining_metals": "Mineração",
+            "chemicals": "Química",
+            "mills_agriculture": "Usinas e Agrícola",
+            "food_beverage": "Alimentícia & Bebidas",
+            "pulp_paper": "Papel e Celulose"
         }
     },
     "demo_request_modal": {
-        "title": "Solicite sua demo",
-        "subtitle": "Preencha os campos para falar com um especialista e entender os benefícios que nossas soluções podem trazer para suas operações.",
+        "title": "Solicite sua demonstração",
+        "subtitle": "Preencha os campos para falar com um especialista e entender os benefícios que a Tractian oferece para suas operações de manutenção.",
         "placeholders": {
-            "name": "Nome",
-            "email": "Email corporativo",
+            "name": "Nome completo",
+            "email": "E-mail profissional",
             "job_title": "Cargo",
-            "industry_sector": "Setor industrial",
+            "industry_sector": "Setor da Indústria",
             "solution_of_interest": "Selecione a solução de maior interesse"
         },
-        "submit_button": "Solicitar demo",
+        "submit_button": "Solicitar demonstração",
         "job_titles": [
             { "label": "Assistente", "value": "assistant" },
             { "label": "Analista de Automação", "value": "automation-analyst" },

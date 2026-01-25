@@ -60,59 +60,102 @@ const buildHref = (currentLanguage: string, href: string) =>
 const resourcesCenterItems = (
     currentLanguage: string,
     dictionary: any,
-): MenuItem[] => [
-    {
-        title: dictionary.items.case_studies,
-        href: buildHref(currentLanguage, "/case-studies"),
-        Icon: CaseStudiesIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.ebooks,
-        href: buildHref(currentLanguage, "/resources"),
-        Icon: EbooksIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.blog,
-        href: buildHref(currentLanguage, "/blog"),
-        Icon: BlogIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.templates,
-        href: buildHref(currentLanguage, "/resources"),
-        Icon: TemplatesIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.calculators,
-        href: buildHref(
-            currentLanguage,
-            "/resources/calculators/maintenance-calculators",
-        ),
-        Icon: CalculatorsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.events_webinars,
-        href: buildHref(currentLanguage, "/events/hub"),
-        Icon: EventsWebinarsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.sops,
-        href: buildHref(currentLanguage, "/assets"),
-        Icon: SopsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.chatgpt_plugins,
-        href: buildHref(currentLanguage, "/resources/ai-agents"),
-        Icon: ChatgptPluginsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-];
+): MenuItem[] => {
+    if (currentLanguage === "pt") {
+        return [
+            {
+                title: dictionary.items.case_studies,
+                href: buildHref(currentLanguage, "/case-studies"),
+                Icon: CaseStudiesIcon,
+                iconClassName: "text-icon-subtle",
+            },
+            {
+                title: dictionary.items.ebooks,
+                href: buildHref(currentLanguage, "/resources"),
+                Icon: EbooksIcon,
+                iconClassName: "text-icon-subtle",
+            },
+            {
+                title: dictionary.items.blog,
+                href: buildHref(currentLanguage, "/blog"),
+                Icon: BlogIcon,
+                iconClassName: "text-icon-subtle",
+            },
+            {
+                title: dictionary.items.templates,
+                href: buildHref(currentLanguage, "/resources"),
+                Icon: TemplatesIcon,
+                iconClassName: "text-icon-subtle",
+            },
+            {
+                title: dictionary.items.sops,
+                href: buildHref(currentLanguage, "/assets"),
+                Icon: SopsIcon,
+                iconClassName: "text-icon-subtle",
+            },
+            {
+                title: dictionary.items.chatgpt_plugins,
+                href: buildHref(currentLanguage, "/resources/ai-agents"),
+                Icon: ChatgptPluginsIcon,
+                iconClassName: "text-icon-subtle",
+            },
+        ].filter((item) => Boolean(item.title));
+    }
+
+    return [
+        {
+            title: dictionary.items.case_studies,
+            href: buildHref(currentLanguage, "/case-studies"),
+            Icon: CaseStudiesIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.ebooks,
+            href: buildHref(currentLanguage, "/resources"),
+            Icon: EbooksIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.blog,
+            href: buildHref(currentLanguage, "/blog"),
+            Icon: BlogIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.templates,
+            href: buildHref(currentLanguage, "/resources"),
+            Icon: TemplatesIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.calculators,
+            href: buildHref(
+                currentLanguage,
+                "/resources/calculators/maintenance-calculators",
+            ),
+            Icon: CalculatorsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.events_webinars,
+            href: buildHref(currentLanguage, "/events/hub"),
+            Icon: EventsWebinarsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.sops,
+            href: buildHref(currentLanguage, "/assets"),
+            Icon: SopsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.chatgpt_plugins,
+            href: buildHref(currentLanguage, "/resources/ai-agents"),
+            Icon: ChatgptPluginsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+    ].filter((item) => Boolean(item.title));
+};
 
 const customerHubItems = (dictionary: any): MenuItem[] => [
     {
@@ -185,7 +228,9 @@ export const ResourcesMenu = ({
             <div className={container()}>
                 <div className={columns()}>
                     <div className={column()}>
-                        <p className={heading()}>{dictionary.resources_center}</p>
+                        <p className={heading()}>
+                            {dictionary.resources_center}
+                        </p>
                         <div className={grid()}>
                             {resources.map((item) => renderItem(item))}
                         </div>

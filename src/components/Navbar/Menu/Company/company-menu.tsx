@@ -7,6 +7,7 @@ import type { ComponentType } from "react";
 import { tv } from "tailwind-variants";
 
 import { ContactUsIcon } from "@/components/icons/ContactUsIcon/contact-us-icon";
+import { HelpCenterIcon } from "@/components/icons/HelpCenterIcon/help-center-icon";
 import { HoverArrowIcon } from "@/components/icons/HoverArrowIcon/hover-arrow-icon";
 import { ReferralsIcon } from "@/components/icons/ReferralsIcon/referrals-icon";
 import { TrustCenterIcon } from "@/components/icons/TrustCenterIcon/trust-center-icon";
@@ -110,26 +111,54 @@ export const CompanyMenu = ({
         },
     ];
 
-    const otherItems: CompanyLinkItem[] = [
-        {
-            title: dictionary.items.contact_us,
-            href: "/contact",
-            Icon: ContactUsIcon,
-            iconClassName: "text-icon-subtle",
-        },
-        {
-            title: dictionary.items.referrals,
-            href: "/referrals",
-            Icon: ReferralsIcon,
-            iconClassName: "text-icon-subtle",
-        },
-        {
-            title: dictionary.items.trust_center,
-            href: "https://trust.tractian.com/",
-            Icon: TrustCenterIcon,
-            iconClassName: "text-icon-subtle",
-        },
-    ];
+    const otherItems: CompanyLinkItem[] =
+        currentLanguage === "pt"
+            ? [
+                  {
+                      title: dictionary.items.support,
+                      href: "https://faq.tractian.com/pt/",
+                      Icon: HelpCenterIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+                  {
+                      title: dictionary.items.contact_us,
+                      href: "/contact",
+                      Icon: ContactUsIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+                  {
+                      title: dictionary.items.referrals,
+                      href: "/referrals",
+                      Icon: ReferralsIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+                  {
+                      title: dictionary.items.trust_center,
+                      href: "https://trust.tractian.com/",
+                      Icon: TrustCenterIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+              ].filter((item) => Boolean(item.title))
+            : [
+                  {
+                      title: dictionary.items.contact_us,
+                      href: "/contact",
+                      Icon: ContactUsIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+                  {
+                      title: dictionary.items.referrals,
+                      href: "/referrals",
+                      Icon: ReferralsIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+                  {
+                      title: dictionary.items.trust_center,
+                      href: "https://trust.tractian.com/",
+                      Icon: TrustCenterIcon,
+                      iconClassName: "text-icon-subtle",
+                  },
+              ].filter((item) => Boolean(item.title));
 
     return (
         <div className={container()}>

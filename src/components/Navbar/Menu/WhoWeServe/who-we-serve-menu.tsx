@@ -16,6 +16,11 @@ import { MillsAgricultureIcon } from "@/components/icons/MillsAgricultureIcon/mi
 import { MiningMetalsIcon } from "@/components/icons/MiningMetalsIcon/mining-metals-icon";
 import { OilGasIcon } from "@/components/icons/OilGasIcon/oil-gas-icon";
 import { PersonIcon } from "@/components/icons/PersonIcon/person-icon";
+import { ChemicalsPtIcon } from "@/components/icons/ChemicalsPtIcon/chemicals-pt-icon";
+import { FoodBeveragePtIcon } from "@/components/icons/FoodBeveragePtIcon/food-beverage-pt-icon";
+import { MiningPtIcon } from "@/components/icons/MiningPtIcon/mining-pt-icon";
+import { PulpPaperIcon } from "@/components/icons/PulpPaperIcon/pulp-paper-icon";
+import { UsinasAgricolaIcon } from "@/components/icons/UsinasAgricolaIcon/usinas-agricola-icon";
 
 import { MENU_STYLES } from "../menu-styles";
 
@@ -55,113 +60,173 @@ const menuVariants = tv({
 const buildHref = (currentLanguage: string, href: string) =>
     `/${currentLanguage}${href}`;
 
-const roleItems = (currentLanguage: string, dictionary: any): MenuItem[] => [
-    {
-        title: dictionary.items.plant_manager,
-        href: buildHref(currentLanguage, "/who-we-serve/plant-manager"),
-        Icon: PersonIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.reliability_engineer,
-        href: buildHref(currentLanguage, "/who-we-serve/reliability-engineer"),
-        Icon: PersonIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.maintenance_engineer,
-        href: buildHref(currentLanguage, "/who-we-serve/maintenance-engineer"),
-        Icon: PersonIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.manufacturing_engineer,
-        href: buildHref(
-            currentLanguage,
-            "/who-we-serve/manufacturing-engineer",
-        ),
-        Icon: PersonIcon,
-        iconClassName: "text-icon-subtle",
-    },
-];
+const roleItems = (currentLanguage: string, dictionary: any): MenuItem[] =>
+    [
+        {
+            title: dictionary.items.plant_manager,
+            href: buildHref(currentLanguage, "/who-we-serve/plant-manager"),
+            Icon: PersonIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.reliability_engineer,
+            href: buildHref(
+                currentLanguage,
+                "/who-we-serve/reliability-engineer",
+            ),
+            Icon: PersonIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.maintenance_engineer,
+            href: buildHref(
+                currentLanguage,
+                "/who-we-serve/maintenance-engineer",
+            ),
+            Icon: PersonIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.manufacturing_engineer,
+            href: buildHref(
+                currentLanguage,
+                "/who-we-serve/manufacturing-engineer",
+            ),
+            Icon: PersonIcon,
+            iconClassName: "text-icon-subtle",
+        },
+    ].filter((item) => Boolean(item.title));
 
-const sectorItems = (currentLanguage: string, dictionary: any): MenuItem[] => [
-    {
-        title: dictionary.items.automotive_parts,
-        href: buildHref(currentLanguage, "/industry/automotive"),
-        Icon: AutomotivePartsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.chemicals,
-        href: buildHref(currentLanguage, "/industry/chemical"),
-        Icon: ChemicalsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.facilities,
-        href: buildHref(
-            currentLanguage,
-            "/industry/facilities-maintenance-software",
-        ),
-        Icon: FacilitiesIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.fleet,
-        href: buildHref(
-            currentLanguage,
-            "/industry/fleet-maintenance-software",
-        ),
-        Icon: FleetIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.food_beverage,
-        href: buildHref(currentLanguage, "/industry/food-and-beverage"),
-        Icon: FoodBeverageIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.heavy_equipment,
-        href: buildHref(
-            currentLanguage,
-            "/industry/heavy-equipment-maintenance-software",
-        ),
-        Icon: HeavyEquipmentIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.manufacturing,
-        href: buildHref(
-            currentLanguage,
-            "/industry/manufacturing-maintenance-software",
-        ),
-        Icon: ManufacturingIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.mills_agriculture,
-        href: buildHref(currentLanguage, "/industry/mills-and-agriculture"),
-        Icon: MillsAgricultureIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.mining_metals,
-        href: buildHref(currentLanguage, "/industry/mining-sector"),
-        Icon: MiningMetalsIcon,
-        iconClassName: "text-icon-subtle",
-    },
-    {
-        title: dictionary.items.oil_gas,
-        href: buildHref(
-            currentLanguage,
-            "/industry/oil-gas-maintenance-software",
-        ),
-        Icon: OilGasIcon,
-        iconClassName: "text-icon-subtle",
-    },
-];
+const sectorItems = (currentLanguage: string, dictionary: any): MenuItem[] => {
+    if (currentLanguage === "pt") {
+        const ptIconClassName = "h-5 w-5 text-slate-400";
+        return [
+            {
+                title: dictionary.items.automotive_parts,
+                href: buildHref(currentLanguage, "/industry/automotive"),
+                Icon: AutomotivePartsIcon,
+                iconClassName: ptIconClassName,
+            },
+            {
+                title: dictionary.items.mining_metals,
+                href: buildHref(currentLanguage, "/industry/mining-sector"),
+                Icon: MiningPtIcon,
+                iconClassName: ptIconClassName,
+            },
+            {
+                title: dictionary.items.chemicals,
+                href: buildHref(currentLanguage, "/industry/chemical"),
+                Icon: ChemicalsPtIcon,
+                iconClassName: ptIconClassName,
+            },
+            {
+                title: dictionary.items.mills_agriculture,
+                href: buildHref(
+                    currentLanguage,
+                    "/industry/mills-and-agriculture",
+                ),
+                Icon: UsinasAgricolaIcon,
+                iconClassName: ptIconClassName,
+            },
+            {
+                title: dictionary.items.food_beverage,
+                href: buildHref(currentLanguage, "/industry/food-and-beverage"),
+                Icon: FoodBeveragePtIcon,
+                iconClassName: ptIconClassName,
+            },
+            {
+                title: dictionary.items.pulp_paper,
+                href: buildHref(currentLanguage, "/industry/pulp-and-paper"),
+                Icon: PulpPaperIcon,
+                iconClassName: ptIconClassName,
+            },
+        ].filter((item) => Boolean(item.title));
+    }
+
+    return [
+        {
+            title: dictionary.items.automotive_parts,
+            href: buildHref(currentLanguage, "/industry/automotive"),
+            Icon: AutomotivePartsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.chemicals,
+            href: buildHref(currentLanguage, "/industry/chemical"),
+            Icon: ChemicalsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.facilities,
+            href: buildHref(
+                currentLanguage,
+                "/industry/facilities-maintenance-software",
+            ),
+            Icon: FacilitiesIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.fleet,
+            href: buildHref(
+                currentLanguage,
+                "/industry/fleet-maintenance-software",
+            ),
+            Icon: FleetIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.food_beverage,
+            href: buildHref(currentLanguage, "/industry/food-and-beverage"),
+            Icon: FoodBeverageIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.heavy_equipment,
+            href: buildHref(
+                currentLanguage,
+                "/industry/heavy-equipment-maintenance-software",
+            ),
+            Icon: HeavyEquipmentIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.manufacturing,
+            href: buildHref(
+                currentLanguage,
+                "/industry/manufacturing-maintenance-software",
+            ),
+            Icon: ManufacturingIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.mills_agriculture,
+            href: buildHref(currentLanguage, "/industry/mills-and-agriculture"),
+            Icon: MillsAgricultureIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.mining_metals,
+            href: buildHref(currentLanguage, "/industry/mining-sector"),
+            Icon: MiningMetalsIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.oil_gas,
+            href: buildHref(
+                currentLanguage,
+                "/industry/oil-gas-maintenance-software",
+            ),
+            Icon: OilGasIcon,
+            iconClassName: "text-icon-subtle",
+        },
+        {
+            title: dictionary.items.pulp_paper,
+            href: buildHref(currentLanguage, "/industry/pulp-and-paper"),
+            Icon: MillsAgricultureIcon,
+            iconClassName: "text-icon-subtle",
+        },
+    ].filter((item) => Boolean(item.title));
+};
 
 const WhoWeServeMenu = ({
     currentLanguage,
