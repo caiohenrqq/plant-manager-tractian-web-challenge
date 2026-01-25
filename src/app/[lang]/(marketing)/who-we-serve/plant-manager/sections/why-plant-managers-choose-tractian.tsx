@@ -75,7 +75,6 @@ export const WhyPlantManagersChooseTractian = () => {
     );
 
     const [activeIndex, setActiveIndex] = useState(0);
-    const activeTab = tabs[activeIndex];
     const sectionRef = useRef<HTMLElement>(null);
     const [isInView, setIsInView] = useState(false);
 
