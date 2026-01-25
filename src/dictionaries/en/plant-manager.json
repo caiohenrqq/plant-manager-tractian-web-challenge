@@ -1,11 +1,29 @@
 {
     "hero": {
-        "title": "Built for the Plant Manager",
-        "description": "The only Maintenance OS developed with the routine of those who manage the industrial operation in mind.",
-        "cta": "Get a demo",
-        "image_alt": "Plant Manager Dashboard"
+        "label": "KEEP OPERATIONS RUNNING. HIT YOUR TARGETS.",
+        "title": "For the Plant Manager <br class='hidden xl:block' /> Who Wants to Lead with <br class='hidden xl:block' /> Confidence",
+        "description": "Make smarter decisions, faster. Tractian gives you clarity, control, <br class='hidden xl:block' /> and confidence - so you can lead the plant and prove the ROI.",
+        "cta": "Get a Demo",
+        "image_alt": "Plant Manager Dashboard",
+        "testimonial": {
+            "text": "“With everything centralized within Tractian platform, we finally have the visibility to act fast, plan smarter, and show real results.”",
+            "author": "Paul Morais",
+            "role": "Plant Manager",
+            "company": "The Fillo Factory"
+        }
     },
     "navbar": {
+        "actions": {
+            "login": "Login",
+            "get_demo": "Get Demo"
+        },
+        "links": {
+            "solutions": "Solutions",
+            "who_we_serve": "Who We Serve",
+            "resources": "Resources",
+            "company": "Company",
+            "pricing": "Pricing"
+        },
         "solutions": {
             "condition_monitoring": {
                 "title": "Tractian Condition Monitoring",
@@ -96,6 +114,61 @@
                         "href": "#"
                     }
                 ]
+            }
+        },
+        "company": {
+            "about_tractian": "About Tractian",
+            "others": "Others",
+            "items": {
+                "about_us": "About Us",
+                "careers": "Careers",
+                "newsroom": "Newsroom",
+                "contact_us": "Contact Us",
+                "referrals": "Referrals",
+                "trust_center": "Trust Center"
+            }
+        },
+        "pricing": {
+            "items": {
+                "condition_monitoring": "Condition Monitoring",
+                "cmms_software": "CMMS Software"
+            }
+        },
+        "resources": {
+            "resources_center": "Resources Center",
+            "customer_hub": "Customer Hub",
+            "items": {
+                "case_studies": "Case Studies",
+                "ebooks": "Ebooks",
+                "blog": "Blog",
+                "templates": "Templates",
+                "calculators": "Calculators",
+                "events_webinars": "Events & Webinars",
+                "sops": "SOPs",
+                "chatgpt_plugins": "ChatGPT Plugins",
+                "product_updates": "Product Updates",
+                "tractian_academy": "Tractian Academy",
+                "help_center": "Help Center"
+            }
+        },
+        "who_we_serve": {
+            "by_role": "By Role",
+            "by_sector": "By Sector",
+            "items": {
+                "plant_manager": "Plant Manager",
+                "reliability_engineer": "Reliability Engineer",
+                "maintenance_engineer": "Maintenance Engineer",
+                "manufacturing_engineer": "Manufacturing Engineer",
+                "automotive_parts": "Automotive & Parts",
+                "chemicals": "Chemicals",
+                "facilities": "Facilities",
+                "fleet": "Fleet",
+                "food_beverage": "Food & Beverage",
+                "heavy_equipment": "Heavy Equipment",
+                "manufacturing": "Manufacturing",
+                "mills_agriculture": "Mills & Agriculture",
+                "mining_metals": "Mining & Metals",
+                "oil_gas": "Oil & Gas"
             }
         }
     },
