@@ -119,8 +119,8 @@ Project structure:
 ├── public/                      # Static assets (images, icons, fonts)
 ├── src/
 │   ├── app/
-│   │   ├── (marketing)/         # Marketing-only routes and sections (landing, feature blocks, CTAs)
-│   │       └── [lang]/          # Locale segment for language-aware routes (en, es, pt)
+│   │   └── [lang]/              # Locale segment for language-aware routes (en, es, pt)
+│   │   	└── (marketing)/     # Marketing-only routes and sections (landing, feature blocks, CTAs)
 │   ├── components/              # Reusable UI building blocks
 │   │   └── icons/               # SVG/icon components
 │   ├── lib/                     # Shared utilities and helpers
